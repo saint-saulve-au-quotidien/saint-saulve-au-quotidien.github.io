@@ -279,18 +279,18 @@
     "precip_prob": 2,
     "tmax": 3,
     "tmin": -2,
-    "wind_kmh": 22
+    "wind_kmh": 18
    },
    {
     "code": 61,
     "day": "2026-11-29",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 6.5,
+    "precip_mm": 5.7,
     "precip_prob": 86,
     "tmax": 3,
     "tmin": 0,
-    "wind_kmh": 20
+    "wind_kmh": 21
    },
    {
     "code": 45,
@@ -301,7 +301,7 @@
     "precip_prob": 4,
     "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 18
+    "wind_kmh": 20
    },
    {
     "code": 51,
