@@ -279,18 +279,18 @@
     "precip_prob": 2,
     "tmax": 3,
     "tmin": -2,
-    "wind_kmh": 22
+    "wind_kmh": 20
    },
    {
     "code": 53,
     "day": "2026-11-29",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.8,
+    "precip_mm": 1.7,
     "precip_prob": 86,
     "tmax": 3,
-    "tmin": 1,
-    "wind_kmh": 20
+    "tmin": 0,
+    "wind_kmh": 22
    },
    {
     "code": 45,
@@ -301,7 +301,7 @@
     "precip_prob": 4,
     "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 19
+    "wind_kmh": 18
    },
    {
     "code": 3,
