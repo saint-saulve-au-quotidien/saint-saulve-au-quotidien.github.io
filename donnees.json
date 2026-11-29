@@ -227,10 +227,7 @@
     "address": "10 RUE JEAN JAURES",
     "id": 59278003,
     "postcode": "59278",
-    "prices": {
-     "e10": 1.889,
-     "gazole": 2.036
-    },
+    "prices": {},
     "town": "Escautpont"
    },
    {
@@ -271,12 +268,12 @@
  "meteo": {
   "days": [
    {
-    "code": 61,
+    "code": 63,
     "day": "2026-11-29",
     "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 7.3,
-    "precip_prob": 97,
+    "label": "Pluie",
+    "precip_mm": 11.6,
+    "precip_prob": 100,
     "tmax": 3,
     "tmin": 1,
     "wind_kmh": 22
@@ -287,10 +284,10 @@
     "emoji": "🌫️",
     "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 6,
+    "precip_prob": 2,
     "tmax": 7,
-    "tmin": 2,
-    "wind_kmh": 18
+    "tmin": 1,
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -298,9 +295,9 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 42,
+    "precip_prob": 15,
     "tmax": 5,
-    "tmin": 1,
+    "tmin": 2,
     "wind_kmh": 21
    },
    {
@@ -309,7 +306,7 @@
     "emoji": "🌧️",
     "label": "Pluie faible",
     "precip_mm": 9.2,
-    "precip_prob": 51,
+    "precip_prob": 68,
     "tmax": 8,
     "tmin": 5,
     "wind_kmh": 19
@@ -320,7 +317,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 5.8,
-    "precip_prob": 38,
+    "precip_prob": 52,
     "tmax": 8,
     "tmin": 6,
     "wind_kmh": 13
@@ -331,7 +328,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
+    "precip_prob": 0,
     "tmax": 6,
     "tmin": 0,
     "wind_kmh": 11
@@ -342,7 +339,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 1,
+    "precip_prob": 0,
     "tmax": 5,
     "tmin": 0,
     "wind_kmh": 8
