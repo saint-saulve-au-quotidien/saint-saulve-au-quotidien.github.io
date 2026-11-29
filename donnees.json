@@ -275,7 +275,7 @@
     "day": "2026-11-29",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 6.1,
+    "precip_mm": 7.3,
     "precip_prob": 97,
     "tmax": 3,
     "tmin": 1,
@@ -288,9 +288,9 @@
     "label": "Brouillard",
     "precip_mm": 0.0,
     "precip_prob": 6,
-    "tmax": 6,
+    "tmax": 7,
     "tmin": 2,
-    "wind_kmh": 21
+    "wind_kmh": 18
    },
    {
     "code": 3,
@@ -300,7 +300,7 @@
     "precip_mm": 0.0,
     "precip_prob": 42,
     "tmax": 5,
-    "tmin": 2,
+    "tmin": 1,
     "wind_kmh": 21
    },
    {
