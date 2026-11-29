@@ -294,6 +294,10 @@ main { padding: 2rem 1rem 3rem; }
 
 .carte small { display: block; font-size: .8125rem; line-height: 1.4; color: var(--brun); }
 
+/* Les cartes sans date sûre, sous la frise. */
+
+.autres-cartes { margin-top: 2rem; }
+
 /* La frise : un vrai fil du temps, une date sous l'autre. */
 
 .frise { border-left: 3px solid var(--ambre); margin-left: .25rem; }
