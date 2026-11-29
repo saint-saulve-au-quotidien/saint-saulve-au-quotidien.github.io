@@ -275,10 +275,10 @@
     "day": "2026-11-29",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 7.1,
+    "precip_mm": 6.7,
     "precip_prob": 97,
     "tmax": 3,
-    "tmin": 0,
+    "tmin": 1,
     "wind_kmh": 22
    },
    {
@@ -288,9 +288,9 @@
     "label": "Brouillard",
     "precip_mm": 0.0,
     "precip_prob": 6,
-    "tmax": 6,
-    "tmin": 0,
-    "wind_kmh": 17
+    "tmax": 7,
+    "tmin": 1,
+    "wind_kmh": 19
    },
    {
     "code": 53,
