@@ -209,10 +209,7 @@
     "address": "125 Rue Jean Jaurès",
     "id": 59880003,
     "postcode": "59880",
-    "prices": {
-     "e10": 1.888,
-     "gazole": 2.014
-    },
+    "prices": {},
     "town": "Saint-Saulve"
    },
    {
