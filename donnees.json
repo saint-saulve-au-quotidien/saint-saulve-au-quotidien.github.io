@@ -147,10 +147,7 @@
     "address": "Chemin des Bourgeois",
     "id": 59300006,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.845,
-     "gazole": 1.951
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
@@ -176,10 +173,7 @@
     "address": "3 Boulevard Eisen",
     "id": 59300005,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.842,
-     "gazole": 2.218
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
