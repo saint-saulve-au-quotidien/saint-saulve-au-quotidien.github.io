@@ -223,7 +223,9 @@
     "address": "221 avenue Jean Jaurès",
     "id": 59243002,
     "postcode": "59243",
-    "prices": {},
+    "prices": {
+     "gazole": 1.963
+    },
     "town": "Quarouble"
    },
    {
@@ -249,27 +251,27 @@
     "precip_prob": 0,
     "tmax": 6,
     "tmin": 2,
-    "wind_kmh": 20
+    "wind_kmh": 19
    },
    {
     "code": 51,
     "day": "2026-12-01",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 32,
+    "precip_mm": 0.5,
+    "precip_prob": 48,
     "tmax": 5,
     "tmin": 3,
-    "wind_kmh": 24
+    "wind_kmh": 23
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-02",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 1.45,
-    "precip_prob": 39,
-    "tmax": 7,
+    "label": "Bruine",
+    "precip_mm": 1.0,
+    "precip_prob": 47,
+    "tmax": 8,
     "tmin": 5,
     "wind_kmh": 22
    },
@@ -278,11 +280,11 @@
     "day": "2026-12-03",
     "emoji": "☁️",
     "label": "Ciel couvert",
-    "precip_mm": 0.05,
+    "precip_mm": 0.03,
     "precip_prob": 43,
     "tmax": 9,
     "tmin": 5,
-    "wind_kmh": 15
+    "wind_kmh": 14
    },
    {
     "code": 3,
@@ -290,7 +292,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 6,
+    "precip_prob": 2,
     "tmax": 7,
     "tmin": 3,
     "wind_kmh": 7
@@ -301,7 +303,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
+    "precip_prob": 4,
     "tmax": 6,
     "tmin": 3,
     "wind_kmh": 7
