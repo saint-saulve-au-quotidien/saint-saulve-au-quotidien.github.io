@@ -255,10 +255,10 @@
     "emoji": "🌫️",
     "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 0,
+    "precip_prob": 1,
     "tmax": 6,
     "tmin": 2,
-    "wind_kmh": 18
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -266,7 +266,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 33,
+    "precip_prob": 23,
     "tmax": 5,
     "tmin": 3,
     "wind_kmh": 23
@@ -277,9 +277,9 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.1,
-    "precip_prob": 52,
-    "tmax": 9,
-    "tmin": 4,
+    "precip_prob": 24,
+    "tmax": 8,
+    "tmin": 5,
     "wind_kmh": 21
    },
    {
@@ -288,7 +288,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 55,
+    "precip_prob": 29,
     "tmax": 9,
     "tmin": 6,
     "wind_kmh": 13
@@ -299,7 +299,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
+    "precip_prob": 0,
     "tmax": 7,
     "tmin": 3,
     "wind_kmh": 9
@@ -310,7 +310,7 @@
     "emoji": "🌫️",
     "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 0,
+    "precip_prob": 4,
     "tmax": 4,
     "tmin": 1,
     "wind_kmh": 5
