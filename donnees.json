@@ -121,8 +121,8 @@
     "id": 59770002,
     "postcode": "59770",
     "prices": {
-     "e10": 1.862,
-     "gazole": 1.958
+     "e10": 1.847,
+     "gazole": 2.015
     },
     "town": "Marly"
    },
@@ -147,7 +147,9 @@
     "address": "Chemin des Bourgeois",
     "id": 59300006,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "gazole": 1.939
+    },
     "town": "Valenciennes"
    },
    {
@@ -200,7 +202,9 @@
     "address": "10 RUE JEAN JAURES",
     "id": 59278003,
     "postcode": "59278",
-    "prices": {},
+    "prices": {
+     "gazole": 1.971
+    },
     "town": "Escautpont"
    },
    {
@@ -255,37 +259,37 @@
     "wind_kmh": 19
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-01",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.2,
+    "precip_prob": 23,
+    "tmax": 5,
+    "tmin": 3,
+    "wind_kmh": 23
+   },
+   {
+    "code": 3,
+    "day": "2026-12-02",
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 23,
-    "tmax": 4,
-    "tmin": 3,
-    "wind_kmh": 22
-   },
-   {
-    "code": 51,
-    "day": "2026-12-02",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.1,
     "precip_prob": 24,
-    "tmax": 8,
-    "tmin": 4,
+    "tmax": 9,
+    "tmin": 5,
     "wind_kmh": 21
    },
    {
-    "code": 3,
+    "code": 53,
     "day": "2026-12-03",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 2.3,
     "precip_prob": 29,
     "tmax": 9,
-    "tmin": 6,
-    "wind_kmh": 13
+    "tmin": 7,
+    "wind_kmh": 14
    },
    {
     "code": 3,
@@ -294,20 +298,20 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 7,
-    "tmin": 3,
-    "wind_kmh": 9
+    "tmax": 9,
+    "tmin": 6,
+    "wind_kmh": 5
    },
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-05",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 4,
-    "tmax": 4,
-    "tmin": 1,
-    "wind_kmh": 5
+    "tmax": 8,
+    "tmin": 3,
+    "wind_kmh": 7
    },
    {
     "code": 3,
@@ -316,9 +320,9 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 4,
-    "tmax": 4,
+    "tmax": 6,
     "tmin": 1,
-    "wind_kmh": 4
+    "wind_kmh": 5
    }
   ],
   "read_on": "2026-11-30"
