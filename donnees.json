@@ -183,8 +183,8 @@
     "id": 59300013,
     "postcode": "59300",
     "prices": {
-     "e10": 1.888,
-     "gazole": 1.948
+     "e10": 1.878,
+     "gazole": 1.953
     },
     "town": "Valenciennes"
    },
@@ -202,9 +202,7 @@
     "address": "10 RUE JEAN JAURES",
     "id": 59278003,
     "postcode": "59278",
-    "prices": {
-     "gazole": 1.971
-    },
+    "prices": {},
     "town": "Escautpont"
    },
    {
@@ -228,9 +226,7 @@
     "address": "221 avenue Jean Jaurès",
     "id": 59243002,
     "postcode": "59243",
-    "prices": {
-     "gazole": 1.975
-    },
+    "prices": {},
     "town": "Quarouble"
    },
    {
@@ -253,8 +249,8 @@
     "emoji": "🌫️",
     "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 1,
-    "tmax": 6,
+    "precip_prob": 0,
+    "tmax": 5,
     "tmin": 2,
     "wind_kmh": 19
    },
@@ -263,19 +259,19 @@
     "day": "2026-12-01",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.2,
-    "precip_prob": 23,
+    "precip_mm": 0.1,
+    "precip_prob": 32,
     "tmax": 5,
     "tmin": 3,
-    "wind_kmh": 23
+    "wind_kmh": 24
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-02",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
-    "precip_prob": 24,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.1,
+    "precip_prob": 39,
     "tmax": 9,
     "tmin": 5,
     "wind_kmh": 21
@@ -286,7 +282,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 2.3,
-    "precip_prob": 29,
+    "precip_prob": 43,
     "tmax": 9,
     "tmin": 7,
     "wind_kmh": 14
@@ -297,7 +293,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 0,
+    "precip_prob": 6,
     "tmax": 9,
     "tmin": 6,
     "wind_kmh": 5
@@ -308,7 +304,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 4,
+    "precip_prob": 2,
     "tmax": 8,
     "tmin": 3,
     "wind_kmh": 7
@@ -319,7 +315,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 4,
+    "precip_prob": 8,
     "tmax": 6,
     "tmin": 1,
     "wind_kmh": 5
