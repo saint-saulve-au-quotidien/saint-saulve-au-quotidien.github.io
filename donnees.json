@@ -101,10 +101,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-60/"
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  },
  "carburants": {
-  "read_on": "2026-11-30",
+  "read_on": "2026-12-01",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -157,8 +157,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.807,
-     "gazole": 1.93
+     "e10": 1.821,
+     "gazole": 1.928
     },
     "town": "Valenciennes"
    },
@@ -167,7 +167,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.93
+     "e10": 1.821,
+     "gazole": 1.928
     },
     "town": "Valenciennes"
    },
