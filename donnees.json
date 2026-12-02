@@ -206,7 +206,8 @@
     "id": 59278003,
     "postcode": "59278",
     "prices": {
-     "gazole": 1.971
+     "e10": 1.879,
+     "gazole": 1.989
     },
     "town": "Escautpont"
    },
@@ -250,13 +251,13 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-02",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 0.6,
+    "label": "Bruine faible",
+    "precip_mm": 0.2,
     "precip_prob": 46,
-    "tmax": 9,
+    "tmax": 8,
     "tmin": 5,
     "wind_kmh": 23
    },
@@ -265,22 +266,22 @@
     "day": "2026-12-03",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.2,
+    "precip_mm": 0.1,
     "precip_prob": 47,
     "tmax": 9,
-    "tmin": 4,
-    "wind_kmh": 15
+    "tmin": 6,
+    "wind_kmh": 16
    },
    {
     "code": 51,
     "day": "2026-12-04",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.45,
+    "precip_mm": 0.2,
     "precip_prob": 6,
-    "tmax": 7,
+    "tmax": 9,
     "tmin": 5,
-    "wind_kmh": 7
+    "wind_kmh": 9
    },
    {
     "code": 45,
