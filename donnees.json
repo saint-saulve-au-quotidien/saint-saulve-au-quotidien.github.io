@@ -3,15 +3,6 @@
   "events": [
    {
     "all_day": false,
-    "end": "2026-12-01T21:00:00+01:00",
-    "place": "Salle des Fêtes",
-    "source": "Mairie de Saint-Saulve",
-    "start": "2026-12-01T18:15:00+01:00",
-    "title": "SOIRÉE PARENTALITÉ : Spectacle « PARENT 2 »",
-    "url": "https://www.ville-saint-saulve.fr/event/soiree-parentalite-spectacle-parent-2/"
-   },
-   {
-    "all_day": false,
     "end": "2026-12-06T17:00:00+01:00",
     "place": "O’Centr’Halle",
     "source": "Mairie de Saint-Saulve",
@@ -110,10 +101,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "carburants": {
-  "read_on": "2026-12-01",
+  "read_on": "2026-12-02",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -166,8 +157,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.821,
-     "gazole": 1.928
+     "e10": 1.822,
+     "gazole": 1.939
     },
     "town": "Valenciennes"
    },
@@ -176,8 +167,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "e10": 1.821,
-     "gazole": 1.928
+     "e10": 1.822,
+     "gazole": 1.939
     },
     "town": "Valenciennes"
    },
@@ -261,56 +252,45 @@
   "days": [
    {
     "code": 51,
-    "day": "2026-12-01",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 20,
-    "tmax": 5,
-    "tmin": 3,
-    "wind_kmh": 23
-   },
-   {
-    "code": 51,
     "day": "2026-12-02",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 50,
+    "precip_mm": 0.1,
+    "precip_prob": 70,
     "tmax": 8,
     "tmin": 5,
-    "wind_kmh": 21
+    "wind_kmh": 22
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-03",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
-    "precip_prob": 57,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.2,
+    "precip_prob": 74,
     "tmax": 8,
-    "tmin": 6,
-    "wind_kmh": 13
+    "tmin": 7,
+    "wind_kmh": 14
    },
    {
-    "code": 3,
+    "code": 45,
     "day": "2026-12-04",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
+    "emoji": "🌫️",
+    "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 6,
+    "precip_prob": 4,
     "tmax": 9,
-    "tmin": 3,
-    "wind_kmh": 7
+    "tmin": 5,
+    "wind_kmh": 8
    },
    {
-    "code": 3,
+    "code": 45,
     "day": "2026-12-05",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
+    "emoji": "🌫️",
+    "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 1,
-    "tmax": 5,
+    "precip_prob": 0,
+    "tmax": 6,
     "tmin": 1,
     "wind_kmh": 8
    },
@@ -322,8 +302,8 @@
     "precip_mm": 0.0,
     "precip_prob": 2,
     "tmax": 4,
-    "tmin": -1,
-    "wind_kmh": 11
+    "tmin": 0,
+    "wind_kmh": 10
    },
    {
     "code": 3,
@@ -331,13 +311,24 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 4,
-    "tmax": 3,
-    "tmin": 0,
+    "precip_prob": 2,
+    "tmax": 2,
+    "tmin": -2,
+    "wind_kmh": 11
+   },
+   {
+    "code": 45,
+    "day": "2026-12-08",
+    "emoji": "🌫️",
+    "label": "Brouillard",
+    "precip_mm": 0.0,
+    "precip_prob": 8,
+    "tmax": 2,
+    "tmin": -1,
     "wind_kmh": 13
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "station_names": {
   "59243002": {
