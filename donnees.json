@@ -256,21 +256,21 @@
     "day": "2026-12-02",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.2,
+    "precip_mm": 1.4,
     "precip_prob": 59,
     "tmax": 8,
     "tmin": 5,
     "wind_kmh": 23
    },
    {
-    "code": 53,
+    "code": 63,
     "day": "2026-12-03",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.9,
+    "emoji": "🌧️",
+    "label": "Pluie",
+    "precip_mm": 7.0,
     "precip_prob": 51,
-    "tmax": 8,
-    "tmin": 7,
+    "tmax": 7,
+    "tmin": 6,
     "wind_kmh": 16
    },
    {
@@ -278,11 +278,11 @@
     "day": "2026-12-04",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.3,
+    "precip_mm": 2.4,
     "precip_prob": 8,
     "tmax": 7,
-    "tmin": 6,
-    "wind_kmh": 7
+    "tmin": 5,
+    "wind_kmh": 9
    },
    {
     "code": 3,
@@ -291,7 +291,7 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 2,
-    "tmax": 7,
+    "tmax": 6,
     "tmin": 1,
     "wind_kmh": 7
    },
