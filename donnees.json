@@ -233,6 +233,7 @@
     "id": 59243002,
     "postcode": "59243",
     "prices": {
+     "e10": 1.842,
      "gazole": 1.963
     },
     "town": "Quarouble"
@@ -251,37 +252,37 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-02",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 0.7,
+    "label": "Bruine faible",
+    "precip_mm": 0.5,
     "precip_prob": 59,
-    "tmax": 8,
+    "tmax": 9,
     "tmin": 5,
     "wind_kmh": 23
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-03",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.8,
+    "label": "Bruine faible",
+    "precip_mm": 0.2,
     "precip_prob": 39,
     "tmax": 9,
     "tmin": 6,
-    "wind_kmh": 14
+    "wind_kmh": 16
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-04",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.5,
+    "label": "Bruine",
+    "precip_mm": 2.0,
     "precip_prob": 10,
-    "tmax": 8,
-    "tmin": 3,
-    "wind_kmh": 6
+    "tmax": 7,
+    "tmin": 4,
+    "wind_kmh": 7
    },
    {
     "code": 45,
