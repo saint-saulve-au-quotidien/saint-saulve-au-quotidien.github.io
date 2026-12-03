@@ -110,7 +110,9 @@
     "address": "36 AV DE ST AMAND",
     "id": 59300021,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.949
+    },
     "town": "Valenciennes"
    },
    {
@@ -188,7 +190,7 @@
     "postcode": "59300",
     "prices": {
      "e10": 1.878,
-     "gazole": 1.953
+     "gazole": 1.954
     },
     "town": "Valenciennes"
    },
@@ -226,7 +228,10 @@
     "address": "59 Avenue de Verdun",
     "id": 59300026,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.907,
+     "gazole": 1.997
+    },
     "town": "Valenciennes"
    },
    {
@@ -254,37 +259,37 @@
  "meteo": {
   "days": [
    {
-    "code": 61,
+    "code": 53,
     "day": "2026-12-03",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 7.9,
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 1.9,
     "precip_prob": 27,
     "tmax": 8,
     "tmin": 6,
     "wind_kmh": 17
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-04",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 4.1,
+    "label": "Bruine faible",
+    "precip_mm": 1.6,
     "precip_prob": 17,
     "tmax": 7,
-    "tmin": 6,
-    "wind_kmh": 6
+    "tmin": 5,
+    "wind_kmh": 7
    },
    {
-    "code": 51,
+    "code": 45,
     "day": "2026-12-05",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.1,
+    "emoji": "🌫️",
+    "label": "Brouillard",
+    "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 6,
+    "tmax": 7,
     "tmin": 2,
-    "wind_kmh": 10
+    "wind_kmh": 12
    },
    {
     "code": 45,
@@ -373,6 +378,10 @@
   "59300023": {
    "name": "Relais dentellieres",
    "read_on": "2026-11-05"
+  },
+  "59300026": {
+   "name": "AUCHAN SUPERMARCHE VALENCIENNES",
+   "read_on": "2026-12-03"
   },
   "59770002": {
    "name": "Carrefour Market",
