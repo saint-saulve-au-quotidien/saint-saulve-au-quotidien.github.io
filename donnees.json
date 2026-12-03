@@ -239,8 +239,7 @@
     "id": 59243002,
     "postcode": "59243",
     "prices": {
-     "e10": 1.842,
-     "gazole": 1.963
+     "e10": 1.842
     },
     "town": "Quarouble"
    },
@@ -263,9 +262,9 @@
     "day": "2026-12-03",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.5,
+    "precip_mm": 1.8,
     "precip_prob": 27,
-    "tmax": 8,
+    "tmax": 9,
     "tmin": 7,
     "wind_kmh": 17
    },
@@ -274,9 +273,9 @@
     "day": "2026-12-04",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.5,
-    "precip_prob": 17,
-    "tmax": 7,
+    "precip_mm": 1.0,
+    "precip_prob": 22,
+    "tmax": 8,
     "tmin": 6,
     "wind_kmh": 8
    },
@@ -287,9 +286,9 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 6,
-    "tmin": 3,
-    "wind_kmh": 11
+    "tmax": 7,
+    "tmin": 4,
+    "wind_kmh": 10
    },
    {
     "code": 3,
@@ -297,7 +296,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
+    "precip_prob": 4,
     "tmax": 6,
     "tmin": 2,
     "wind_kmh": 13
@@ -308,7 +307,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 0,
+    "precip_prob": 2,
     "tmax": 5,
     "tmin": -1,
     "wind_kmh": 9
@@ -319,7 +318,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 18,
+    "precip_prob": 16,
     "tmax": 5,
     "tmin": -1,
     "wind_kmh": 12
