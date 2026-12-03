@@ -177,7 +177,7 @@
     "id": 59300005,
     "postcode": "59300",
     "prices": {
-     "e10": 1.831,
+     "e10": 1.83,
      "gazole": 2.132
     },
     "town": "Valenciennes"
@@ -197,8 +197,8 @@
     "id": 59770003,
     "postcode": "59770",
     "prices": {
-     "e10": 1.94,
-     "gazole": 2.086
+     "e10": 1.942,
+     "gazole": 2.088
     },
     "town": "Marly"
    },
@@ -244,7 +244,8 @@
     "id": 59300023,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.93
+     "e10": 1.821,
+     "gazole": 1.943
     },
     "town": "Valenciennes"
    }
@@ -253,37 +254,37 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-03",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.4,
+    "label": "Bruine faible",
+    "precip_mm": 0.9,
     "precip_prob": 27,
-    "tmax": 9,
-    "tmin": 6,
+    "tmax": 10,
+    "tmin": 7,
     "wind_kmh": 17
    },
    {
-    "code": 55,
+    "code": 53,
     "day": "2026-12-04",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 2.4,
+    "label": "Bruine",
+    "precip_mm": 2.3,
     "precip_prob": 8,
     "tmax": 7,
     "tmin": 6,
-    "wind_kmh": 9
+    "wind_kmh": 5
    },
    {
-    "code": 3,
+    "code": 45,
     "day": "2026-12-05",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
+    "emoji": "🌫️",
+    "label": "Brouillard",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 6,
+    "tmax": 7,
     "tmin": 2,
-    "wind_kmh": 10
+    "wind_kmh": 8
    },
    {
     "code": 45,
@@ -294,7 +295,7 @@
     "precip_prob": 0,
     "tmax": 2,
     "tmin": -1,
-    "wind_kmh": 9
+    "wind_kmh": 11
    },
    {
     "code": 3,
@@ -308,24 +309,24 @@
     "wind_kmh": 9
    },
    {
-    "code": 51,
+    "code": 61,
     "day": "2026-12-08",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.8,
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 4.3,
     "precip_prob": 10,
-    "tmax": 5,
-    "tmin": -2,
+    "tmax": 6,
+    "tmin": -1,
     "wind_kmh": 17
    },
    {
-    "code": 51,
+    "code": 80,
     "day": "2026-12-09",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 2.2,
+    "label": "Averses faibles",
+    "precip_mm": 14.0,
     "precip_prob": 33,
-    "tmax": 8,
+    "tmax": 9,
     "tmin": -1,
     "wind_kmh": 17
    }
