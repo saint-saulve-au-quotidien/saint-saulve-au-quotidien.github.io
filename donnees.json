@@ -180,7 +180,7 @@
     "postcode": "59300",
     "prices": {
      "e10": 1.83,
-     "gazole": 2.132
+     "gazole": 2.146
     },
     "town": "Valenciennes"
    },
@@ -259,48 +259,48 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-03",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.9,
+    "label": "Bruine faible",
+    "precip_mm": 1.0,
     "precip_prob": 27,
-    "tmax": 8,
-    "tmin": 6,
+    "tmax": 9,
+    "tmin": 7,
     "wind_kmh": 17
    },
    {
-    "code": 51,
+    "code": 55,
     "day": "2026-12-04",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 1.6,
+    "label": "Bruine dense",
+    "precip_mm": 4.0,
     "precip_prob": 17,
-    "tmax": 7,
-    "tmin": 5,
+    "tmax": 8,
+    "tmin": 6,
     "wind_kmh": 7
    },
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-05",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 7,
-    "tmin": 2,
+    "tmin": 3,
     "wind_kmh": 12
    },
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-06",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 2,
-    "tmax": 2,
-    "tmin": -1,
-    "wind_kmh": 11
+    "tmax": 6,
+    "tmin": 2,
+    "wind_kmh": 13
    },
    {
     "code": 3,
@@ -309,27 +309,27 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 2,
-    "tmin": -2,
+    "tmax": 5,
+    "tmin": -1,
     "wind_kmh": 9
    },
    {
-    "code": 61,
+    "code": 3,
     "day": "2026-12-08",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 4.3,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 18,
-    "tmax": 6,
+    "tmax": 5,
     "tmin": -1,
-    "wind_kmh": 17
+    "wind_kmh": 12
    },
    {
-    "code": 80,
+    "code": 51,
     "day": "2026-12-09",
     "emoji": "🌦️",
-    "label": "Averses faibles",
-    "precip_mm": 14.0,
+    "label": "Bruine faible",
+    "precip_mm": 3.0,
     "precip_prob": 40,
     "tmax": 9,
     "tmin": -1,
