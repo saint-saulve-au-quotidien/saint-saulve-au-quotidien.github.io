@@ -254,14 +254,14 @@
  "meteo": {
   "days": [
    {
-    "code": 61,
+    "code": 51,
     "day": "2026-12-03",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 8.1,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 1.4,
     "precip_prob": 27,
-    "tmax": 8,
-    "tmin": 6,
+    "tmax": 9,
+    "tmin": 5,
     "wind_kmh": 17
    },
    {
@@ -269,11 +269,11 @@
     "day": "2026-12-04",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.8,
+    "precip_mm": 1.4,
     "precip_prob": 8,
     "tmax": 7,
-    "tmin": 5,
-    "wind_kmh": 7
+    "tmin": 6,
+    "wind_kmh": 8
    },
    {
     "code": 45,
