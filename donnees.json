@@ -101,10 +101,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "carburants": {
-  "read_on": "2026-12-02",
+  "read_on": "2026-12-03",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -157,8 +157,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.822,
-     "gazole": 1.939
+     "e10": 1.821,
+     "gazole": 1.943
     },
     "town": "Valenciennes"
    },
@@ -167,7 +167,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.939
+     "e10": 1.821,
+     "gazole": 1.943
     },
     "town": "Valenciennes"
    },
@@ -252,37 +253,26 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
-    "day": "2026-12-02",
+    "code": 51,
+    "day": "2026-12-03",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.4,
-    "precip_prob": 59,
+    "label": "Bruine faible",
+    "precip_mm": 1.9,
+    "precip_prob": 41,
     "tmax": 8,
-    "tmin": 5,
-    "wind_kmh": 23
+    "tmin": 7,
+    "wind_kmh": 15
    },
    {
-    "code": 63,
-    "day": "2026-12-03",
+    "code": 61,
+    "day": "2026-12-04",
     "emoji": "🌧️",
-    "label": "Pluie",
-    "precip_mm": 7.0,
-    "precip_prob": 51,
+    "label": "Pluie faible",
+    "precip_mm": 5.9,
+    "precip_prob": 14,
     "tmax": 7,
     "tmin": 6,
-    "wind_kmh": 16
-   },
-   {
-    "code": 53,
-    "day": "2026-12-04",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.4,
-    "precip_prob": 8,
-    "tmax": 7,
-    "tmin": 5,
-    "wind_kmh": 9
+    "wind_kmh": 6
    },
    {
     "code": 3,
@@ -290,10 +280,10 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
+    "precip_prob": 0,
     "tmax": 6,
-    "tmin": 1,
-    "wind_kmh": 7
+    "tmin": 2,
+    "wind_kmh": 8
    },
    {
     "code": 45,
@@ -301,10 +291,10 @@
     "emoji": "🌫️",
     "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 2,
-    "tmax": 4,
-    "tmin": 0,
-    "wind_kmh": 11
+    "precip_prob": 0,
+    "tmax": 2,
+    "tmin": -1,
+    "wind_kmh": 9
    },
    {
     "code": 3,
@@ -313,23 +303,34 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 1,
-    "tmin": -3,
-    "wind_kmh": 8
+    "tmax": 2,
+    "tmin": -2,
+    "wind_kmh": 9
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-08",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 3.8,
-    "precip_prob": 9,
+    "label": "Bruine faible",
+    "precip_mm": 0.8,
+    "precip_prob": 10,
     "tmax": 5,
-    "tmin": -3,
-    "wind_kmh": 18
+    "tmin": -2,
+    "wind_kmh": 17
+   },
+   {
+    "code": 51,
+    "day": "2026-12-09",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 2.2,
+    "precip_prob": 33,
+    "tmax": 8,
+    "tmin": -1,
+    "wind_kmh": 17
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "station_names": {
   "59243002": {
