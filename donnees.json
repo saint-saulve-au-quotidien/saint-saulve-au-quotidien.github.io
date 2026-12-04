@@ -273,9 +273,9 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 6,
-    "tmin": 2,
-    "wind_kmh": 8
+    "tmax": 7,
+    "tmin": 5,
+    "wind_kmh": 12
    },
    {
     "code": 3,
@@ -285,8 +285,8 @@
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 5,
-    "tmin": 0,
-    "wind_kmh": 15
+    "tmin": 1,
+    "wind_kmh": 16
    },
    {
     "code": 45,
