@@ -264,7 +264,7 @@
     "precip_prob": 23,
     "tmax": 9,
     "tmin": 6,
-    "wind_kmh": 9
+    "wind_kmh": 7
    },
    {
     "code": 45,
@@ -273,9 +273,9 @@
     "label": "Brouillard",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 7,
+    "tmax": 6,
     "tmin": 1,
-    "wind_kmh": 9
+    "wind_kmh": 10
    },
    {
     "code": 45,
@@ -284,7 +284,7 @@
     "label": "Brouillard",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 5,
+    "tmax": 6,
     "tmin": 2,
     "wind_kmh": 13
    },
