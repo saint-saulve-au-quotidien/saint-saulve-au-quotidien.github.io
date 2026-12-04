@@ -264,7 +264,7 @@
     "precip_prob": 22,
     "tmax": 9,
     "tmin": 6,
-    "wind_kmh": 6
+    "wind_kmh": 8
    },
    {
     "code": 3,
@@ -275,18 +275,18 @@
     "precip_prob": 2,
     "tmax": 7,
     "tmin": 4,
-    "wind_kmh": 10
+    "wind_kmh": 11
    },
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-06",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 6,
-    "tmin": 2,
-    "wind_kmh": 14
+    "tmax": 5,
+    "tmin": 1,
+    "wind_kmh": 15
    },
    {
     "code": 3,
@@ -297,7 +297,7 @@
     "precip_prob": 0,
     "tmax": 5,
     "tmin": -1,
-    "wind_kmh": 8
+    "wind_kmh": 9
    },
    {
     "code": 45,
