@@ -101,10 +101,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "carburants": {
-  "read_on": "2026-12-04",
+  "read_on": "2026-12-05",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -256,17 +256,6 @@
  "meteo": {
   "days": [
    {
-    "code": 51,
-    "day": "2026-12-04",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.2,
-    "precip_prob": 22,
-    "tmax": 9,
-    "tmin": 6,
-    "wind_kmh": 7
-   },
-   {
     "code": 3,
     "day": "2026-12-05",
     "emoji": "☁️",
@@ -331,9 +320,20 @@
     "tmax": 8,
     "tmin": 3,
     "wind_kmh": 17
+   },
+   {
+    "code": 3,
+    "day": "2026-12-11",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
+    "precip_prob": 46,
+    "tmax": 6,
+    "tmin": -2,
+    "wind_kmh": 16
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "station_names": {
   "59243002": {
@@ -342,7 +342,7 @@
   },
   "59264001": {
    "name": "RELAIS D'ONNAING",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59278003": {
    "name": "Intermarché ESCAUTPONT",
@@ -354,7 +354,7 @@
   },
   "59300006": {
    "name": "STATION SERVICE AUCHAN VALENCIENNES",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300013": {
    "name": "SAS PETRO EST LECLERC VALENCIENNES",
@@ -366,11 +366,11 @@
   },
   "59300016": {
    "name": "RELAIS DENTELLIERES VALENCIENNES",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300021": {
    "name": "ESSO VALENCIENNES CROIX DANZIN",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300023": {
    "name": "Relais dentellieres",
@@ -382,7 +382,7 @@
   },
   "59770002": {
    "name": "Carrefour Market",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59770003": {
    "name": "Garage Barbusse",
