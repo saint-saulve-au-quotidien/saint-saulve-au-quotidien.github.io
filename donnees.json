@@ -130,8 +130,8 @@
     "id": 59264001,
     "postcode": "59264",
     "prices": {
-     "e10": 1.832,
-     "gazole": 1.944
+     "e10": 1.837,
+     "gazole": 1.954
     },
     "town": "Onnaing"
    },
@@ -263,8 +263,8 @@
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 7,
-    "tmin": 5,
-    "wind_kmh": 10
+    "tmin": 3,
+    "wind_kmh": 9
    },
    {
     "code": 3,
@@ -273,20 +273,20 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 6,
+    "tmax": 5,
     "tmin": 3,
-    "wind_kmh": 16
+    "wind_kmh": 13
    },
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-07",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 5,
     "tmin": -2,
-    "wind_kmh": 8
+    "wind_kmh": 12
    },
    {
     "code": 51,
