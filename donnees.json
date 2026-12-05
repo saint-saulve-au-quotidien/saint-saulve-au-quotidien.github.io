@@ -157,8 +157,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.82,
-     "gazole": 1.944
+     "e10": 1.824,
+     "gazole": 1.957
     },
     "town": "Valenciennes"
    },
@@ -167,8 +167,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "e10": 1.82,
-     "gazole": 1.944
+     "e10": 1.824,
+     "gazole": 1.957
     },
     "town": "Valenciennes"
    },
@@ -261,32 +261,32 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 0,
+    "precip_prob": 2,
     "tmax": 7,
-    "tmin": 5,
+    "tmin": 1,
+    "wind_kmh": 7
+   },
+   {
+    "code": 45,
+    "day": "2026-12-06",
+    "emoji": "🌫️",
+    "label": "Brouillard",
+    "precip_mm": 0.0,
+    "precip_prob": 0,
+    "tmax": 4,
+    "tmin": 0,
     "wind_kmh": 12
    },
    {
     "code": 3,
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 5,
-    "tmin": 1,
-    "wind_kmh": 16
-   },
-   {
-    "code": 45,
-    "day": "2026-12-07",
-    "emoji": "🌫️",
-    "label": "Brouillard",
-    "precip_mm": 0.0,
-    "precip_prob": 2,
-    "tmax": 1,
-    "tmin": -2,
-    "wind_kmh": 10
+    "tmax": 2,
+    "tmin": -1,
+    "wind_kmh": 9
    },
    {
     "code": 51,
@@ -294,30 +294,30 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.2,
-    "precip_prob": 7,
+    "precip_prob": 11,
     "tmax": 6,
-    "tmin": -1,
-    "wind_kmh": 16
+    "tmin": 0,
+    "wind_kmh": 15
    },
    {
     "code": 53,
     "day": "2026-12-09",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.8,
-    "precip_prob": 29,
+    "precip_mm": 2.9,
+    "precip_prob": 49,
     "tmax": 11,
-    "tmin": 5,
-    "wind_kmh": 20
+    "tmin": 6,
+    "wind_kmh": 17
    },
    {
     "code": 51,
     "day": "2026-12-10",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.2,
-    "precip_prob": 47,
-    "tmax": 8,
+    "precip_mm": 0.8,
+    "precip_prob": 60,
+    "tmax": 9,
     "tmin": 3,
     "wind_kmh": 17
    },
@@ -327,7 +327,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 46,
+    "precip_prob": 54,
     "tmax": 6,
     "tmin": -2,
     "wind_kmh": 16
@@ -346,11 +346,11 @@
   },
   "59278003": {
    "name": "Intermarché ESCAUTPONT",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300005": {
    "name": "ESSO VALENCIENNES",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300006": {
    "name": "STATION SERVICE AUCHAN VALENCIENNES",
@@ -358,11 +358,11 @@
   },
   "59300013": {
    "name": "SAS PETRO EST LECLERC VALENCIENNES",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300015": {
    "name": "RELAIS VALENCIENNES",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300016": {
    "name": "RELAIS DENTELLIERES VALENCIENNES",
@@ -386,7 +386,7 @@
   },
   "59770003": {
    "name": "Garage Barbusse",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59860003": {
    "name": "SUPER U BRUAY SUR L ESCAUT",
