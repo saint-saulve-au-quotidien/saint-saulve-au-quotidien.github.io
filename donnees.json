@@ -261,32 +261,32 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
-    "tmax": 7,
-    "tmin": 1,
-    "wind_kmh": 7
-   },
-   {
-    "code": 45,
-    "day": "2026-12-06",
-    "emoji": "🌫️",
-    "label": "Brouillard",
-    "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 4,
-    "tmin": 0,
-    "wind_kmh": 12
+    "tmax": 7,
+    "tmin": 2,
+    "wind_kmh": 10
    },
    {
     "code": 3,
-    "day": "2026-12-07",
+    "day": "2026-12-06",
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
+    "tmax": 5,
+    "tmin": 2,
+    "wind_kmh": 15
+   },
+   {
+    "code": 45,
+    "day": "2026-12-07",
+    "emoji": "🌫️",
+    "label": "Brouillard",
+    "precip_mm": 0.0,
+    "precip_prob": 0,
     "tmax": 2,
     "tmin": -1,
-    "wind_kmh": 9
+    "wind_kmh": 10
    },
    {
     "code": 51,
@@ -294,7 +294,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.2,
-    "precip_prob": 11,
+    "precip_prob": 8,
     "tmax": 6,
     "tmin": 0,
     "wind_kmh": 15
@@ -305,7 +305,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 2.9,
-    "precip_prob": 49,
+    "precip_prob": 57,
     "tmax": 11,
     "tmin": 6,
     "wind_kmh": 17
@@ -316,7 +316,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.8,
-    "precip_prob": 60,
+    "precip_prob": 58,
     "tmax": 9,
     "tmin": 3,
     "wind_kmh": 17
@@ -338,7 +338,7 @@
  "station_names": {
   "59243002": {
    "name": "NETTO QUAROUBLE",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59264001": {
    "name": "RELAIS D'ONNAING",
@@ -374,7 +374,7 @@
   },
   "59300023": {
    "name": "Relais dentellieres",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   },
   "59300026": {
    "name": "AUCHAN SUPERMARCHE VALENCIENNES",
@@ -394,7 +394,7 @@
   },
   "59880003": {
    "name": "AUCHAN SUPERMARCHE ST SAULVE",
-   "read_on": "2026-11-05"
+   "read_on": "2026-12-05"
   }
  }
 }
