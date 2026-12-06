@@ -234,7 +234,7 @@
     "precip_prob": 0,
     "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 12
+    "wind_kmh": 11
    },
    {
     "code": 3,
@@ -245,7 +245,7 @@
     "precip_prob": 0,
     "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 12
+    "wind_kmh": 9
    },
    {
     "code": 3,
@@ -254,16 +254,16 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 14,
-    "tmax": 4,
+    "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 12
+    "wind_kmh": 14
    },
    {
     "code": 53,
     "day": "2026-12-09",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.25,
+    "precip_mm": 3.32,
     "precip_prob": 75,
     "tmax": 10,
     "tmin": 4,
