@@ -234,7 +234,7 @@
     "precip_prob": 0,
     "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 12
+    "wind_kmh": 14
    },
    {
     "code": 3,
@@ -252,7 +252,7 @@
     "day": "2026-12-08",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.1,
+    "precip_mm": 0.25,
     "precip_prob": 31,
     "tmax": 5,
     "tmin": 0,
@@ -263,7 +263,7 @@
     "day": "2026-12-09",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.4,
+    "precip_mm": 3.52,
     "precip_prob": 71,
     "tmax": 10,
     "tmin": 5,
