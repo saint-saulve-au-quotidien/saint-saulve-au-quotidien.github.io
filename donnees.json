@@ -150,7 +150,6 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "e10": 1.824,
      "gazole": 1.957
     },
     "town": "Valenciennes"
@@ -243,16 +242,16 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 5,
+    "tmax": 4,
     "tmin": 0,
-    "wind_kmh": 9
+    "wind_kmh": 10
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-08",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.1,
     "precip_prob": 14,
     "tmax": 4,
     "tmin": 0,
@@ -263,9 +262,9 @@
     "day": "2026-12-09",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.57,
+    "precip_mm": 3.75,
     "precip_prob": 75,
-    "tmax": 10,
+    "tmax": 11,
     "tmin": 3,
     "wind_kmh": 19
    },
@@ -274,33 +273,33 @@
     "day": "2026-12-10",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 5.5,
+    "precip_mm": 6.5,
     "precip_prob": 91,
     "tmax": 11,
     "tmin": 6,
-    "wind_kmh": 22
+    "wind_kmh": 21
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-11",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 2.1,
+    "label": "Bruine",
+    "precip_mm": 2.6,
     "precip_prob": 43,
-    "tmax": 8,
-    "tmin": 3,
-    "wind_kmh": 17
+    "tmax": 10,
+    "tmin": 4,
+    "wind_kmh": 19
    },
    {
-    "code": 2,
+    "code": 3,
     "day": "2026-12-12",
-    "emoji": "⛅",
-    "label": "Éclaircies",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 14,
-    "tmax": 5,
-    "tmin": -1,
-    "wind_kmh": 10
+    "tmax": 8,
+    "tmin": 2,
+    "wind_kmh": 9
    }
   ],
   "read_on": "2026-12-06"
