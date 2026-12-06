@@ -12,24 +12,6 @@
    },
    {
     "all_day": false,
-    "end": "2026-12-05T17:00:00+01:00",
-    "place": "Salle des Fêtes",
-    "source": "Mairie de Saint-Saulve",
-    "start": "2026-12-05T09:00:00+01:00",
-    "title": "BROCANTE AMICALE DU ROLEUR",
-    "url": "https://www.ville-saint-saulve.fr/event/brocante-amicale-du-roleur/"
-   },
-   {
-    "all_day": false,
-    "end": "2026-12-05T12:00:00+01:00",
-    "place": "Espace Cécile Gallez",
-    "source": "Mairie de Saint-Saulve",
-    "start": "2026-12-05T10:00:00+01:00",
-    "title": "ASSMAT’DATING",
-    "url": "https://www.ville-saint-saulve.fr/event/assmatdating-3/"
-   },
-   {
-    "all_day": false,
     "end": null,
     "place": "Salle des Fêtes",
     "source": "Mairie de Saint-Saulve",
@@ -101,10 +83,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "carburants": {
-  "read_on": "2026-12-05",
+  "read_on": "2026-12-06",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -198,7 +180,6 @@
     "id": 59770003,
     "postcode": "59770",
     "prices": {
-     "e10": 1.982,
      "gazole": 2.09
     },
     "town": "Marly"
@@ -250,25 +231,14 @@
   "days": [
    {
     "code": 3,
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 7,
-    "tmin": 1,
-    "wind_kmh": 8
-   },
-   {
-    "code": 45,
-    "day": "2026-12-06",
-    "emoji": "🌫️",
-    "label": "Brouillard",
-    "precip_mm": 0.0,
-    "precip_prob": 0,
     "tmax": 4,
     "tmin": 0,
-    "wind_kmh": 13
+    "wind_kmh": 15
    },
    {
     "code": 3,
@@ -277,56 +247,67 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 3,
+    "tmax": 4,
     "tmin": -1,
-    "wind_kmh": 8
+    "wind_kmh": 10
    },
    {
     "code": 53,
     "day": "2026-12-08",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 0.5,
-    "precip_prob": 13,
-    "tmax": 5,
-    "tmin": -1,
+    "precip_mm": 0.6,
+    "precip_prob": 33,
+    "tmax": 6,
+    "tmin": 0,
     "wind_kmh": 15
    },
    {
-    "code": 80,
+    "code": 53,
     "day": "2026-12-09",
     "emoji": "🌦️",
-    "label": "Averses faibles",
-    "precip_mm": 4.7,
-    "precip_prob": 59,
-    "tmax": 11,
-    "tmin": 5,
-    "wind_kmh": 20
-   },
-   {
-    "code": 80,
-    "day": "2026-12-10",
-    "emoji": "🌦️",
-    "label": "Averses faibles",
-    "precip_mm": 10.3,
-    "precip_prob": 61,
+    "label": "Bruine",
+    "precip_mm": 3.5,
+    "precip_prob": 67,
     "tmax": 11,
     "tmin": 6,
-    "wind_kmh": 23
+    "wind_kmh": 21
+   },
+   {
+    "code": 61,
+    "day": "2026-12-10",
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 9.7,
+    "precip_prob": 65,
+    "tmax": 8,
+    "tmin": 3,
+    "wind_kmh": 19
+   },
+   {
+    "code": 85,
+    "day": "2026-12-11",
+    "emoji": "🌨️",
+    "label": "Averses de neige",
+    "precip_mm": 3.3,
+    "precip_prob": 40,
+    "tmax": 7,
+    "tmin": 3,
+    "wind_kmh": 25
    },
    {
     "code": 51,
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.2,
-    "precip_prob": 36,
-    "tmax": 8,
-    "tmin": 4,
-    "wind_kmh": 19
+    "precip_mm": 0.2,
+    "precip_prob": 14,
+    "tmax": 6,
+    "tmin": 0,
+    "wind_kmh": 7
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "station_names": {
   "59243002": {
