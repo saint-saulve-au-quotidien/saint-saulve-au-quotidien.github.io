@@ -237,7 +237,7 @@
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 5,
-    "tmin": 3,
+    "tmin": 0,
     "wind_kmh": 14
    },
    {
@@ -247,9 +247,9 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 5,
-    "tmin": 0,
-    "wind_kmh": 12
+    "tmax": 4,
+    "tmin": -1,
+    "wind_kmh": 11
    },
    {
     "code": 53,
@@ -257,7 +257,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 0.6,
-    "precip_prob": 33,
+    "precip_prob": 30,
     "tmax": 6,
     "tmin": 0,
     "wind_kmh": 15
@@ -279,7 +279,7 @@
     "emoji": "🌧️",
     "label": "Pluie faible",
     "precip_mm": 9.7,
-    "precip_prob": 65,
+    "precip_prob": 62,
     "tmax": 8,
     "tmin": 3,
     "wind_kmh": 19
@@ -290,7 +290,7 @@
     "emoji": "🌨️",
     "label": "Averses de neige",
     "precip_mm": 3.3,
-    "precip_prob": 40,
+    "precip_prob": 43,
     "tmax": 7,
     "tmin": 3,
     "wind_kmh": 25
