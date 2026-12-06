@@ -243,7 +243,7 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
-    "tmax": 4,
+    "tmax": 5,
     "tmin": 0,
     "wind_kmh": 9
    },
@@ -256,17 +256,17 @@
     "precip_prob": 14,
     "tmax": 4,
     "tmin": 0,
-    "wind_kmh": 13
+    "wind_kmh": 12
    },
    {
-    "code": 55,
+    "code": 53,
     "day": "2026-12-09",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 3.55,
+    "label": "Bruine",
+    "precip_mm": 3.57,
     "precip_prob": 75,
     "tmax": 10,
-    "tmin": 2,
+    "tmin": 3,
     "wind_kmh": 19
    },
    {
