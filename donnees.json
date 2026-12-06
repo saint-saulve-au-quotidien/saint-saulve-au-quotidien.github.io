@@ -241,15 +241,15 @@
     "wind_kmh": 14
    },
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-07",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 4,
-    "tmin": -1,
-    "wind_kmh": 10
+    "tmin": 0,
+    "wind_kmh": 12
    },
    {
     "code": 51,
@@ -259,7 +259,7 @@
     "precip_mm": 0.3,
     "precip_prob": 30,
     "tmax": 5,
-    "tmin": 0,
+    "tmin": 1,
     "wind_kmh": 12
    },
    {
