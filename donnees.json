@@ -219,33 +219,33 @@
     "wind_kmh": 10
    },
    {
-    "code": 51,
+    "code": 3,
     "day": "2026-12-08",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.1,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 6,
     "tmax": 4,
     "tmin": 0,
     "wind_kmh": 12
    },
    {
-    "code": 55,
+    "code": 53,
     "day": "2026-12-09",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 4.7,
+    "label": "Bruine",
+    "precip_mm": 3.7,
     "precip_prob": 59,
-    "tmax": 11,
+    "tmax": 10,
     "tmin": 3,
-    "wind_kmh": 18
+    "wind_kmh": 16
    },
    {
     "code": 80,
     "day": "2026-12-10",
     "emoji": "🌦️",
     "label": "Averses faibles",
-    "precip_mm": 7.72,
+    "precip_mm": 7.87,
     "precip_prob": 100,
     "tmax": 11,
     "tmin": 8,
