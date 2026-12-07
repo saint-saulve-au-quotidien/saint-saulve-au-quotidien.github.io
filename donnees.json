@@ -139,7 +139,7 @@
     "postcode": "59300",
     "prices": {
      "e10": 1.833,
-     "gazole": 2.146
+     "gazole": 2.162
     },
     "town": "Valenciennes"
    },
@@ -148,7 +148,7 @@
     "id": 59300013,
     "postcode": "59300",
     "prices": {
-     "e10": 1.878,
+     "e10": 1.889,
      "gazole": 1.966
     },
     "town": "Valenciennes"
@@ -166,7 +166,9 @@
     "address": "10 RUE JEAN JAURES",
     "id": 59278003,
     "postcode": "59278",
-    "prices": {},
+    "prices": {
+     "gazole": 1.969
+    },
     "town": "Escautpont"
    },
    {
@@ -205,10 +207,10 @@
  "meteo": {
   "days": [
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-07",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 3,
@@ -216,26 +218,26 @@
     "wind_kmh": 10
    },
    {
-    "code": 51,
+    "code": 3,
     "day": "2026-12-08",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.2,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 4,
-    "tmax": 5,
+    "tmax": 4,
     "tmin": 0,
-    "wind_kmh": 12
+    "wind_kmh": 13
    },
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-09",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 3.45,
+    "label": "Bruine dense",
+    "precip_mm": 4.2,
     "precip_prob": 57,
     "tmax": 11,
     "tmin": 3,
-    "wind_kmh": 19
+    "wind_kmh": 18
    },
    {
     "code": 55,
