@@ -85,8 +85,8 @@
     "id": 59770002,
     "postcode": "59770",
     "prices": {
-     "e10": 1.907,
-     "gazole": 2.001
+     "e10": 1.913,
+     "gazole": 1.999
     },
     "town": "Marly"
    },
@@ -208,81 +208,81 @@
  "meteo": {
   "days": [
    {
-    "code": 45,
+    "code": 3,
     "day": "2026-12-07",
-    "emoji": "🌫️",
-    "label": "Brouillard",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 3,
-    "tmin": -1,
+    "tmin": 0,
     "wind_kmh": 10
    },
    {
-    "code": 51,
+    "code": 3,
     "day": "2026-12-08",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.1,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 4,
-    "tmax": 5,
-    "tmin": 1,
-    "wind_kmh": 11
+    "tmax": 3,
+    "tmin": 0,
+    "wind_kmh": 12
    },
    {
     "code": 53,
     "day": "2026-12-09",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.53,
+    "precip_mm": 1.9,
     "precip_prob": 57,
-    "tmax": 11,
+    "tmax": 10,
     "tmin": 3,
     "wind_kmh": 18
    },
    {
-    "code": 80,
+    "code": 55,
     "day": "2026-12-10",
     "emoji": "🌦️",
-    "label": "Averses faibles",
+    "label": "Bruine dense",
     "precip_mm": 5.4,
     "precip_prob": 92,
-    "tmax": 12,
-    "tmin": 6,
-    "wind_kmh": 24
+    "tmax": 11,
+    "tmin": 7,
+    "wind_kmh": 22
    },
    {
     "code": 51,
     "day": "2026-12-11",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.5,
+    "precip_mm": 0.8,
     "precip_prob": 54,
     "tmax": 9,
-    "tmin": 5,
-    "wind_kmh": 17
+    "tmin": 3,
+    "wind_kmh": 16
    },
    {
-    "code": 51,
+    "code": 3,
     "day": "2026-12-12",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 2.0,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 19,
     "tmax": 7,
-    "tmin": 2,
+    "tmin": 1,
     "wind_kmh": 10
    },
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-13",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 4.0,
+    "label": "Bruine dense",
+    "precip_mm": 7.8,
     "precip_prob": 48,
-    "tmax": 10,
+    "tmax": 9,
     "tmin": 1,
-    "wind_kmh": 17
+    "wind_kmh": 30
    }
   ],
   "read_on": "2026-12-07"
