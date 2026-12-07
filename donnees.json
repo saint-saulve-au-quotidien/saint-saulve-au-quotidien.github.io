@@ -236,18 +236,18 @@
     "day": "2026-12-09",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 2.9,
+    "precip_mm": 5.9,
     "precip_prob": 59,
     "tmax": 10,
-    "tmin": 2,
-    "wind_kmh": 17
+    "tmin": 3,
+    "wind_kmh": 16
    },
    {
     "code": 80,
     "day": "2026-12-10",
     "emoji": "🌦️",
     "label": "Averses faibles",
-    "precip_mm": 9.75,
+    "precip_mm": 7.72,
     "precip_prob": 100,
     "tmax": 11,
     "tmin": 8,
