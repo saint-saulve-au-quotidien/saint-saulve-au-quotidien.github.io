@@ -198,7 +198,8 @@
     "id": 59300023,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.944
+     "e10": 1.824,
+     "gazole": 1.957
     },
     "town": "Valenciennes"
    }
