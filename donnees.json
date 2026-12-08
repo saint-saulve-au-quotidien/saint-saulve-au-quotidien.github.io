@@ -94,10 +94,7 @@
     "address": "ECHANGEUR 24",
     "id": 59264001,
     "postcode": "59264",
-    "prices": {
-     "e10": 1.837,
-     "gazole": 1.954
-    },
+    "prices": {},
     "town": "Onnaing"
    },
    {
@@ -219,18 +216,18 @@
     "day": "2026-12-08",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.2,
+    "precip_mm": 0.1,
     "precip_prob": 0,
     "tmax": 2,
     "tmin": -1,
     "wind_kmh": 14
    },
    {
-    "code": 55,
+    "code": 61,
     "day": "2026-12-09",
-    "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 3.4,
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 4.7,
     "precip_prob": 71,
     "tmax": 10,
     "tmin": 2,
@@ -241,11 +238,11 @@
     "day": "2026-12-10",
     "emoji": "🌧️",
     "label": "Pluie",
-    "precip_mm": 9.1,
+    "precip_mm": 8.05,
     "precip_prob": 98,
     "tmax": 11,
     "tmin": 8,
-    "wind_kmh": 26
+    "wind_kmh": 25
    },
    {
     "code": 51,
