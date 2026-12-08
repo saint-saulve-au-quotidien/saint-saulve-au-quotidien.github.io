@@ -241,11 +241,11 @@
     "day": "2026-12-10",
     "emoji": "🌧️",
     "label": "Pluie",
-    "precip_mm": 6.6,
+    "precip_mm": 8.63,
     "precip_prob": 98,
     "tmax": 11,
     "tmin": 8,
-    "wind_kmh": 24
+    "wind_kmh": 27
    },
    {
     "code": 53,
