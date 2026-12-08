@@ -161,7 +161,10 @@
     "address": "373 Avenue Henri Barbusse",
     "id": 59770003,
     "postcode": "59770",
-    "prices": {},
+    "prices": {
+     "e10": 1.923,
+     "gazole": 2.077
+    },
     "town": "Marly"
    },
    {
@@ -202,7 +205,8 @@
     "id": 59300023,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.957
+     "e10": 1.823,
+     "gazole": 1.931
     },
     "town": "Valenciennes"
    }
@@ -215,29 +219,29 @@
     "day": "2026-12-08",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.2,
+    "precip_mm": 0.1,
     "precip_prob": 0,
     "tmax": 2,
     "tmin": -1,
-    "wind_kmh": 12
+    "wind_kmh": 13
    },
    {
     "code": 61,
     "day": "2026-12-09",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 3.9,
+    "precip_mm": 3.4,
     "precip_prob": 71,
     "tmax": 10,
     "tmin": 2,
     "wind_kmh": 17
    },
    {
-    "code": 61,
+    "code": 63,
     "day": "2026-12-10",
     "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 5.78,
+    "label": "Pluie",
+    "precip_mm": 6.6,
     "precip_prob": 98,
     "tmax": 11,
     "tmin": 8,
