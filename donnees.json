@@ -300,7 +300,7 @@
     "postcode": "59300",
     "prices": {
      "e10": 1.832,
-     "gazole": 2.162
+     "gazole": 2.156
     },
     "town": "Valenciennes"
    },
@@ -382,7 +382,7 @@
     "precip_prob": 0,
     "tmax": 2,
     "tmin": -1,
-    "wind_kmh": 15
+    "wind_kmh": 14
    },
    {
     "code": 53,
@@ -392,19 +392,19 @@
     "precip_mm": 3.0,
     "precip_prob": 58,
     "tmax": 10,
-    "tmin": 2,
-    "wind_kmh": 16
+    "tmin": 1,
+    "wind_kmh": 17
    },
    {
-    "code": 63,
+    "code": 61,
     "day": "2026-12-10",
     "emoji": "🌧️",
-    "label": "Pluie",
-    "precip_mm": 10.8,
+    "label": "Pluie faible",
+    "precip_mm": 6.35,
     "precip_prob": 100,
     "tmax": 11,
     "tmin": 8,
-    "wind_kmh": 24
+    "wind_kmh": 26
    },
    {
     "code": 51,
