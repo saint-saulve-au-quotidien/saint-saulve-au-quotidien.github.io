@@ -65,10 +65,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "carburants": {
-  "read_on": "2026-12-07",
+  "read_on": "2026-12-08",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -122,8 +122,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.824,
-     "gazole": 1.957
+     "e10": 1.823,
+     "gazole": 1.931
     },
     "town": "Valenciennes"
    },
@@ -132,7 +132,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.957
+     "e10": 1.823,
+     "gazole": 1.931
     },
     "town": "Valenciennes"
    },
@@ -210,44 +211,33 @@
  "meteo": {
   "days": [
    {
-    "code": 3,
-    "day": "2026-12-07",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
-    "precip_prob": 0,
-    "tmax": 3,
-    "tmin": -1,
-    "wind_kmh": 10
-   },
-   {
     "code": 51,
     "day": "2026-12-08",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.1,
-    "precip_prob": 4,
+    "precip_mm": 0.3,
+    "precip_prob": 2,
     "tmax": 3,
     "tmin": 0,
     "wind_kmh": 13
    },
    {
-    "code": 55,
+    "code": 61,
     "day": "2026-12-09",
-    "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 5.9,
-    "precip_prob": 59,
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 3.8,
+    "precip_prob": 73,
     "tmax": 10,
     "tmin": 3,
-    "wind_kmh": 16
+    "wind_kmh": 17
    },
    {
     "code": 80,
     "day": "2026-12-10",
     "emoji": "🌦️",
     "label": "Averses faibles",
-    "precip_mm": 7.72,
+    "precip_mm": 7.22,
     "precip_prob": 100,
     "tmax": 11,
     "tmin": 8,
@@ -259,7 +249,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 1.6,
-    "precip_prob": 43,
+    "precip_prob": 70,
     "tmax": 8,
     "tmin": 4,
     "wind_kmh": 17
@@ -270,7 +260,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 22,
+    "precip_prob": 24,
     "tmax": 6,
     "tmin": 2,
     "wind_kmh": 12
@@ -281,13 +271,24 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 7.1,
-    "precip_prob": 51,
+    "precip_prob": 53,
     "tmax": 9,
     "tmin": 2,
     "wind_kmh": 26
+   },
+   {
+    "code": 51,
+    "day": "2026-12-14",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 1.0,
+    "precip_prob": 48,
+    "tmax": 9,
+    "tmin": 3,
+    "wind_kmh": 20
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "station_names": {
   "59243002": {
