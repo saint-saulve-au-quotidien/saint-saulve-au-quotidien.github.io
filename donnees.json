@@ -162,6 +162,16 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-64/"
    },
    {
+    "all_day": true,
+    "end": "2026-12-17T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-16T00:00:00+01:00",
+    "title": "Spectacle Ballet - Les Quatre Saisons à Anzin",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-ballet-les-quatre-saisons-a-anzin-anzin-fr-6368910/"
+   },
+   {
     "all_day": false,
     "end": "2026-12-18T22:00:00+01:00",
     "hour_known": true,
@@ -390,41 +400,41 @@
     "precip_mm": 1.5,
     "precip_prob": 73,
     "tmax": 9,
-    "tmin": 4,
+    "tmin": 3,
     "wind_kmh": 17
    },
    {
-    "code": 51,
+    "code": 3,
     "day": "2026-12-12",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.4,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 21,
-    "tmax": 7,
-    "tmin": 3,
-    "wind_kmh": 12
+    "tmax": 6,
+    "tmin": 1,
+    "wind_kmh": 14
    },
    {
     "code": 53,
     "day": "2026-12-13",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.3,
+    "precip_mm": 1.8,
     "precip_prob": 60,
-    "tmax": 10,
-    "tmin": 3,
-    "wind_kmh": 21
+    "tmax": 9,
+    "tmin": 4,
+    "wind_kmh": 22
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-14",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 2.3,
+    "label": "Bruine",
+    "precip_mm": 5.6,
     "precip_prob": 40,
-    "tmax": 9,
+    "tmax": 11,
     "tmin": 6,
-    "wind_kmh": 13
+    "wind_kmh": 15
    },
    {
     "code": 51,
