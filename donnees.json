@@ -307,7 +307,7 @@
     "postcode": "59300",
     "prices": {
      "e10": 1.906,
-     "gazole": 1.966
+     "gazole": 1.968
     },
     "town": "Valenciennes"
    },
@@ -375,33 +375,33 @@
     "day": "2026-12-09",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 5.0,
-    "precip_prob": 51,
+    "precip_mm": 3.8,
+    "precip_prob": 94,
     "tmax": 10,
     "tmin": 1,
     "wind_kmh": 19
    },
    {
-    "code": 61,
+    "code": 63,
     "day": "2026-12-10",
     "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 11.6,
+    "label": "Pluie",
+    "precip_mm": 15.1,
     "precip_prob": 100,
     "tmax": 12,
     "tmin": 9,
-    "wind_kmh": 25
+    "wind_kmh": 23
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-11",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
-    "precip_prob": 71,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.2,
+    "precip_prob": 69,
     "tmax": 9,
     "tmin": 2,
-    "wind_kmh": 20
+    "wind_kmh": 17
    },
    {
     "code": 51,
@@ -409,7 +409,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.5,
-    "precip_prob": 37,
+    "precip_prob": 43,
     "tmax": 6,
     "tmin": -1,
     "wind_kmh": 15
@@ -420,7 +420,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 5.4,
-    "precip_prob": 64,
+    "precip_prob": 63,
     "tmax": 11,
     "tmin": 5,
     "wind_kmh": 17
