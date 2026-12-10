@@ -231,7 +231,10 @@
     "address": "36 AV DE ST AMAND",
     "id": 59300021,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.949,
+     "gazole": 2.049
+    },
     "town": "Valenciennes"
    },
    {
@@ -349,7 +352,7 @@
     "id": 59300026,
     "postcode": "59300",
     "prices": {
-     "e10": 1.913,
+     "e10": 1.9,
      "gazole": 2.009
     },
     "town": "Valenciennes"
