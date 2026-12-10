@@ -83,16 +83,6 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-11T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-10T00:00:00+01:00",
-    "title": "Conférence \"La fête chez les Incas, du Pérou\"",
-    "url": "https://www.tourismevalenciennes.fr/offres/conference-la-fete-chez-les-incas-du-perou-valenciennes-fr-6953751/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-13T00:00:00+01:00",
     "hour_known": false,
     "place": "Anzin",
@@ -222,10 +212,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
    }
   ],
-  "read_on": "2026-12-10"
+  "read_on": "2026-12-11"
  },
  "carburants": {
-  "read_on": "2026-12-10",
+  "read_on": "2026-12-11",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -279,8 +269,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.808,
-     "gazole": 1.899
+     "e10": 1.798,
+     "gazole": 1.856
     },
     "town": "Valenciennes"
    },
@@ -289,8 +279,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "e10": 1.808,
-     "gazole": 1.899
+     "e10": 1.798,
+     "gazole": 1.856
     },
     "town": "Valenciennes"
    },
@@ -319,8 +309,8 @@
     "id": 59770003,
     "postcode": "59770",
     "prices": {
-     "e10": 1.982,
-     "gazole": 2.073
+     "e10": 1.972,
+     "gazole": 2.072
     },
     "town": "Marly"
    },
@@ -378,45 +368,34 @@
  "meteo": {
   "days": [
    {
-    "code": 63,
-    "day": "2026-12-10",
-    "emoji": "🌧️",
-    "label": "Pluie",
-    "precip_mm": 11.6,
-    "precip_prob": 100,
-    "tmax": 12,
-    "tmin": 10,
-    "wind_kmh": 26
-   },
-   {
     "code": 51,
     "day": "2026-12-11",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.5,
-    "precip_prob": 80,
+    "precip_mm": 0.3,
+    "precip_prob": 96,
     "tmax": 10,
-    "tmin": 4,
-    "wind_kmh": 18
+    "tmin": 5,
+    "wind_kmh": 19
    },
    {
-    "code": 61,
+    "code": 53,
     "day": "2026-12-12",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 3.0,
-    "precip_prob": 33,
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 1.3,
+    "precip_prob": 53,
     "tmax": 6,
-    "tmin": 2,
-    "wind_kmh": 19
+    "tmin": 1,
+    "wind_kmh": 16
    },
    {
     "code": 61,
     "day": "2026-12-13",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 2.8,
-    "precip_prob": 82,
+    "precip_mm": 4.05,
+    "precip_prob": 88,
     "tmax": 10,
     "tmin": 5,
     "wind_kmh": 20
@@ -427,7 +406,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 25,
+    "precip_prob": 21,
     "tmax": 11,
     "tmin": 5,
     "wind_kmh": 16
@@ -438,7 +417,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.3,
-    "precip_prob": 6,
+    "precip_prob": 8,
     "tmax": 11,
     "tmin": 10,
     "wind_kmh": 15
@@ -449,13 +428,24 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.4,
-    "precip_prob": 40,
+    "precip_prob": 33,
     "tmax": 10,
     "tmin": 6,
     "wind_kmh": 21
+   },
+   {
+    "code": 51,
+    "day": "2026-12-17",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 1.6,
+    "precip_prob": 42,
+    "tmax": 10,
+    "tmin": 6,
+    "wind_kmh": 30
    }
   ],
-  "read_on": "2026-12-10"
+  "read_on": "2026-12-11"
  },
  "station_names": {
   "59243002": {
