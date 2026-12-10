@@ -261,10 +261,7 @@
     "address": "386-388 Rue Jean Jaurès",
     "id": 59860003,
     "postcode": "59860",
-    "prices": {
-     "e10": 1.919,
-     "gazole": 1.969
-    },
+    "prices": {},
     "town": "Bruay-sur-l'Escaut"
    },
    {
@@ -385,7 +382,7 @@
     "day": "2026-12-10",
     "emoji": "🌧️",
     "label": "Pluie",
-    "precip_mm": 11.1,
+    "precip_mm": 11.4,
     "precip_prob": 100,
     "tmax": 12,
     "tmin": 9,
@@ -396,29 +393,29 @@
     "day": "2026-12-11",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.5,
+    "precip_mm": 0.7,
     "precip_prob": 80,
-    "tmax": 9,
-    "tmin": 3,
-    "wind_kmh": 17
+    "tmax": 10,
+    "tmin": 2,
+    "wind_kmh": 19
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-12",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.1,
     "precip_prob": 33,
     "tmax": 6,
-    "tmin": 1,
-    "wind_kmh": 16
+    "tmin": 3,
+    "wind_kmh": 17
    },
    {
     "code": 81,
     "day": "2026-12-13",
     "emoji": "🌧️",
     "label": "Averses",
-    "precip_mm": 6.15,
+    "precip_mm": 6.4,
     "precip_prob": 82,
     "tmax": 10,
     "tmin": 5,
