@@ -93,23 +93,33 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-14T00:00:00+01:00",
+    "end": "2026-12-13T00:00:00+01:00",
     "hour_known": false,
-    "place": "Onnaing",
+    "place": "Anzin",
     "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-11T00:00:00+01:00",
-    "title": "Marché de Noël à Onnaing",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-onnaing-onnaing-fr-6124416/"
+    "start": "2026-12-10T00:00:00+01:00",
+    "title": "Spectacle \"Poussières\" au phénix",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-poussieres-au-phenix-anzin-fr-6946906/"
    },
    {
     "all_day": true,
     "end": "2026-12-13T00:00:00+01:00",
     "hour_known": false,
+    "place": "Saultain",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-11T00:00:00+01:00",
+    "title": "Marché dé Noël des créateurs à Saultain",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-des-createurs-a-saultain-saultain-fr-6109790/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
     "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Gospel for You à Beuvrages",
-    "url": "https://www.tourismevalenciennes.fr/offres/gospel-for-you-a-beuvrages-valenciennes-fr-6915573/"
+    "start": "2026-12-11T00:00:00+01:00",
+    "title": "38ème Salon des métiers d'art \"L'Artisanale\"",
+    "url": "https://www.tourismevalenciennes.fr/offres/38eme-salon-des-metiers-dart-lartisanale-valenciennes-fr-6082569/"
    },
    {
     "all_day": true,
@@ -120,16 +130,6 @@
     "start": "2026-12-12T00:00:00+01:00",
     "title": "Marché de Noël à Bruay-sur-l'Escaut",
     "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-bruay-sur-lescaut-bruay-sur-lescaut-fr-6111968/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-14T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Bruay-sur-l’Escaut",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Spectacles de Noël à Bruay-sur-l'Escaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacles-de-noel-a-bruay-sur-lescaut-bruay-sur-lescaut-fr-6111969/"
    },
    {
     "all_day": false,
@@ -145,11 +145,21 @@
     "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
-    "place": "Valenciennes",
+    "place": "Estreux",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-13T00:00:00+01:00",
-    "title": "Spectacle \"Les Demented Brothers\" à l'Odyssée",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-les-demented-brothers-a-lodyssee-valenciennes-fr-6910361/"
+    "title": "Marché de Noël de Estreux",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-de-estreux-estreux-fr-6136648/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Saultain",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Saultain s'illumine 26ème édition",
+    "url": "https://www.tourismevalenciennes.fr/offres/saultain-sillumine-26eme-edition-saultain-fr-6109789/"
    },
    {
     "all_day": false,
@@ -371,31 +381,31 @@
     "emoji": "🌧️",
     "label": "Pluie faible",
     "precip_mm": 5.3,
-    "precip_prob": 100,
+    "precip_prob": 99,
     "tmax": 12,
     "tmin": 9,
     "wind_kmh": 24
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-11",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.1,
-    "precip_prob": 65,
+    "label": "Bruine faible",
+    "precip_mm": 0.2,
+    "precip_prob": 78,
     "tmax": 9,
     "tmin": 4,
-    "wind_kmh": 17
+    "wind_kmh": 16
    },
    {
     "code": 51,
     "day": "2026-12-12",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.1,
-    "precip_prob": 36,
+    "precip_mm": 0.5,
+    "precip_prob": 28,
     "tmax": 6,
-    "tmin": 0,
+    "tmin": 1,
     "wind_kmh": 15
    },
    {
@@ -404,7 +414,7 @@
     "emoji": "🌧️",
     "label": "Averses",
     "precip_mm": 6.9,
-    "precip_prob": 76,
+    "precip_prob": 74,
     "tmax": 10,
     "tmin": 5,
     "wind_kmh": 19
@@ -415,7 +425,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.6,
-    "precip_prob": 43,
+    "precip_prob": 41,
     "tmax": 12,
     "tmin": 5,
     "wind_kmh": 16
@@ -426,7 +436,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 18,
+    "precip_prob": 22,
     "tmax": 12,
     "tmin": 9,
     "wind_kmh": 17
