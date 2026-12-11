@@ -3,16 +3,6 @@
   "events": [
    {
     "all_day": true,
-    "end": "2027-01-01T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-03-07T00:00:00+01:00",
-    "title": "Visite Découverte de la Bibliothèque des Jésuites",
-    "url": "https://www.tourismevalenciennes.fr/offres/visite-decouverte-de-la-bibliotheque-des-jesuites-valenciennes-fr-6009241/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-24T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -43,26 +33,6 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-28T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-11-27T00:00:00+01:00",
-    "title": "Entrez dans la magie de Noël à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/entrez-dans-la-magie-de-noel-a-valenciennes-valenciennes-fr-6016171/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-15T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-02T00:00:00+01:00",
-    "title": "Exposition \"L'empreinte des songes\" au Centre d'art Ronzier",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-lempreinte-des-songes-au-centre-dart-ronzier-valenciennes-fr-6951376/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -85,21 +55,21 @@
     "all_day": true,
     "end": "2026-12-13T00:00:00+01:00",
     "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-10T00:00:00+01:00",
-    "title": "Spectacle \"Poussières\" au phénix",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-poussieres-au-phenix-anzin-fr-6946906/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
     "place": "Saultain",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-11T00:00:00+01:00",
     "title": "Marché dé Noël des créateurs à Saultain",
     "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-des-createurs-a-saultain-saultain-fr-6109790/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-13T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-11T00:00:00+01:00",
+    "title": "Spectacle \"Poussières\" au phénix",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-poussieres-au-phenix-anzin-fr-6946906/"
    },
    {
     "all_day": true,
@@ -120,6 +90,26 @@
     "start": "2026-12-11T00:00:00+01:00",
     "title": "Marché de Noël à Onnaing",
     "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-onnaing-onnaing-fr-6124416/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-13T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-12T00:00:00+01:00",
+    "title": "Spectacle \"Le Noël de Neige\" à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-le-noel-de-neige-a-valenciennes-valenciennes-fr-6779965/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-13T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-12T00:00:00+01:00",
+    "title": "Val en Cirk 2026",
+    "url": "https://www.tourismevalenciennes.fr/offres/val-en-cirk-2026-anzin-fr-6800398/"
    },
    {
     "all_day": true,
@@ -243,7 +233,7 @@
     "postcode": "59770",
     "prices": {
      "e10": 1.89,
-     "gazole": 2.008
+     "gazole": 1.961
     },
     "town": "Marly"
    },
@@ -367,10 +357,7 @@
     "address": "27 boulevard saly",
     "id": 59300023,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.823,
-     "gazole": 1.931
-    },
+    "prices": {},
     "town": "Valenciennes"
    }
   ]
@@ -389,15 +376,15 @@
     "wind_kmh": 17
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-12",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.3,
+    "label": "Bruine",
+    "precip_mm": 1.1,
     "precip_prob": 49,
     "tmax": 6,
     "tmin": 1,
-    "wind_kmh": 17
+    "wind_kmh": 19
    },
    {
     "code": 61,
@@ -408,7 +395,7 @@
     "precip_prob": 90,
     "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 18
+    "wind_kmh": 20
    },
    {
     "code": 3,
@@ -417,7 +404,7 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 16,
-    "tmax": 10,
+    "tmax": 11,
     "tmin": 5,
     "wind_kmh": 16
    },
@@ -429,30 +416,30 @@
     "precip_mm": 0.0,
     "precip_prob": 10,
     "tmax": 12,
-    "tmin": 8,
-    "wind_kmh": 17
+    "tmin": 9,
+    "wind_kmh": 16
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-16",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.4,
+    "label": "Bruine",
+    "precip_mm": 1.5,
     "precip_prob": 32,
     "tmax": 10,
     "tmin": 8,
-    "wind_kmh": 20
+    "wind_kmh": 23
    },
    {
     "code": 51,
     "day": "2026-12-17",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.6,
+    "precip_mm": 1.4,
     "precip_prob": 42,
     "tmax": 10,
     "tmin": 6,
-    "wind_kmh": 30
+    "wind_kmh": 14
    }
   ],
   "read_on": "2026-12-11"
