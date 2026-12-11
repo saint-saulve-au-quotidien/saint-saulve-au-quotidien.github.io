@@ -115,6 +115,16 @@
     "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
+    "place": "Onnaing",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-11T00:00:00+01:00",
+    "title": "Marché de Noël à Onnaing",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-onnaing-onnaing-fr-6124416/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
     "place": "Bruay-sur-l’Escaut",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-12T00:00:00+01:00",
@@ -379,26 +389,26 @@
     "wind_kmh": 17
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-12",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.4,
+    "label": "Bruine faible",
+    "precip_mm": 0.3,
     "precip_prob": 49,
     "tmax": 6,
     "tmin": 1,
-    "wind_kmh": 19
+    "wind_kmh": 17
    },
    {
     "code": 61,
     "day": "2026-12-13",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 2.8,
+    "precip_mm": 3.1,
     "precip_prob": 90,
     "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 21
+    "wind_kmh": 18
    },
    {
     "code": 3,
