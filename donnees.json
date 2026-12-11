@@ -243,7 +243,7 @@
     "postcode": "59264",
     "prices": {
      "e10": 1.832,
-     "gazole": 1.953
+     "gazole": 1.916
     },
     "town": "Onnaing"
    },
@@ -259,7 +259,7 @@
     "id": 59300006,
     "postcode": "59300",
     "prices": {
-     "e10": 1.869,
+     "e10": 1.879,
      "gazole": 1.959
     },
     "town": "Valenciennes"
@@ -372,26 +372,26 @@
     "precip_mm": 0.6,
     "precip_prob": 92,
     "tmax": 10,
-    "tmin": 4,
+    "tmin": 5,
     "wind_kmh": 17
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-12",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.1,
+    "label": "Bruine faible",
+    "precip_mm": 0.7,
     "precip_prob": 49,
-    "tmax": 6,
+    "tmax": 7,
     "tmin": 1,
-    "wind_kmh": 19
+    "wind_kmh": 17
    },
    {
-    "code": 61,
+    "code": 55,
     "day": "2026-12-13",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 3.1,
+    "emoji": "🌦️",
+    "label": "Bruine dense",
+    "precip_mm": 3.4,
     "precip_prob": 90,
     "tmax": 10,
     "tmin": 5,
