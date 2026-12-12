@@ -262,8 +262,8 @@
     "id": 59264001,
     "postcode": "59264",
     "prices": {
-     "e10": 1.832,
-     "gazole": 1.916
+     "e10": 1.829,
+     "gazole": 1.899
     },
     "town": "Onnaing"
    },
@@ -389,18 +389,18 @@
     "day": "2026-12-12",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 17,
-    "tmax": 6,
-    "tmin": 2,
-    "wind_kmh": 20
+    "precip_mm": 0.4,
+    "precip_prob": 28,
+    "tmax": 5,
+    "tmin": 1,
+    "wind_kmh": 18
    },
    {
     "code": 55,
     "day": "2026-12-13",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 3.5,
+    "precip_mm": 2.8,
     "precip_prob": 100,
     "tmax": 10,
     "tmin": 4,
@@ -412,9 +412,9 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 4,
+    "precip_prob": 2,
     "tmax": 10,
-    "tmin": 4,
+    "tmin": 3,
     "wind_kmh": 17
    },
    {
@@ -423,7 +423,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
+    "precip_prob": 1,
     "tmax": 11,
     "tmin": 7,
     "wind_kmh": 16
@@ -434,7 +434,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 17,
+    "precip_prob": 10,
     "tmax": 11,
     "tmin": 6,
     "wind_kmh": 21
@@ -445,7 +445,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 3.0,
-    "precip_prob": 39,
+    "precip_prob": 31,
     "tmax": 9,
     "tmin": 6,
     "wind_kmh": 16
@@ -456,7 +456,7 @@
     "emoji": "🌫️",
     "label": "Brouillard",
     "precip_mm": 0.0,
-    "precip_prob": 38,
+    "precip_prob": 33,
     "tmax": 8,
     "tmin": 5,
     "wind_kmh": 12
