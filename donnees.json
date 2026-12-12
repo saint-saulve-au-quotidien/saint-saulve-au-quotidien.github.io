@@ -3,36 +3,6 @@
   "events": [
    {
     "all_day": true,
-    "end": "2026-12-24T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-10-31T00:00:00+01:00",
-    "title": "Exposition \"Les poisons du livre\" à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-les-poisons-du-livre-a-valenciennes-valenciennes-fr-6741235/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-27T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-11-10T00:00:00+01:00",
-    "title": "Exposition photo \"Empreintes urbaines\" à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-photo-empreintes-urbaines-a-valenciennes-valenciennes-fr-6907935/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-14T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-04T00:00:00+01:00",
-    "title": "Exposition Hymne à la couleur",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-hymne-a-la-couleur-valenciennes-fr-6907936/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-13T00:00:00+01:00",
     "hour_known": false,
     "place": "Anzin",
@@ -45,11 +15,11 @@
     "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
-    "place": "Onnaing",
+    "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-11T00:00:00+01:00",
-    "title": "Marché de Noël à Onnaing",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-onnaing-onnaing-fr-6124416/"
+    "title": "38ème Salon des métiers d'art \"L'Artisanale\"",
+    "url": "https://www.tourismevalenciennes.fr/offres/38eme-salon-des-metiers-dart-lartisanale-valenciennes-fr-6082569/"
    },
    {
     "all_day": true,
@@ -152,6 +122,16 @@
     "url": "https://www.ville-saint-saulve.fr/event/les-feeries-de-saint-saulve-9/"
    },
    {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Spectacle \"Les Demented Brothers\" à l'Odyssée",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-les-demented-brothers-a-lodyssee-valenciennes-fr-6910361/"
+   },
+   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -160,6 +140,16 @@
     "start": "2026-12-13T14:00:00+01:00",
     "title": "Super loto traditionnel",
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-64/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-18T00:00:00+01:00",
+    "title": "Marché de Noël à Hergnies",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-hergnies-saint-saulve-fr-6109785/"
    },
    {
     "all_day": false,
@@ -175,11 +165,31 @@
     "all_day": true,
     "end": "2026-12-20T00:00:00+01:00",
     "hour_known": false,
+    "place": "",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "Concert \"Le chanteur - hommage à Balavoine\" à Saint-Saulve",
+    "url": "https://www.tourismevalenciennes.fr/offres/concert-le-chanteur-hommage-a-balavoine-a-saint-saulve-saint-saulve-fr-6834445/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
     "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-19T00:00:00+01:00",
     "title": "Spectacle de marionnettes \"Conte d'hiver\" à Condé-sur-l'Escaut",
     "url": "https://www.tourismevalenciennes.fr/offres/spectacle-de-marionnettes-conte-dhiver-a-conde-sur-lescaut-valenciennes-fr-6950351/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-02-21T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "The Jazz Room : Marvin Gaye mis à l’honneur lors d’une soirée soul au Royal Hainaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/the-jazz-room-marvin-gaye-mis-a-lhonneur-lors-dune-soiree-soul-au-royal-hainaut-valenciennes-fr-6823497/"
    },
    {
     "all_day": false,
@@ -382,18 +392,18 @@
     "precip_mm": 0.0,
     "precip_prob": 17,
     "tmax": 6,
-    "tmin": 3,
+    "tmin": 2,
     "wind_kmh": 18
    },
    {
-    "code": 61,
+    "code": 55,
     "day": "2026-12-13",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 3.1,
+    "emoji": "🌦️",
+    "label": "Bruine dense",
+    "precip_mm": 2.0,
     "precip_prob": 100,
     "tmax": 10,
-    "tmin": 4,
+    "tmin": 5,
     "wind_kmh": 18
    },
    {
@@ -404,8 +414,8 @@
     "precip_mm": 0.0,
     "precip_prob": 4,
     "tmax": 10,
-    "tmin": 3,
-    "wind_kmh": 15
+    "tmin": 4,
+    "wind_kmh": 16
    },
    {
     "code": 3,
