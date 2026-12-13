@@ -3,16 +3,6 @@
   "events": [
    {
     "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-08T00:00:00+01:00",
-    "title": "Spectacle de marionnettes \"au fond des mers\"",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-de-marionnettes-au-fond-des-mers-anzin-fr-6883504/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -20,86 +10,6 @@
     "start": "2026-12-11T00:00:00+01:00",
     "title": "38ème Salon des métiers d'art \"L'Artisanale\"",
     "url": "https://www.tourismevalenciennes.fr/offres/38eme-salon-des-metiers-dart-lartisanale-valenciennes-fr-6082569/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Marly",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "« En attendant Noël » à Marly",
-    "url": "https://www.tourismevalenciennes.fr/offres/en-attendant-noel-a-marly-marly-fr-6108019/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Gospel for You à Beuvrages",
-    "url": "https://www.tourismevalenciennes.fr/offres/gospel-for-you-a-beuvrages-valenciennes-fr-6915573/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Marché de Noël à la ferme du Galibot",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-la-ferme-du-galibot-anzin-fr-6949644/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Saultain",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Marché dé Noël des créateurs à Saultain",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-des-createurs-a-saultain-saultain-fr-6109790/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Marly",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "One man Show Omar Tranks \"Tout m'dégoute sauf vous ! \"",
-    "url": "https://www.tourismevalenciennes.fr/offres/one-man-show-omar-tranks-tout-mdegoute-sauf-vous-marly-fr-6003862/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Spectacle \"Le Noël de Neige\" à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-le-noel-de-neige-a-valenciennes-valenciennes-fr-6779965/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Spectacle \"Poussières\" au phénix",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-poussieres-au-phenix-anzin-fr-6946906/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-13T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Val en Cirk 2026",
-    "url": "https://www.tourismevalenciennes.fr/offres/val-en-cirk-2026-anzin-fr-6800398/"
    },
    {
     "all_day": true,
@@ -232,10 +142,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
    }
   ],
-  "read_on": "2026-12-12"
+  "read_on": "2026-12-13"
  },
  "carburants": {
-  "read_on": "2026-12-12",
+  "read_on": "2026-12-13",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -384,35 +294,24 @@
   "days": [
    {
     "code": 53,
-    "day": "2026-12-12",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 0.7,
-    "precip_prob": 39,
-    "tmax": 6,
-    "tmin": 1,
-    "wind_kmh": 19
-   },
-   {
-    "code": 55,
     "day": "2026-12-13",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 3.2,
+    "label": "Bruine",
+    "precip_mm": 2.8,
     "precip_prob": 100,
     "tmax": 11,
-    "tmin": 4,
-    "wind_kmh": 19
+    "tmin": 5,
+    "wind_kmh": 20
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-14",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
-    "precip_prob": 14,
-    "tmax": 9,
-    "tmin": 3,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.3,
+    "precip_prob": 16,
+    "tmax": 10,
+    "tmin": 4,
     "wind_kmh": 17
    },
    {
@@ -421,46 +320,57 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 2,
+    "precip_prob": 0,
     "tmax": 11,
     "tmin": 9,
-    "wind_kmh": 17
+    "wind_kmh": 16
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-16",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 0.9,
-    "precip_prob": 7,
+    "label": "Bruine faible",
+    "precip_mm": 0.1,
+    "precip_prob": 21,
     "tmax": 10,
     "tmin": 7,
-    "wind_kmh": 23
+    "wind_kmh": 21
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-17",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 4.8,
-    "precip_prob": 37,
+    "label": "Bruine faible",
+    "precip_mm": 1.1,
+    "precip_prob": 45,
     "tmax": 9,
-    "tmin": 6,
-    "wind_kmh": 30
+    "tmin": 7,
+    "wind_kmh": 24
    },
    {
     "code": 55,
     "day": "2026-12-18",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 6.3,
-    "precip_prob": 44,
+    "precip_mm": 5.4,
+    "precip_prob": 67,
     "tmax": 9,
     "tmin": 5,
-    "wind_kmh": 31
+    "wind_kmh": 30
+   },
+   {
+    "code": 53,
+    "day": "2026-12-19",
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 8.2,
+    "precip_prob": 76,
+    "tmax": 9,
+    "tmin": 5,
+    "wind_kmh": 34
    }
   ],
-  "read_on": "2026-12-12"
+  "read_on": "2026-12-13"
  },
  "station_names": {
   "59243002": {
