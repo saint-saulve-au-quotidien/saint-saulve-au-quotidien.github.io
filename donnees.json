@@ -298,10 +298,7 @@
     "address": "3 Boulevard Eisen",
     "id": 59300005,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.828,
-     "gazole": 2.279
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
@@ -373,26 +370,26 @@
  "meteo": {
   "days": [
    {
-    "code": 55,
+    "code": 53,
     "day": "2026-12-13",
     "emoji": "🌦️",
-    "label": "Bruine dense",
+    "label": "Bruine",
     "precip_mm": 2.5,
     "precip_prob": 100,
     "tmax": 10,
-    "tmin": 6,
+    "tmin": 5,
     "wind_kmh": 21
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-14",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.1,
     "precip_prob": 10,
     "tmax": 9,
     "tmin": 4,
-    "wind_kmh": 18
+    "wind_kmh": 17
    },
    {
     "code": 3,
@@ -402,7 +399,7 @@
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 11,
-    "tmin": 8,
+    "tmin": 9,
     "wind_kmh": 17
    },
    {
@@ -410,44 +407,44 @@
     "day": "2026-12-16",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.1,
+    "precip_mm": 0.3,
     "precip_prob": 18,
     "tmax": 10,
     "tmin": 7,
-    "wind_kmh": 21
+    "wind_kmh": 24
    },
    {
     "code": 51,
     "day": "2026-12-17",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.1,
+    "precip_mm": 0.6,
     "precip_prob": 40,
-    "tmax": 9,
+    "tmax": 11,
     "tmin": 7,
-    "wind_kmh": 24
+    "wind_kmh": 28
    },
    {
-    "code": 55,
+    "code": 61,
     "day": "2026-12-18",
-    "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 5.4,
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 8.7,
     "precip_prob": 60,
-    "tmax": 9,
-    "tmin": 5,
-    "wind_kmh": 30
+    "tmax": 10,
+    "tmin": 4,
+    "wind_kmh": 29
    },
    {
     "code": 53,
     "day": "2026-12-19",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 8.2,
+    "precip_mm": 8.0,
     "precip_prob": 76,
     "tmax": 9,
-    "tmin": 5,
-    "wind_kmh": 34
+    "tmin": 3,
+    "wind_kmh": 29
    }
   ],
   "read_on": "2026-12-13"
