@@ -393,10 +393,10 @@
     "day": "2026-12-13",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 3.8,
+    "precip_mm": 3.9,
     "precip_prob": 100,
     "tmax": 10,
-    "tmin": 6,
+    "tmin": 5,
     "wind_kmh": 21
    },
    {
@@ -419,7 +419,7 @@
     "precip_prob": 0,
     "tmax": 11,
     "tmin": 8,
-    "wind_kmh": 17
+    "wind_kmh": 16
    },
    {
     "code": 51,
