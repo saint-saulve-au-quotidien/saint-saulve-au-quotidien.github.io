@@ -3,6 +3,36 @@
   "events": [
    {
     "all_day": true,
+    "end": "2026-12-24T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-10-31T00:00:00+01:00",
+    "title": "Exposition \"Les poisons du livre\" à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-les-poisons-du-livre-a-valenciennes-valenciennes-fr-6741235/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-15T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-02T00:00:00+01:00",
+    "title": "Exposition \"L'empreinte des songes\" au Centre d'art Ronzier",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-lempreinte-des-songes-au-centre-dart-ronzier-valenciennes-fr-6951376/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-04T00:00:00+01:00",
+    "title": "Exposition Hymne à la couleur",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-hymne-a-la-couleur-valenciennes-fr-6907936/"
+   },
+   {
+    "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -15,11 +45,11 @@
     "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
-    "place": "Bruay-sur-l’Escaut",
+    "place": "Onnaing",
     "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-12T00:00:00+01:00",
-    "title": "Marché de Noël à Bruay-sur-l'Escaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-bruay-sur-lescaut-bruay-sur-lescaut-fr-6111968/"
+    "start": "2026-12-11T00:00:00+01:00",
+    "title": "Marché de Noël à Onnaing",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-onnaing-onnaing-fr-6124416/"
    },
    {
     "all_day": false,
@@ -35,11 +65,61 @@
     "all_day": true,
     "end": "2026-12-14T00:00:00+01:00",
     "hour_known": false,
+    "place": "Bruay-sur-l’Escaut",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Marché de Noël à Bruay-sur-l'Escaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-bruay-sur-lescaut-bruay-sur-lescaut-fr-6111968/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Estreux",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Marché de Noël de Estreux",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-de-estreux-estreux-fr-6136648/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Marché du terroir et de l'artisanat à Saint-Saulve",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-du-terroir-et-de-lartisanat-a-saint-saulve-saint-saulve-fr-6585042/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Saultain",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Saultain s'illumine 26ème édition",
+    "url": "https://www.tourismevalenciennes.fr/offres/saultain-sillumine-26eme-edition-saultain-fr-6109789/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
     "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-13T00:00:00+01:00",
     "title": "Spectacle \"Les Demented Brothers\" à l'Odyssée",
     "url": "https://www.tourismevalenciennes.fr/offres/spectacle-les-demented-brothers-a-lodyssee-valenciennes-fr-6910361/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Bruay-sur-l’Escaut",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Spectacles de Noël à Bruay-sur-l'Escaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacles-de-noel-a-bruay-sur-lescaut-bruay-sur-lescaut-fr-6111969/"
    },
    {
     "all_day": false,
@@ -293,14 +373,14 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-13",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.8,
+    "label": "Bruine dense",
+    "precip_mm": 3.9,
     "precip_prob": 100,
     "tmax": 11,
-    "tmin": 5,
+    "tmin": 6,
     "wind_kmh": 20
    },
    {
@@ -308,11 +388,11 @@
     "day": "2026-12-14",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 16,
-    "tmax": 10,
+    "precip_mm": 0.5,
+    "precip_prob": 10,
+    "tmax": 9,
     "tmin": 4,
-    "wind_kmh": 17
+    "wind_kmh": 16
    },
    {
     "code": 3,
@@ -331,7 +411,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.1,
-    "precip_prob": 21,
+    "precip_prob": 18,
     "tmax": 10,
     "tmin": 7,
     "wind_kmh": 21
@@ -342,7 +422,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 1.1,
-    "precip_prob": 45,
+    "precip_prob": 40,
     "tmax": 9,
     "tmin": 7,
     "wind_kmh": 24
@@ -353,7 +433,7 @@
     "emoji": "🌦️",
     "label": "Bruine dense",
     "precip_mm": 5.4,
-    "precip_prob": 67,
+    "precip_prob": 60,
     "tmax": 9,
     "tmin": 5,
     "wind_kmh": 30
