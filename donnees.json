@@ -3,23 +3,33 @@
   "events": [
    {
     "all_day": true,
-    "end": "2026-12-24T00:00:00+01:00",
+    "end": "2027-01-01T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
-    "start": "2026-10-31T00:00:00+01:00",
-    "title": "Exposition \"Les poisons du livre\" à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-les-poisons-du-livre-a-valenciennes-valenciennes-fr-6741235/"
+    "start": "2026-03-07T00:00:00+01:00",
+    "title": "Visite Découverte de la Bibliothèque des Jésuites",
+    "url": "https://www.tourismevalenciennes.fr/offres/visite-decouverte-de-la-bibliotheque-des-jesuites-valenciennes-fr-6009241/"
    },
    {
     "all_day": true,
-    "end": "2027-01-15T00:00:00+01:00",
+    "end": "2026-12-20T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-02T00:00:00+01:00",
-    "title": "Exposition \"L'empreinte des songes\" au Centre d'art Ronzier",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-lempreinte-des-songes-au-centre-dart-ronzier-valenciennes-fr-6951376/"
+    "start": "2026-11-10T00:00:00+01:00",
+    "title": "Exposition photo d'Etienne Deblock à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-photo-detienne-deblock-a-valenciennes-valenciennes-fr-6741233/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-27T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-11-10T00:00:00+01:00",
+    "title": "Exposition photo \"Empreintes urbaines\" à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-photo-empreintes-urbaines-a-valenciennes-valenciennes-fr-6907935/"
    },
    {
     "all_day": true,
@@ -60,6 +70,16 @@
     "start": "2026-12-12T16:00:00+01:00",
     "title": "Les Fééries de Saint-Saulve",
     "url": "https://www.ville-saint-saulve.fr/event/les-feeries-de-saint-saulve-9/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-14T00:00:00+01:00",
+    "hour_known": false,
+    "place": "",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-13T00:00:00+01:00",
+    "title": "Les Fééries de St Saulve",
+    "url": "https://www.tourismevalenciennes.fr/offres/les-feeries-de-st-saulve-saint-saulve-fr-6108033/"
    },
    {
     "all_day": true,
@@ -133,13 +153,13 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
+    "end": "2026-12-17T00:00:00+01:00",
     "hour_known": false,
-    "place": "",
+    "place": "Anzin",
     "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-18T00:00:00+01:00",
-    "title": "Marché de Noël à Hergnies",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-hergnies-saint-saulve-fr-6109785/"
+    "start": "2026-12-16T00:00:00+01:00",
+    "title": "Spectacle Ballet - Les Quatre Saisons à Anzin",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-ballet-les-quatre-saisons-a-anzin-anzin-fr-6368910/"
    },
    {
     "all_day": false,
@@ -173,13 +193,13 @@
    },
    {
     "all_day": true,
-    "end": "2027-02-21T00:00:00+01:00",
+    "end": "2027-01-01T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-19T00:00:00+01:00",
-    "title": "The Jazz Room : Marvin Gaye mis à l’honneur lors d’une soirée soul au Royal Hainaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/the-jazz-room-marvin-gaye-mis-a-lhonneur-lors-dune-soiree-soul-au-royal-hainaut-valenciennes-fr-6823497/"
+    "title": "Spectacle du Théâtre Mariska à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-du-theatre-mariska-a-valenciennes-valenciennes-fr-6240324/"
    },
    {
     "all_day": false,
@@ -269,8 +289,7 @@
     "id": 59300006,
     "postcode": "59300",
     "prices": {
-     "e10": 1.879,
-     "gazole": 1.959
+     "e10": 1.879
     },
     "town": "Valenciennes"
    },
@@ -374,18 +393,18 @@
     "day": "2026-12-13",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 3.7,
+    "precip_mm": 3.8,
     "precip_prob": 100,
     "tmax": 10,
     "tmin": 6,
     "wind_kmh": 21
    },
    {
-    "code": 51,
+    "code": 3,
     "day": "2026-12-14",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.1,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 10,
     "tmax": 9,
     "tmin": 4,
@@ -399,7 +418,7 @@
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 11,
-    "tmin": 9,
+    "tmin": 8,
     "wind_kmh": 17
    },
    {
