@@ -311,10 +311,7 @@
     "address": "10 RUE JEAN JAURES",
     "id": 59278003,
     "postcode": "59278",
-    "prices": {
-     "e10": 1.865,
-     "gazole": 1.915
-    },
+    "prices": {},
     "town": "Escautpont"
    },
    {
