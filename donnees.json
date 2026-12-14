@@ -359,11 +359,11 @@
     "day": "2026-12-14",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.7,
+    "precip_mm": 0.1,
     "precip_prob": 10,
     "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 17
+    "wind_kmh": 18
    },
    {
     "code": 3,
@@ -377,11 +377,11 @@
     "wind_kmh": 17
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-16",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.1,
     "precip_prob": 13,
     "tmax": 10,
     "tmin": 6,
