@@ -248,7 +248,10 @@
     "address": "386-388 Rue Jean Jaurès",
     "id": 59860003,
     "postcode": "59860",
-    "prices": {},
+    "prices": {
+     "e10": 1.889,
+     "gazole": 1.859
+    },
     "town": "Bruay-sur-l'Escaut"
    },
    {
@@ -275,9 +278,7 @@
     "address": "9-12 RUE E. MACAREZ",
     "id": 59300015,
     "postcode": "59300",
-    "prices": {
-     "gazole": 1.835
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
@@ -381,8 +382,8 @@
     "precip_mm": 0.0,
     "precip_prob": 18,
     "tmax": 10,
-    "tmin": 6,
-    "wind_kmh": 25
+    "tmin": 7,
+    "wind_kmh": 24
    },
    {
     "code": 53,
