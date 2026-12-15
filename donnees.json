@@ -2,6 +2,126 @@
  "agenda": {
   "events": [
    {
+    "all_day": true,
+    "end": "2027-01-01T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-03-07T00:00:00+01:00",
+    "title": "Visite Découverte de la Bibliothèque des Jésuites",
+    "url": "https://www.tourismevalenciennes.fr/offres/visite-decouverte-de-la-bibliotheque-des-jesuites-valenciennes-fr-6009241/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-24T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-10-31T00:00:00+01:00",
+    "title": "Exposition \"Les poisons du livre\" à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-les-poisons-du-livre-a-valenciennes-valenciennes-fr-6741235/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-11-10T00:00:00+01:00",
+    "title": "Exposition photo d'Etienne Deblock à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-photo-detienne-deblock-a-valenciennes-valenciennes-fr-6741233/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-27T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-11-10T00:00:00+01:00",
+    "title": "Exposition photo \"Empreintes urbaines\" à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-photo-empreintes-urbaines-a-valenciennes-valenciennes-fr-6907935/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-28T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-11-27T00:00:00+01:00",
+    "title": "Entrez dans la magie de Noël à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/entrez-dans-la-magie-de-noel-a-valenciennes-valenciennes-fr-6016171/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-15T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-02T00:00:00+01:00",
+    "title": "Exposition \"L'empreinte des songes\" au Centre d'art Ronzier",
+    "url": "https://www.tourismevalenciennes.fr/offres/exposition-lempreinte-des-songes-au-centre-dart-ronzier-valenciennes-fr-6951376/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-16T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Vicq",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-15T00:00:00+01:00",
+    "title": "Show de Noël Gaulois à Vicq",
+    "url": "https://www.tourismevalenciennes.fr/offres/show-de-noel-gaulois-a-vicq-vicq-fr-6933267/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-17T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-16T00:00:00+01:00",
+    "title": "Spectacle Ballet - Les Quatre Saisons à Anzin",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-ballet-les-quatre-saisons-a-anzin-anzin-fr-6368910/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-17T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-16T00:00:00+01:00",
+    "title": "Théâtre et musique \"Le Père Noël est une ordure\" au conservatoire",
+    "url": "https://www.tourismevalenciennes.fr/offres/theatre-et-musique-le-pere-noel-est-une-ordure-au-conservatoire-valenciennes-fr-6788758/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-19T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-18T00:00:00+01:00",
+    "title": "Concert Candlelight \"Musiques de Noël\" au Royal Hainaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/concert-candlelight-musiques-de-noel-au-royal-hainaut-valenciennes-fr-6019681/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-19T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-18T00:00:00+01:00",
+    "title": "The Jury Experience\" L'IA meurtrière à Anzin",
+    "url": "https://www.tourismevalenciennes.fr/offres/the-jury-experience-lia-meurtriere-a-anzin-anzin-fr-6136664/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-18T00:00:00+01:00",
+    "title": "Marché de Noël à Hergnies",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-hergnies-saint-saulve-fr-6109785/"
+   },
+   {
     "all_day": false,
     "end": "2026-12-18T22:00:00+01:00",
     "hour_known": true,
@@ -10,6 +130,26 @@
     "start": "2026-12-18T20:30:00+01:00",
     "title": "CONCERT-HOMMAGE À DANIEL BALAVOINE",
     "url": "https://www.ville-saint-saulve.fr/event/concert-hommage-a-daniel-balavoine/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "Spectacle jeunesse \"Le Père Noël est enrhumé\" à l'Odyssée",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-jeunesse-le-pere-noel-est-enrhume-a-lodyssee-valenciennes-fr-6910362/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-02-21T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "The Jazz Room : Marvin Gaye mis à l’honneur lors d’une soirée soul au Royal Hainaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/the-jazz-room-marvin-gaye-mis-a-lhonneur-lors-dune-soiree-soul-au-royal-hainaut-valenciennes-fr-6823497/"
    },
    {
     "all_day": false,
@@ -210,15 +350,15 @@
     "precip_mm": 0.0,
     "precip_prob": 11,
     "tmax": 10,
-    "tmin": 7,
-    "wind_kmh": 24
+    "tmin": 8,
+    "wind_kmh": 23
    },
    {
-    "code": 53,
+    "code": 61,
     "day": "2026-12-17",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 8.1,
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 9.5,
     "precip_prob": 81,
     "tmax": 9,
     "tmin": 7,
