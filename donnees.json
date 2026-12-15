@@ -376,19 +376,19 @@
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 10,
-    "tmin": 7,
-    "wind_kmh": 23
+    "tmin": 8,
+    "wind_kmh": 22
    },
    {
     "code": 53,
     "day": "2026-12-17",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.0,
+    "precip_mm": 2.8,
     "precip_prob": 82,
     "tmax": 9,
-    "tmin": 5,
-    "wind_kmh": 20
+    "tmin": 7,
+    "wind_kmh": 17
    },
    {
     "code": 3,
