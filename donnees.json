@@ -210,7 +210,7 @@
     "postcode": "59770",
     "prices": {
      "e10": 1.886,
-     "gazole": 1.961
+     "gazole": 1.951
     },
     "town": "Marly"
    },
@@ -265,7 +265,10 @@
     "address": "3 Boulevard Eisen",
     "id": 59300005,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.815,
+     "gazole": 2.279
+    },
     "town": "Valenciennes"
    },
    {
@@ -339,8 +342,8 @@
     "precip_mm": 0.0,
     "precip_prob": 2,
     "tmax": 11,
-    "tmin": 9,
-    "wind_kmh": 18
+    "tmin": 10,
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -351,14 +354,14 @@
     "precip_prob": 11,
     "tmax": 10,
     "tmin": 8,
-    "wind_kmh": 23
+    "wind_kmh": 24
    },
    {
     "code": 61,
     "day": "2026-12-17",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 9.5,
+    "precip_mm": 8.2,
     "precip_prob": 81,
     "tmax": 9,
     "tmin": 7,
