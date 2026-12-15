@@ -366,7 +366,7 @@
     "precip_prob": 0,
     "tmax": 12,
     "tmin": 10,
-    "wind_kmh": 19
+    "wind_kmh": 18
    },
    {
     "code": 3,
@@ -380,15 +380,15 @@
     "wind_kmh": 23
    },
    {
-    "code": 55,
+    "code": 53,
     "day": "2026-12-17",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 3.1,
+    "label": "Bruine",
+    "precip_mm": 3.0,
     "precip_prob": 82,
     "tmax": 9,
-    "tmin": 7,
-    "wind_kmh": 19
+    "tmin": 5,
+    "wind_kmh": 20
    },
    {
     "code": 3,
