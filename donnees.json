@@ -75,6 +75,16 @@
     "all_day": true,
     "end": "2026-12-17T00:00:00+01:00",
     "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-16T00:00:00+01:00",
+    "title": "Conte musical de Noël à Condé-sur-l'Escaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/conte-musical-de-noel-a-conde-sur-lescaut-valenciennes-fr-6963050/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-17T00:00:00+01:00",
+    "hour_known": false,
     "place": "Anzin",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-16T00:00:00+01:00",
@@ -125,7 +135,7 @@
     "all_day": false,
     "end": "2026-12-18T22:00:00+01:00",
     "hour_known": true,
-    "place": "O’Centr’Halle",
+    "place": "Espace Athena",
     "source": "Mairie de Saint-Saulve",
     "start": "2026-12-18T20:30:00+01:00",
     "title": "CONCERT-HOMMAGE À DANIEL BALAVOINE",
@@ -356,7 +366,7 @@
     "precip_prob": 0,
     "tmax": 12,
     "tmin": 10,
-    "wind_kmh": 18
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -370,15 +380,15 @@
     "wind_kmh": 23
    },
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-17",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 3.4,
-    "precip_prob": 71,
+    "label": "Bruine dense",
+    "precip_mm": 3.1,
+    "precip_prob": 82,
     "tmax": 9,
     "tmin": 7,
-    "wind_kmh": 18
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -386,7 +396,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 16,
+    "precip_prob": 14,
     "tmax": 11,
     "tmin": 7,
     "wind_kmh": 21
@@ -408,7 +418,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 46,
+    "precip_prob": 31,
     "tmax": 10,
     "tmin": 3,
     "wind_kmh": 23
