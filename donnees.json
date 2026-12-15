@@ -303,7 +303,6 @@
     "id": 59770003,
     "postcode": "59770",
     "prices": {
-     "e10": 1.966,
      "gazole": 2.041
     },
     "town": "Marly"
@@ -360,8 +359,8 @@
     "precip_mm": 0.0,
     "precip_prob": 0,
     "tmax": 11,
-    "tmin": 10,
-    "wind_kmh": 18
+    "tmin": 9,
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -375,15 +374,15 @@
     "wind_kmh": 23
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-17",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 4.85,
+    "label": "Bruine faible",
+    "precip_mm": 2.03,
     "precip_prob": 69,
     "tmax": 8,
     "tmin": 7,
-    "wind_kmh": 18
+    "wind_kmh": 19
    },
    {
     "code": 51,
