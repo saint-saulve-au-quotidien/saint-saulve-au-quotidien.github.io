@@ -122,6 +122,16 @@
     "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-hergnies-saint-saulve-fr-6109785/"
    },
    {
+    "all_day": true,
+    "end": "2026-12-21T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Beuvrages",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-18T00:00:00+01:00",
+    "title": "Féerie d'hiver à Beuvrages",
+    "url": "https://www.tourismevalenciennes.fr/offres/feerie-dhiver-a-beuvrages-beuvrages-fr-6121153/"
+   },
+   {
     "all_day": false,
     "end": "2026-12-18T22:00:00+01:00",
     "hour_known": true,
@@ -135,21 +145,31 @@
     "all_day": true,
     "end": "2026-12-20T00:00:00+01:00",
     "hour_known": false,
-    "place": "Valenciennes",
+    "place": "",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-19T00:00:00+01:00",
-    "title": "Spectacle jeunesse \"Le Père Noël est enrhumé\" à l'Odyssée",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-jeunesse-le-pere-noel-est-enrhume-a-lodyssee-valenciennes-fr-6910362/"
+    "title": "Concert \"Le chanteur - hommage à Balavoine\" à Saint-Saulve",
+    "url": "https://www.tourismevalenciennes.fr/offres/concert-le-chanteur-hommage-a-balavoine-a-saint-saulve-saint-saulve-fr-6834445/"
    },
    {
     "all_day": true,
-    "end": "2027-02-21T00:00:00+01:00",
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Marly",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "Spectacle \"Le Père Noël a les boules\"",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-le-pere-noel-a-les-boules-marly-fr-6964537/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-01T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-19T00:00:00+01:00",
-    "title": "The Jazz Room : Marvin Gaye mis à l’honneur lors d’une soirée soul au Royal Hainaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/the-jazz-room-marvin-gaye-mis-a-lhonneur-lors-dune-soiree-soul-au-royal-hainaut-valenciennes-fr-6823497/"
+    "title": "Spectacle du Théâtre Mariska à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-du-theatre-mariska-a-valenciennes-valenciennes-fr-6240324/"
    },
    {
     "all_day": false,
@@ -363,15 +383,15 @@
     "wind_kmh": 23
    },
    {
-    "code": 55,
+    "code": 61,
     "day": "2026-12-17",
-    "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 2.2,
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 2.5,
     "precip_prob": 59,
     "tmax": 9,
-    "tmin": 7,
-    "wind_kmh": 23
+    "tmin": 6,
+    "wind_kmh": 24
    },
    {
     "code": 3,
@@ -380,8 +400,8 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 12,
-    "tmax": 11,
-    "tmin": 7,
+    "tmax": 10,
+    "tmin": 8,
     "wind_kmh": 18
    },
    {
@@ -393,7 +413,7 @@
     "precip_prob": 78,
     "tmax": 11,
     "tmin": 7,
-    "wind_kmh": 34
+    "wind_kmh": 33
    },
    {
     "code": 51,
@@ -404,7 +424,7 @@
     "precip_prob": 43,
     "tmax": 10,
     "tmin": 3,
-    "wind_kmh": 22
+    "wind_kmh": 21
    },
    {
     "code": 51,
@@ -415,7 +435,7 @@
     "precip_prob": 46,
     "tmax": 8,
     "tmin": 3,
-    "wind_kmh": 19
+    "wind_kmh": 16
    },
    {
     "code": 53,
@@ -426,7 +446,7 @@
     "precip_prob": 65,
     "tmax": 7,
     "tmin": 3,
-    "wind_kmh": 23
+    "wind_kmh": 20
    }
   ],
   "read_on": "2026-12-16"
