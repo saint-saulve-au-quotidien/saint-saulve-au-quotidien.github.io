@@ -382,25 +382,25 @@
     "precip_prob": 0,
     "tmax": 10,
     "tmin": 7,
-    "wind_kmh": 25
+    "wind_kmh": 24
    },
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-17",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.6,
+    "label": "Bruine dense",
+    "precip_mm": 2.4,
     "precip_prob": 86,
     "tmax": 9,
-    "tmin": 6,
-    "wind_kmh": 21
+    "tmin": 7,
+    "wind_kmh": 22
    },
    {
     "code": 51,
     "day": "2026-12-18",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.35,
+    "precip_mm": 0.4,
     "precip_prob": 12,
     "tmax": 10,
     "tmin": 8,
