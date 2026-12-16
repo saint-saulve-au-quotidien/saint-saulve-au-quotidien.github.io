@@ -63,36 +63,6 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-17T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-16T00:00:00+01:00",
-    "title": "Conte musical de Noël à Condé-sur-l'Escaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/conte-musical-de-noel-a-conde-sur-lescaut-valenciennes-fr-6963050/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-17T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-16T00:00:00+01:00",
-    "title": "Spectacle Ballet - Les Quatre Saisons à Anzin",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-ballet-les-quatre-saisons-a-anzin-anzin-fr-6368910/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-17T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-16T00:00:00+01:00",
-    "title": "Théâtre et musique \"Le Père Noël est une ordure\" au conservatoire",
-    "url": "https://www.tourismevalenciennes.fr/offres/theatre-et-musique-le-pere-noel-est-une-ordure-au-conservatoire-valenciennes-fr-6788758/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-19T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -222,10 +192,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/concert-exceptionnel-du-nouvel-an-2/"
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "carburants": {
-  "read_on": "2026-12-16",
+  "read_on": "2026-12-17",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -374,48 +344,37 @@
  "meteo": {
   "days": [
    {
-    "code": 3,
-    "day": "2026-12-16",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
-    "precip_prob": 0,
-    "tmax": 11,
-    "tmin": 7,
-    "wind_kmh": 23
-   },
-   {
     "code": 53,
     "day": "2026-12-17",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.2,
+    "precip_mm": 1.6,
     "precip_prob": 71,
     "tmax": 9,
-    "tmin": 6,
-    "wind_kmh": 23
+    "tmin": 8,
+    "wind_kmh": 22
    },
    {
     "code": 51,
     "day": "2026-12-18",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.4,
+    "precip_mm": 0.2,
     "precip_prob": 14,
     "tmax": 10,
     "tmin": 8,
-    "wind_kmh": 23
+    "wind_kmh": 21
    },
    {
     "code": 61,
     "day": "2026-12-19",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 6.3,
+    "precip_mm": 6.15,
     "precip_prob": 93,
     "tmax": 11,
     "tmin": 7,
-    "wind_kmh": 35
+    "wind_kmh": 34
    },
    {
     "code": 51,
@@ -449,9 +408,20 @@
     "tmax": 7,
     "tmin": 4,
     "wind_kmh": 17
+   },
+   {
+    "code": 45,
+    "day": "2026-12-23",
+    "emoji": "🌫️",
+    "label": "Brouillard",
+    "precip_mm": 0.0,
+    "precip_prob": 27,
+    "tmax": 5,
+    "tmin": 3,
+    "wind_kmh": 5
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "station_names": {
   "59243002": {
