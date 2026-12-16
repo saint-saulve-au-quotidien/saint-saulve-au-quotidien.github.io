@@ -363,10 +363,10 @@
     "wind_kmh": 23
    },
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-17",
     "emoji": "🌦️",
-    "label": "Bruine",
+    "label": "Bruine dense",
     "precip_mm": 2.2,
     "precip_prob": 59,
     "tmax": 9,
