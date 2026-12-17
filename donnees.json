@@ -250,10 +250,7 @@
     "address": "386-388 Rue Jean Jaurès",
     "id": 59860003,
     "postcode": "59860",
-    "prices": {
-     "e10": 1.889,
-     "gazole": 1.859
-    },
+    "prices": {},
     "town": "Bruay-sur-l'Escaut"
    },
    {
@@ -320,6 +317,7 @@
     "id": 59278003,
     "postcode": "59278",
     "prices": {
+     "e10": 1.829,
      "gazole": 1.859
     },
     "town": "Escautpont"
@@ -352,10 +350,7 @@
     "address": "27 boulevard saly",
     "id": 59300023,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.795,
-     "gazole": 1.835
-    },
+    "prices": {},
     "town": "Valenciennes"
    }
   ]
@@ -369,7 +364,7 @@
     "label": "Bruine",
     "precip_mm": 2.5,
     "precip_prob": 96,
-    "tmax": 9,
+    "tmax": 10,
     "tmin": 8,
     "wind_kmh": 22
    },
@@ -378,22 +373,22 @@
     "day": "2026-12-18",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.1,
+    "precip_mm": 0.6,
     "precip_prob": 20,
     "tmax": 10,
     "tmin": 8,
-    "wind_kmh": 21
+    "wind_kmh": 22
    },
    {
-    "code": 61,
+    "code": 55,
     "day": "2026-12-19",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 4.2,
+    "emoji": "🌦️",
+    "label": "Bruine dense",
+    "precip_mm": 2.6,
     "precip_prob": 100,
-    "tmax": 10,
+    "tmax": 9,
     "tmin": 7,
-    "wind_kmh": 34
+    "wind_kmh": 35
    },
    {
     "code": 51,
