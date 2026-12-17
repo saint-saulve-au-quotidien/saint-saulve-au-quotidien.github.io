@@ -374,7 +374,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.7,
-    "precip_prob": 20,
+    "precip_prob": 24,
     "tmax": 10,
     "tmin": 8,
     "wind_kmh": 20
@@ -396,7 +396,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 3.5,
-    "precip_prob": 53,
+    "precip_prob": 59,
     "tmax": 9,
     "tmin": 6,
     "wind_kmh": 26
@@ -407,7 +407,7 @@
     "emoji": "🌦️",
     "label": "Averses faibles",
     "precip_mm": 6.2,
-    "precip_prob": 58,
+    "precip_prob": 68,
     "tmax": 8,
     "tmin": 4,
     "wind_kmh": 26
@@ -418,7 +418,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 2.5,
-    "precip_prob": 65,
+    "precip_prob": 76,
     "tmax": 7,
     "tmin": 3,
     "wind_kmh": 20
