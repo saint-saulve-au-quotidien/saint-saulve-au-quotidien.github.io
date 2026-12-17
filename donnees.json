@@ -115,11 +115,21 @@
     "all_day": true,
     "end": "2026-12-20T00:00:00+01:00",
     "hour_known": false,
-    "place": "",
+    "place": "Valenciennes",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-19T00:00:00+01:00",
-    "title": "Concert \"Le chanteur - hommage à Balavoine\" à Saint-Saulve",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-le-chanteur-hommage-a-balavoine-a-saint-saulve-saint-saulve-fr-6834445/"
+    "title": "Spectacle de marionnettes \"Conte d'hiver\" à Condé-sur-l'Escaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-de-marionnettes-conte-dhiver-a-conde-sur-lescaut-valenciennes-fr-6950351/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "Spectacle jeunesse \"Le Père Noël est enrhumé\" à l'Odyssée",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-jeunesse-le-pere-noel-est-enrhume-a-lodyssee-valenciennes-fr-6910362/"
    },
    {
     "all_day": true,
@@ -140,6 +150,16 @@
     "start": "2026-12-19T00:00:00+01:00",
     "title": "Spectacle du Théâtre Mariska à Valenciennes",
     "url": "https://www.tourismevalenciennes.fr/offres/spectacle-du-theatre-mariska-a-valenciennes-valenciennes-fr-6240324/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-02-21T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "The Jazz Room : Marvin Gaye mis à l’honneur lors d’une soirée soul au Royal Hainaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/the-jazz-room-marvin-gaye-mis-a-lhonneur-lors-dune-soiree-soul-au-royal-hainaut-valenciennes-fr-6823497/"
    },
    {
     "all_day": false,
@@ -348,33 +368,33 @@
     "day": "2026-12-17",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.6,
+    "precip_mm": 2.2,
     "precip_prob": 71,
     "tmax": 9,
     "tmin": 8,
     "wind_kmh": 22
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-18",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.2,
+    "label": "Bruine faible",
+    "precip_mm": 0.8,
     "precip_prob": 12,
     "tmax": 10,
-    "tmin": 8,
+    "tmin": 7,
     "wind_kmh": 21
    },
    {
-    "code": 80,
+    "code": 55,
     "day": "2026-12-19",
     "emoji": "🌦️",
-    "label": "Averses faibles",
-    "precip_mm": 4.3,
+    "label": "Bruine dense",
+    "precip_mm": 4.15,
     "precip_prob": 100,
-    "tmax": 11,
+    "tmax": 10,
     "tmin": 7,
-    "wind_kmh": 36
+    "wind_kmh": 34
    },
    {
     "code": 53,
