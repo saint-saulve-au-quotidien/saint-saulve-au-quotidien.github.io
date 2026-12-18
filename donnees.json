@@ -212,10 +212,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/concert-exceptionnel-du-nouvel-an-2/"
    }
   ],
-  "read_on": "2026-12-17"
+  "read_on": "2026-12-18"
  },
  "carburants": {
-  "read_on": "2026-12-17",
+  "read_on": "2026-12-18",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -268,8 +268,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.784,
-     "gazole": 1.789
+     "e10": 1.773,
+     "gazole": 1.778
     },
     "town": "Valenciennes"
    },
@@ -278,7 +278,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.789
+     "e10": 1.773,
+     "gazole": 1.778
     },
     "town": "Valenciennes"
    },
@@ -307,8 +308,8 @@
     "id": 59770003,
     "postcode": "59770",
     "prices": {
-     "e10": 1.96,
-     "gazole": 2.022
+     "e10": 1.93,
+     "gazole": 1.992
     },
     "town": "Marly"
    },
@@ -358,47 +359,36 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
-    "day": "2026-12-17",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.8,
-    "precip_prob": 96,
-    "tmax": 10,
-    "tmin": 8,
-    "wind_kmh": 22
-   },
-   {
     "code": 51,
     "day": "2026-12-18",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.9,
-    "precip_prob": 24,
+    "precip_mm": 0.6,
+    "precip_prob": 29,
     "tmax": 10,
     "tmin": 8,
-    "wind_kmh": 21
+    "wind_kmh": 18
    },
    {
-    "code": 53,
+    "code": 65,
     "day": "2026-12-19",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.2,
+    "emoji": "🌧️",
+    "label": "Pluie forte",
+    "precip_mm": 13.2,
     "precip_prob": 100,
     "tmax": 10,
-    "tmin": 7,
-    "wind_kmh": 36
+    "tmin": 8,
+    "wind_kmh": 34
    },
    {
     "code": 53,
     "day": "2026-12-20",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.55,
-    "precip_prob": 59,
-    "tmax": 9,
-    "tmin": 7,
+    "precip_mm": 3.75,
+    "precip_prob": 63,
+    "tmax": 10,
+    "tmin": 6,
     "wind_kmh": 24
    },
    {
@@ -406,21 +396,21 @@
     "day": "2026-12-21",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.5,
-    "precip_prob": 68,
-    "tmax": 8,
+    "precip_mm": 4.0,
+    "precip_prob": 60,
+    "tmax": 9,
     "tmin": 5,
-    "wind_kmh": 23
+    "wind_kmh": 22
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-22",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 2.3,
-    "precip_prob": 76,
+    "label": "Bruine",
+    "precip_mm": 2.6,
+    "precip_prob": 78,
     "tmax": 7,
-    "tmin": 5,
+    "tmin": 3,
     "wind_kmh": 20
    },
    {
@@ -429,13 +419,24 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 25,
-    "tmax": 8,
+    "precip_prob": 14,
+    "tmax": 11,
     "tmin": 3,
-    "wind_kmh": 12
+    "wind_kmh": 22
+   },
+   {
+    "code": 3,
+    "day": "2026-12-24",
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
+    "precip_prob": 11,
+    "tmax": 11,
+    "tmin": 6,
+    "wind_kmh": 16
    }
   ],
-  "read_on": "2026-12-17"
+  "read_on": "2026-12-18"
  },
  "station_names": {
   "59243002": {
