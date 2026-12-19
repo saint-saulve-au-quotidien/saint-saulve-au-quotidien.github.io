@@ -63,26 +63,6 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-19T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-18T00:00:00+01:00",
-    "title": "Concert Candlelight \"Musiques de Noël\" au Royal Hainaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-candlelight-musiques-de-noel-au-royal-hainaut-valenciennes-fr-6019681/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-19T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-18T00:00:00+01:00",
-    "title": "The Jury Experience\" L'IA meurtrière à Anzin",
-    "url": "https://www.tourismevalenciennes.fr/offres/the-jury-experience-lia-meurtriere-a-anzin-anzin-fr-6136664/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-20T00:00:00+01:00",
     "hour_known": false,
     "place": "",
@@ -100,16 +80,6 @@
     "start": "2026-12-18T00:00:00+01:00",
     "title": "Féerie d'hiver à Beuvrages",
     "url": "https://www.tourismevalenciennes.fr/offres/feerie-dhiver-a-beuvrages-beuvrages-fr-6121153/"
-   },
-   {
-    "all_day": false,
-    "end": "2026-12-18T22:00:00+01:00",
-    "hour_known": true,
-    "place": "Espace Athena",
-    "source": "Mairie de Saint-Saulve",
-    "start": "2026-12-18T20:30:00+01:00",
-    "title": "CONCERT-HOMMAGE À DANIEL BALAVOINE",
-    "url": "https://www.ville-saint-saulve.fr/event/concert-hommage-a-daniel-balavoine/"
    },
    {
     "all_day": true,
@@ -222,10 +192,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/salon-du-mariage/"
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "carburants": {
-  "read_on": "2026-12-18",
+  "read_on": "2026-12-19",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -282,7 +252,7 @@
     "postcode": "59300",
     "prices": {
      "e10": 1.773,
-     "gazole": 1.778
+     "gazole": 1.798
     },
     "town": "Valenciennes"
    },
@@ -292,7 +262,7 @@
     "postcode": "59300",
     "prices": {
      "e10": 1.773,
-     "gazole": 1.778
+     "gazole": 1.797
     },
     "town": "Valenciennes"
    },
@@ -321,8 +291,8 @@
     "id": 59770003,
     "postcode": "59770",
     "prices": {
-     "e10": 1.93,
-     "gazole": 1.992
+     "e10": 1.946,
+     "gazole": 2.001
     },
     "town": "Marly"
    },
@@ -368,47 +338,36 @@
  "meteo": {
   "days": [
    {
-    "code": 51,
-    "day": "2026-12-18",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.2,
-    "precip_prob": 45,
-    "tmax": 11,
-    "tmin": 8,
-    "wind_kmh": 20
-   },
-   {
     "code": 55,
     "day": "2026-12-19",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 3.9,
+    "precip_mm": 3.6,
     "precip_prob": 100,
-    "tmax": 10,
+    "tmax": 11,
     "tmin": 8,
-    "wind_kmh": 33
+    "wind_kmh": 32
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-20",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.8,
-    "precip_prob": 60,
-    "tmax": 9,
-    "tmin": 5,
-    "wind_kmh": 25
+    "label": "Bruine",
+    "precip_mm": 1.4,
+    "precip_prob": 59,
+    "tmax": 8,
+    "tmin": 7,
+    "wind_kmh": 21
    },
    {
     "code": 55,
     "day": "2026-12-21",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 2.65,
-    "precip_prob": 76,
+    "precip_mm": 2.7,
+    "precip_prob": 80,
     "tmax": 9,
-    "tmin": 5,
+    "tmin": 6,
     "wind_kmh": 21
    },
    {
@@ -417,7 +376,7 @@
     "emoji": "🌦️",
     "label": "Bruine dense",
     "precip_mm": 2.6,
-    "precip_prob": 86,
+    "precip_prob": 78,
     "tmax": 8,
     "tmin": 3,
     "wind_kmh": 22
@@ -428,7 +387,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 20,
+    "precip_prob": 16,
     "tmax": 9,
     "tmin": 3,
     "wind_kmh": 19
@@ -443,9 +402,20 @@
     "tmax": 12,
     "tmin": 4,
     "wind_kmh": 23
+   },
+   {
+    "code": 51,
+    "day": "2026-12-25",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.8,
+    "precip_prob": 4,
+    "tmax": 10,
+    "tmin": 2,
+    "wind_kmh": 10
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "station_names": {
   "59243002": {
