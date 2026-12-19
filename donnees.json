@@ -3,16 +3,6 @@
   "events": [
    {
     "all_day": true,
-    "end": "2027-01-01T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-03-07T00:00:00+01:00",
-    "title": "Visite Découverte de la Bibliothèque des Jésuites",
-    "url": "https://www.tourismevalenciennes.fr/offres/visite-decouverte-de-la-bibliotheque-des-jesuites-valenciennes-fr-6009241/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-24T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -63,16 +53,6 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-18T00:00:00+01:00",
-    "title": "Marché de Noël à Hergnies",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-hergnies-saint-saulve-fr-6109785/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-21T00:00:00+01:00",
     "hour_known": false,
     "place": "Beuvrages",
@@ -95,6 +75,16 @@
     "all_day": true,
     "end": "2026-12-20T00:00:00+01:00",
     "hour_known": false,
+    "place": "",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "Marché de Noël à Hergnies",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-hergnies-saint-saulve-fr-6109785/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
     "place": "Anzin",
     "source": "Office de tourisme de Valenciennes",
     "start": "2026-12-19T00:00:00+01:00",
@@ -110,6 +100,26 @@
     "start": "2026-12-19T00:00:00+01:00",
     "title": "Spectacle de marionnettes \"Conte d'hiver\" à Condé-sur-l'Escaut",
     "url": "https://www.tourismevalenciennes.fr/offres/spectacle-de-marionnettes-conte-dhiver-a-conde-sur-lescaut-valenciennes-fr-6950351/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "Spectacle jeunesse \"Le Père Noël est enrhumé\" à l'Odyssée",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-jeunesse-le-pere-noel-est-enrhume-a-lodyssee-valenciennes-fr-6910362/"
+   },
+   {
+    "all_day": true,
+    "end": "2026-12-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Marly",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-19T00:00:00+01:00",
+    "title": "Spectacle \"Le Père Noël a les boules\"",
+    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-le-pere-noel-a-les-boules-marly-fr-6964537/"
    },
    {
     "all_day": true,
@@ -140,6 +150,16 @@
     "start": "2026-12-19T15:00:00+01:00",
     "title": "SORTIE EN BUS : MARCHÉ DE NOËL",
     "url": "https://www.ville-saint-saulve.fr/event/sortie-en-bus-marche-de-noel/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-03-27T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-26T00:00:00+01:00",
+    "title": "Candlelight : \"hommage à Michael Jackson\" au Royal Hainaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/candlelight-hommage-a-michael-jackson-au-royal-hainaut-valenciennes-fr-6823499/"
    },
    {
     "all_day": false,
