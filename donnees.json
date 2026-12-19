@@ -221,9 +221,7 @@
     "address": "36 AV DE ST AMAND",
     "id": 59300021,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.929
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
@@ -372,26 +370,26 @@
     "wind_kmh": 30
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-20",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 3.4,
+    "label": "Bruine faible",
+    "precip_mm": 1.1,
     "precip_prob": 82,
     "tmax": 8,
-    "tmin": 8,
-    "wind_kmh": 22
+    "tmin": 7,
+    "wind_kmh": 24
    },
    {
     "code": 61,
     "day": "2026-12-21",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 5.83,
+    "precip_mm": 4.45,
     "precip_prob": 82,
     "tmax": 8,
     "tmin": 6,
-    "wind_kmh": 21
+    "wind_kmh": 22
    },
    {
     "code": 61,
