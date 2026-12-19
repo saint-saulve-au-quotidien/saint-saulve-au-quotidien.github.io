@@ -13,16 +13,6 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-11-10T00:00:00+01:00",
-    "title": "Exposition photo d'Etienne Deblock à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-photo-detienne-deblock-a-valenciennes-valenciennes-fr-6741233/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-27T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -63,66 +53,6 @@
    },
    {
     "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Concert \"Le chanteur - hommage à Balavoine\" à Saint-Saulve",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-le-chanteur-hommage-a-balavoine-a-saint-saulve-saint-saulve-fr-6834445/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Marché de Noël à Hergnies",
-    "url": "https://www.tourismevalenciennes.fr/offres/marche-de-noel-a-hergnies-saint-saulve-fr-6109785/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Parade du Père Noël à Anzin",
-    "url": "https://www.tourismevalenciennes.fr/offres/parade-du-pere-noel-a-anzin-anzin-fr-6096658/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Spectacle de marionnettes \"Conte d'hiver\" à Condé-sur-l'Escaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-de-marionnettes-conte-dhiver-a-conde-sur-lescaut-valenciennes-fr-6950351/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Spectacle jeunesse \"Le Père Noël est enrhumé\" à l'Odyssée",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-jeunesse-le-pere-noel-est-enrhume-a-lodyssee-valenciennes-fr-6910362/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-20T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Marly",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Spectacle \"Le Père Noël a les boules\"",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-le-pere-noel-a-les-boules-marly-fr-6964537/"
-   },
-   {
-    "all_day": true,
     "end": "2027-01-01T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -130,26 +60,6 @@
     "start": "2026-12-19T00:00:00+01:00",
     "title": "Spectacle du Théâtre Mariska à Valenciennes",
     "url": "https://www.tourismevalenciennes.fr/offres/spectacle-du-theatre-mariska-a-valenciennes-valenciennes-fr-6240324/"
-   },
-   {
-    "all_day": false,
-    "end": "2026-12-19T12:00:00+01:00",
-    "hour_known": true,
-    "place": "O’centr’halle",
-    "source": "Mairie de Saint-Saulve",
-    "start": "2026-12-19T08:00:00+01:00",
-    "title": "Don de sang",
-    "url": "https://www.ville-saint-saulve.fr/event/don-de-sang-11/"
-   },
-   {
-    "all_day": false,
-    "end": "2026-12-19T23:00:00+01:00",
-    "hour_known": true,
-    "place": "",
-    "source": "Mairie de Saint-Saulve",
-    "start": "2026-12-19T15:00:00+01:00",
-    "title": "SORTIE EN BUS : MARCHÉ DE NOËL",
-    "url": "https://www.ville-saint-saulve.fr/event/sortie-en-bus-marche-de-noel/"
    },
    {
     "all_day": true,
@@ -212,10 +122,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/salon-du-mariage/"
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "carburants": {
-  "read_on": "2026-12-19",
+  "read_on": "2026-12-20",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -358,25 +268,14 @@
  "meteo": {
   "days": [
    {
-    "code": 61,
-    "day": "2026-12-19",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 5.3,
-    "precip_prob": 100,
-    "tmax": 11,
-    "tmin": 8,
-    "wind_kmh": 30
-   },
-   {
     "code": 53,
     "day": "2026-12-20",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 4.8,
-    "precip_prob": 50,
-    "tmax": 8,
-    "tmin": 6,
+    "precip_mm": 3.6,
+    "precip_prob": 80,
+    "tmax": 9,
+    "tmin": 8,
     "wind_kmh": 24
    },
    {
@@ -384,19 +283,19 @@
     "day": "2026-12-21",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 3.7,
-    "precip_prob": 83,
+    "precip_mm": 3.1,
+    "precip_prob": 85,
     "tmax": 8,
     "tmin": 6,
-    "wind_kmh": 24
+    "wind_kmh": 25
    },
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-22",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.22,
-    "precip_prob": 86,
+    "label": "Bruine dense",
+    "precip_mm": 2.4,
+    "precip_prob": 96,
     "tmax": 7,
     "tmin": 5,
     "wind_kmh": 25
@@ -418,7 +317,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 14,
+    "precip_prob": 23,
     "tmax": 13,
     "tmin": 9,
     "wind_kmh": 23
@@ -429,13 +328,24 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 10,
+    "precip_prob": 11,
     "tmax": 14,
     "tmin": 12,
     "wind_kmh": 16
+   },
+   {
+    "code": 53,
+    "day": "2026-12-26",
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 4.8,
+    "precip_prob": 35,
+    "tmax": 12,
+    "tmin": 5,
+    "wind_kmh": 23
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "station_names": {
   "59243002": {
