@@ -316,7 +316,8 @@
     "id": 59278003,
     "postcode": "59278",
     "prices": {
-     "e10": 1.829
+     "e10": 1.82,
+     "gazole": 1.829
     },
     "town": "Escautpont"
    },
