@@ -163,6 +163,36 @@
    },
    {
     "all_day": false,
+    "end": "2027-01-11T09:45:00+01:00",
+    "hour_known": true,
+    "place": "Salle des sports Coubertin",
+    "source": "Mairie de Saint-Saulve",
+    "start": "2027-01-11T08:45:00+01:00",
+    "title": "Activité seniors : Taï Chi",
+    "url": "https://www.ville-saint-saulve.fr/event/activites-seniors-tai-chi/"
+   },
+   {
+    "all_day": false,
+    "end": "2027-01-12T16:30:00+01:00",
+    "hour_known": true,
+    "place": "O’Centr’Halle",
+    "source": "Mairie de Saint-Saulve",
+    "start": "2027-01-12T14:30:00+01:00",
+    "title": "Activité seniors : Art thérapie",
+    "url": "https://www.ville-saint-saulve.fr/event/activite-seniors-art-therapie-9/"
+   },
+   {
+    "all_day": false,
+    "end": null,
+    "hour_known": true,
+    "place": "Centre de loisirs Fortier",
+    "source": "Mairie de Saint-Saulve",
+    "start": "2027-01-14T14:00:00+01:00",
+    "title": "Activité seniors : Atelier fortier",
+    "url": "https://www.ville-saint-saulve.fr/event/activite-seniors-atelier-fortier-34/"
+   },
+   {
+    "all_day": false,
     "end": "2027-01-17T18:00:00+01:00",
     "hour_known": true,
     "place": "O’Centr’Halle",
@@ -170,6 +200,26 @@
     "start": "2027-01-16T10:00:00+01:00",
     "title": "SALON DU MARIAGE",
     "url": "https://www.ville-saint-saulve.fr/event/salon-du-mariage/"
+   },
+   {
+    "all_day": false,
+    "end": null,
+    "hour_known": true,
+    "place": "Centre de loisirs Fortier",
+    "source": "Mairie de Saint-Saulve",
+    "start": "2027-01-21T14:00:00+01:00",
+    "title": "Activité seniors : Sortie au bowling",
+    "url": "https://www.ville-saint-saulve.fr/event/activite-seniors-sortie-au-bowling-10/"
+   },
+   {
+    "all_day": false,
+    "end": "2027-01-26T11:00:00+01:00",
+    "hour_known": true,
+    "place": "O’Centr’Halle",
+    "source": "Mairie de Saint-Saulve",
+    "start": "2027-01-26T10:00:00+01:00",
+    "title": "Activité seniors : Atelier APA",
+    "url": "https://www.ville-saint-saulve.fr/event/activite-seniors-atelier-apa/"
    }
   ],
   "read_on": "2026-12-21"
@@ -325,33 +375,33 @@
     "day": "2026-12-21",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 4.3,
+    "precip_mm": 4.2,
     "precip_prob": 100,
     "tmax": 9,
     "tmin": 4,
-    "wind_kmh": 19
+    "wind_kmh": 20
    },
    {
-    "code": 61,
+    "code": 55,
     "day": "2026-12-22",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 10.1,
+    "emoji": "🌦️",
+    "label": "Bruine dense",
+    "precip_mm": 5.7,
     "precip_prob": 100,
-    "tmax": 7,
+    "tmax": 8,
     "tmin": 6,
-    "wind_kmh": 21
+    "wind_kmh": 19
    },
    {
     "code": 53,
     "day": "2026-12-23",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.3,
+    "precip_mm": 1.1,
     "precip_prob": 25,
     "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 25
+    "wind_kmh": 24
    },
    {
     "code": 55,
