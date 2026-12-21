@@ -102,6 +102,16 @@
     "url": "https://www.tourismevalenciennes.fr/offres/marionnettes-cheval-de-feu-au-phenix-anzin-fr-6963061/"
    },
    {
+    "all_day": true,
+    "end": "2027-01-01T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-31T00:00:00+01:00",
+    "title": "Cabaret Royal",
+    "url": "https://www.tourismevalenciennes.fr/offres/cabaret-royal-valenciennes-fr-6910347/"
+   },
+   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -112,6 +122,16 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-66/"
    },
    {
+    "all_day": true,
+    "end": "2027-01-02T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-01T00:00:00+01:00",
+    "title": "Concert du Nouvel An par La Chapelle du Hainaut à Valenciennes",
+    "url": "https://www.tourismevalenciennes.fr/offres/concert-du-nouvel-an-par-la-chapelle-du-hainaut-a-valenciennes-valenciennes-fr-6960593/"
+   },
+   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -120,6 +140,16 @@
     "start": "2027-01-03T14:00:00+01:00",
     "title": "Super loto traditionnel",
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-10T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-09T00:00:00+01:00",
+    "title": "Oneman show Julien Bing à Anzin",
+    "url": "https://www.tourismevalenciennes.fr/offres/oneman-show-julien-bing-a-anzin-anzin-fr-6159697/"
    },
    {
     "all_day": false,
@@ -289,10 +319,10 @@
     "day": "2026-12-21",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.2,
-    "precip_prob": 92,
+    "precip_mm": 3.8,
+    "precip_prob": 99,
     "tmax": 8,
-    "tmin": 5,
+    "tmin": 4,
     "wind_kmh": 22
    },
    {
@@ -300,22 +330,22 @@
     "day": "2026-12-22",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 3.4,
-    "precip_prob": 97,
+    "precip_mm": 3.9,
+    "precip_prob": 100,
     "tmax": 7,
     "tmin": 6,
-    "wind_kmh": 23
+    "wind_kmh": 24
    },
    {
     "code": 53,
     "day": "2026-12-23",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.65,
-    "precip_prob": 35,
+    "precip_mm": 1.6,
+    "precip_prob": 22,
     "tmax": 11,
-    "tmin": 5,
-    "wind_kmh": 22
+    "tmin": 6,
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -323,10 +353,10 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 29,
+    "precip_prob": 24,
     "tmax": 13,
-    "tmin": 10,
-    "wind_kmh": 21
+    "tmin": 9,
+    "wind_kmh": 19
    },
    {
     "code": 3,
@@ -334,21 +364,21 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 11,
-    "tmax": 14,
+    "precip_prob": 13,
+    "tmax": 13,
     "tmin": 12,
-    "wind_kmh": 19
+    "wind_kmh": 17
    },
    {
-    "code": 80,
+    "code": 51,
     "day": "2026-12-26",
     "emoji": "🌦️",
-    "label": "Averses faibles",
-    "precip_mm": 4.2,
-    "precip_prob": 49,
+    "label": "Bruine faible",
+    "precip_mm": 2.4,
+    "precip_prob": 52,
     "tmax": 12,
     "tmin": 7,
-    "wind_kmh": 27
+    "wind_kmh": 28
    },
    {
     "code": 51,
