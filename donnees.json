@@ -2,86 +2,6 @@
  "agenda": {
   "events": [
    {
-    "all_day": true,
-    "end": "2027-01-01T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-03-07T00:00:00+01:00",
-    "title": "Visite Découverte de la Bibliothèque des Jésuites",
-    "url": "https://www.tourismevalenciennes.fr/offres/visite-decouverte-de-la-bibliotheque-des-jesuites-valenciennes-fr-6009241/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-24T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-10-31T00:00:00+01:00",
-    "title": "Exposition \"Les poisons du livre\" à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-les-poisons-du-livre-a-valenciennes-valenciennes-fr-6741235/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-27T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-11-10T00:00:00+01:00",
-    "title": "Exposition photo \"Empreintes urbaines\" à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-photo-empreintes-urbaines-a-valenciennes-valenciennes-fr-6907935/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-28T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-11-27T00:00:00+01:00",
-    "title": "Entrez dans la magie de Noël à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/entrez-dans-la-magie-de-noel-a-valenciennes-valenciennes-fr-6016171/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-15T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-02T00:00:00+01:00",
-    "title": "Exposition \"L'empreinte des songes\" au Centre d'art Ronzier",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-lempreinte-des-songes-au-centre-dart-ronzier-valenciennes-fr-6951376/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-01T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Spectacle du Théâtre Mariska à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-du-theatre-mariska-a-valenciennes-valenciennes-fr-6240324/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-30T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-26T00:00:00+01:00",
-    "title": "Concert Candlelight \"Hommage à Jean-Jacques Goldman\" au Royal Hainaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-candlelight-hommage-a-jean-jacques-goldman-au-royal-hainaut-valenciennes-fr-6019683/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-03-27T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-26T00:00:00+01:00",
-    "title": "Candlelight : \"hommage à Michael Jackson\" au Royal Hainaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/candlelight-hommage-a-michael-jackson-au-royal-hainaut-valenciennes-fr-6823499/"
-   },
-   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -90,26 +10,6 @@
     "start": "2026-12-27T14:00:00+01:00",
     "title": "Super loto traditionnel",
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-60/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-30T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-30T00:00:00+01:00",
-    "title": "Marionnettes \"Cheval de FEU\" au phénix",
-    "url": "https://www.tourismevalenciennes.fr/offres/marionnettes-cheval-de-feu-au-phenix-anzin-fr-6963061/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-01T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-31T00:00:00+01:00",
-    "title": "Cabaret Royal",
-    "url": "https://www.tourismevalenciennes.fr/offres/cabaret-royal-valenciennes-fr-6910347/"
    },
    {
     "all_day": false,
@@ -122,16 +22,6 @@
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-66/"
    },
    {
-    "all_day": true,
-    "end": "2027-01-02T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2027-01-01T00:00:00+01:00",
-    "title": "Concert du Nouvel An par La Chapelle du Hainaut à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-du-nouvel-an-par-la-chapelle-du-hainaut-a-valenciennes-valenciennes-fr-6960593/"
-   },
-   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -140,16 +30,6 @@
     "start": "2027-01-03T14:00:00+01:00",
     "title": "Super loto traditionnel",
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-65/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-10T00:00:00+01:00",
-    "hour_known": false,
-    "place": "",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2027-01-09T00:00:00+01:00",
-    "title": "Concert du Nouvel An à St-Saulve",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-du-nouvel-an-a-st-saulve-saint-saulve-fr-6951378/"
    },
    {
     "all_day": false,
@@ -319,29 +199,29 @@
     "day": "2026-12-21",
     "emoji": "🌦️",
     "label": "Bruine dense",
-    "precip_mm": 4.9,
+    "precip_mm": 3.7,
     "precip_prob": 99,
     "tmax": 8,
     "tmin": 4,
-    "wind_kmh": 22
+    "wind_kmh": 23
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-22",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 1.7,
+    "label": "Bruine",
+    "precip_mm": 2.2,
     "precip_prob": 100,
     "tmax": 7,
     "tmin": 6,
-    "wind_kmh": 22
+    "wind_kmh": 23
    },
    {
     "code": 53,
     "day": "2026-12-23",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.4,
+    "precip_mm": 1.6,
     "precip_prob": 22,
     "tmax": 11,
     "tmin": 5,
