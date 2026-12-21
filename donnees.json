@@ -145,6 +145,16 @@
     "all_day": true,
     "end": "2027-01-10T00:00:00+01:00",
     "hour_known": false,
+    "place": "",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-09T00:00:00+01:00",
+    "title": "Concert du Nouvel An à St-Saulve",
+    "url": "https://www.tourismevalenciennes.fr/offres/concert-du-nouvel-an-a-st-saulve-saint-saulve-fr-6951378/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-10T00:00:00+01:00",
+    "hour_known": false,
     "place": "Anzin",
     "source": "Office de tourisme de Valenciennes",
     "start": "2027-01-09T00:00:00+01:00",
@@ -315,36 +325,36 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 55,
     "day": "2026-12-21",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 3.8,
+    "label": "Bruine dense",
+    "precip_mm": 4.9,
     "precip_prob": 99,
     "tmax": 8,
     "tmin": 4,
     "wind_kmh": 22
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-22",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 3.9,
+    "label": "Bruine faible",
+    "precip_mm": 1.7,
     "precip_prob": 100,
     "tmax": 7,
     "tmin": 6,
-    "wind_kmh": 24
+    "wind_kmh": 22
    },
    {
     "code": 53,
     "day": "2026-12-23",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.6,
+    "precip_mm": 1.4,
     "precip_prob": 22,
     "tmax": 11,
-    "tmin": 6,
+    "tmin": 5,
     "wind_kmh": 19
    },
    {
