@@ -152,16 +152,6 @@
     "url": "https://www.tourismevalenciennes.fr/offres/concert-du-nouvel-an-a-st-saulve-saint-saulve-fr-6951378/"
    },
    {
-    "all_day": true,
-    "end": "2027-01-10T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Anzin",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2027-01-09T00:00:00+01:00",
-    "title": "Oneman show Julien Bing à Anzin",
-    "url": "https://www.tourismevalenciennes.fr/offres/oneman-show-julien-bing-a-anzin-anzin-fr-6159697/"
-   },
-   {
     "all_day": false,
     "end": null,
     "hour_known": true,
