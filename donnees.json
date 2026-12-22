@@ -249,8 +249,8 @@
     "id": 59264001,
     "postcode": "59264",
     "prices": {
-     "e10": 1.809,
-     "gazole": 1.798
+     "e10": 1.788,
+     "gazole": 1.79
     },
     "town": "Onnaing"
    },
@@ -266,8 +266,8 @@
     "id": 59300006,
     "postcode": "59300",
     "prices": {
-     "e10": 1.845,
-     "gazole": 1.939
+     "e10": 1.848,
+     "gazole": 1.929
     },
     "town": "Valenciennes"
    },
@@ -372,33 +372,33 @@
     "day": "2026-12-22",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 8.2,
+    "precip_mm": 8.1,
     "precip_prob": 100,
     "tmax": 8,
-    "tmin": 6,
+    "tmin": 5,
     "wind_kmh": 24
    },
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-23",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 1.0,
+    "label": "Bruine",
+    "precip_mm": 1.2,
     "precip_prob": 8,
     "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 22
+    "wind_kmh": 24
    },
    {
     "code": 53,
     "day": "2026-12-24",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.75,
+    "precip_mm": 0.65,
     "precip_prob": 27,
     "tmax": 12,
     "tmin": 8,
-    "wind_kmh": 21
+    "wind_kmh": 23
    },
    {
     "code": 51,
@@ -408,40 +408,40 @@
     "precip_mm": 0.2,
     "precip_prob": 6,
     "tmax": 13,
-    "tmin": 10,
+    "tmin": 9,
     "wind_kmh": 16
    },
    {
-    "code": 80,
+    "code": 51,
     "day": "2026-12-26",
     "emoji": "🌦️",
-    "label": "Averses faibles",
-    "precip_mm": 4.5,
+    "label": "Bruine faible",
+    "precip_mm": 1.2,
     "precip_prob": 59,
     "tmax": 11,
-    "tmin": 5,
-    "wind_kmh": 25
-   },
-   {
-    "code": 51,
-    "day": "2026-12-27",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 26,
-    "tmax": 9,
-    "tmin": 3,
-    "wind_kmh": 14
+    "tmin": 6,
+    "wind_kmh": 20
    },
    {
     "code": 3,
-    "day": "2026-12-28",
+    "day": "2026-12-27",
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 20,
-    "tmax": 7,
+    "precip_prob": 26,
+    "tmax": 9,
     "tmin": 3,
+    "wind_kmh": 13
+   },
+   {
+    "code": 51,
+    "day": "2026-12-28",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.4,
+    "precip_prob": 20,
+    "tmax": 10,
+    "tmin": 6,
     "wind_kmh": 15
    }
   ],
