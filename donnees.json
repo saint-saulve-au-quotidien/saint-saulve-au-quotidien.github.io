@@ -352,7 +352,6 @@
     "id": 59243002,
     "postcode": "59243",
     "prices": {
-     "e10": 1.789,
      "gazole": 1.799
     },
     "town": "Quarouble"
@@ -361,9 +360,7 @@
     "address": "27 boulevard saly",
     "id": 59300023,
     "postcode": "59300",
-    "prices": {
-     "gazole": 1.798
-    },
+    "prices": {},
     "town": "Valenciennes"
    }
   ]
@@ -375,32 +372,32 @@
     "day": "2026-12-22",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 7.7,
+    "precip_mm": 8.2,
     "precip_prob": 100,
     "tmax": 8,
-    "tmin": 4,
+    "tmin": 6,
     "wind_kmh": 24
    },
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-23",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.2,
+    "label": "Bruine faible",
+    "precip_mm": 1.0,
     "precip_prob": 8,
     "tmax": 10,
-    "tmin": 4,
+    "tmin": 5,
     "wind_kmh": 22
    },
    {
-    "code": 61,
+    "code": 53,
     "day": "2026-12-24",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 3.23,
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 1.75,
     "precip_prob": 27,
     "tmax": 12,
-    "tmin": 9,
+    "tmin": 8,
     "wind_kmh": 21
    },
    {
