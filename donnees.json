@@ -231,7 +231,10 @@
     "address": "36 AV DE ST AMAND",
     "id": 59300021,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.949,
+     "gazole": 2.069
+    },
     "town": "Valenciennes"
    },
    {
@@ -354,9 +357,7 @@
     "address": "221 avenue Jean Jaurès",
     "id": 59243002,
     "postcode": "59243",
-    "prices": {
-     "gazole": 1.799
-    },
+    "prices": {},
     "town": "Quarouble"
    },
    {
@@ -375,18 +376,18 @@
     "day": "2026-12-23",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.6,
+    "precip_mm": 0.3,
     "precip_prob": 6,
     "tmax": 9,
-    "tmin": 4,
-    "wind_kmh": 21
+    "tmin": 5,
+    "wind_kmh": 22
    },
    {
-    "code": 53,
+    "code": 63,
     "day": "2026-12-24",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.0,
+    "emoji": "🌧️",
+    "label": "Pluie",
+    "precip_mm": 5.1,
     "precip_prob": 45,
     "tmax": 11,
     "tmin": 9,
@@ -397,7 +398,7 @@
     "day": "2026-12-25",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.1,
+    "precip_mm": 0.3,
     "precip_prob": 6,
     "tmax": 12,
     "tmin": 10,
