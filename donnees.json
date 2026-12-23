@@ -239,8 +239,8 @@
     "id": 59770002,
     "postcode": "59770",
     "prices": {
-     "e10": 1.847,
-     "gazole": 1.941
+     "e10": 1.85,
+     "gazole": 1.931
     },
     "town": "Marly"
    },
@@ -249,8 +249,8 @@
     "id": 59264001,
     "postcode": "59264",
     "prices": {
-     "e10": 1.788,
-     "gazole": 1.79
+     "e10": 1.787,
+     "gazole": 1.789
     },
     "town": "Onnaing"
    },
@@ -371,26 +371,26 @@
  "meteo": {
   "days": [
    {
-    "code": 51,
-    "day": "2026-12-23",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.9,
-    "precip_prob": 6,
-    "tmax": 9,
-    "tmin": 5,
-    "wind_kmh": 20
-   },
-   {
     "code": 53,
-    "day": "2026-12-24",
+    "day": "2026-12-23",
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 1.0,
+    "precip_prob": 6,
+    "tmax": 9,
+    "tmin": 5,
+    "wind_kmh": 19
+   },
+   {
+    "code": 51,
+    "day": "2026-12-24",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.3,
     "precip_prob": 45,
-    "tmax": 10,
-    "tmin": 8,
-    "wind_kmh": 20
+    "tmax": 11,
+    "tmin": 9,
+    "wind_kmh": 22
    },
    {
     "code": 51,
@@ -401,7 +401,7 @@
     "precip_prob": 6,
     "tmax": 12,
     "tmin": 9,
-    "wind_kmh": 18
+    "wind_kmh": 16
    },
    {
     "code": 53,
