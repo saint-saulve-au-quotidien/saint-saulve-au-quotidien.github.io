@@ -377,18 +377,18 @@
     "label": "Bruine faible",
     "precip_mm": 0.5,
     "precip_prob": 4,
-    "tmax": 9,
+    "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 20
+    "wind_kmh": 19
    },
    {
     "code": 61,
     "day": "2026-12-24",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 2.4,
+    "precip_mm": 3.3,
     "precip_prob": 37,
-    "tmax": 11,
+    "tmax": 12,
     "tmin": 8,
     "wind_kmh": 21
    },
