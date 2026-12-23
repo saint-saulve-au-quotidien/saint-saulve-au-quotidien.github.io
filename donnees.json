@@ -3,26 +3,6 @@
   "events": [
    {
     "all_day": true,
-    "end": "2027-01-01T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-03-07T00:00:00+01:00",
-    "title": "Visite Découverte de la Bibliothèque des Jésuites",
-    "url": "https://www.tourismevalenciennes.fr/offres/visite-decouverte-de-la-bibliotheque-des-jesuites-valenciennes-fr-6009241/"
-   },
-   {
-    "all_day": true,
-    "end": "2026-12-24T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-10-31T00:00:00+01:00",
-    "title": "Exposition \"Les poisons du livre\" à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-les-poisons-du-livre-a-valenciennes-valenciennes-fr-6741235/"
-   },
-   {
-    "all_day": true,
     "end": "2026-12-27T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -40,26 +20,6 @@
     "start": "2026-11-27T00:00:00+01:00",
     "title": "Entrez dans la magie de Noël à Valenciennes",
     "url": "https://www.tourismevalenciennes.fr/offres/entrez-dans-la-magie-de-noel-a-valenciennes-valenciennes-fr-6016171/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-15T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-02T00:00:00+01:00",
-    "title": "Exposition \"L'empreinte des songes\" au Centre d'art Ronzier",
-    "url": "https://www.tourismevalenciennes.fr/offres/exposition-lempreinte-des-songes-au-centre-dart-ronzier-valenciennes-fr-6951376/"
-   },
-   {
-    "all_day": true,
-    "end": "2027-01-01T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-19T00:00:00+01:00",
-    "title": "Spectacle du Théâtre Mariska à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/spectacle-du-theatre-mariska-a-valenciennes-valenciennes-fr-6240324/"
    },
    {
     "all_day": true,
@@ -372,21 +332,21 @@
     "day": "2026-12-23",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.1,
-    "precip_prob": 12,
+    "precip_mm": 2.0,
+    "precip_prob": 6,
     "tmax": 9,
     "tmin": 5,
-    "wind_kmh": 22
+    "wind_kmh": 20
    },
    {
-    "code": 55,
+    "code": 51,
     "day": "2026-12-24",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 1.6,
-    "precip_prob": 59,
+    "label": "Bruine faible",
+    "precip_mm": 0.5,
+    "precip_prob": 45,
     "tmax": 11,
-    "tmin": 9,
+    "tmin": 8,
     "wind_kmh": 22
    },
    {
@@ -394,11 +354,11 @@
     "day": "2026-12-25",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.08,
-    "precip_prob": 10,
+    "precip_mm": 0.2,
+    "precip_prob": 6,
     "tmax": 13,
     "tmin": 9,
-    "wind_kmh": 18
+    "wind_kmh": 17
    },
    {
     "code": 53,
@@ -406,7 +366,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 3.6,
-    "precip_prob": 49,
+    "precip_prob": 52,
     "tmax": 11,
     "tmin": 6,
     "wind_kmh": 23
@@ -417,7 +377,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 26,
+    "precip_prob": 35,
     "tmax": 11,
     "tmin": 4,
     "wind_kmh": 18
@@ -428,7 +388,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 4,
+    "precip_prob": 10,
     "tmax": 12,
     "tmin": 8,
     "wind_kmh": 21
