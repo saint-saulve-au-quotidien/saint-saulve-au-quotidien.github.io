@@ -252,8 +252,8 @@
     "id": 59264001,
     "postcode": "59264",
     "prices": {
-     "e10": 1.787,
-     "gazole": 1.789
+     "e10": 1.78,
+     "gazole": 1.792
     },
     "town": "Onnaing"
    },
@@ -377,11 +377,11 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 51,
     "day": "2026-12-24",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.3,
+    "label": "Bruine faible",
+    "precip_mm": 0.7,
     "precip_prob": 41,
     "tmax": 12,
     "tmin": 9,
@@ -392,7 +392,7 @@
     "day": "2026-12-25",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.5,
+    "precip_mm": 0.4,
     "precip_prob": 10,
     "tmax": 13,
     "tmin": 10,
@@ -406,52 +406,52 @@
     "precip_mm": 0.0,
     "precip_prob": 12,
     "tmax": 12,
-    "tmin": 7,
-    "wind_kmh": 21
-   },
-   {
-    "code": 53,
-    "day": "2026-12-27",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 2.2,
-    "precip_prob": 51,
-    "tmax": 8,
-    "tmin": 5,
-    "wind_kmh": 23
+    "tmin": 8,
+    "wind_kmh": 20
    },
    {
     "code": 51,
-    "day": "2026-12-28",
+    "day": "2026-12-27",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 6,
-    "tmax": 11,
-    "tmin": 5,
-    "wind_kmh": 16
+    "precip_mm": 1.0,
+    "precip_prob": 51,
+    "tmax": 9,
+    "tmin": 3,
+    "wind_kmh": 19
    },
    {
     "code": 3,
-    "day": "2026-12-29",
+    "day": "2026-12-28",
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
+    "precip_prob": 6,
+    "tmax": 10,
+    "tmin": 3,
+    "wind_kmh": 17
+   },
+   {
+    "code": 51,
+    "day": "2026-12-29",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 2.6,
     "precip_prob": 39,
-    "tmax": 11,
+    "tmax": 10,
     "tmin": 8,
-    "wind_kmh": 21
+    "wind_kmh": 23
    },
    {
     "code": 51,
     "day": "2026-12-30",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 2.8,
+    "precip_mm": 3.4,
     "precip_prob": 55,
     "tmax": 10,
-    "tmin": 5,
-    "wind_kmh": 21
+    "tmin": 4,
+    "wind_kmh": 20
    }
   ],
   "read_on": "2026-12-24"
