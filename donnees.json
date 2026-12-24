@@ -371,15 +371,15 @@
  "meteo": {
   "days": [
    {
-    "code": 51,
+    "code": 55,
     "day": "2026-12-24",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.7,
-    "precip_prob": 45,
+    "label": "Bruine dense",
+    "precip_mm": 2.1,
+    "precip_prob": 41,
     "tmax": 12,
-    "tmin": 9,
-    "wind_kmh": 19
+    "tmin": 10,
+    "wind_kmh": 21
    },
    {
     "code": 51,
@@ -387,7 +387,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.4,
-    "precip_prob": 6,
+    "precip_prob": 10,
     "tmax": 13,
     "tmin": 10,
     "wind_kmh": 17
@@ -398,7 +398,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 18,
+    "precip_prob": 12,
     "tmax": 12,
     "tmin": 7,
     "wind_kmh": 21
@@ -409,7 +409,7 @@
     "emoji": "🌦️",
     "label": "Bruine",
     "precip_mm": 2.2,
-    "precip_prob": 31,
+    "precip_prob": 51,
     "tmax": 8,
     "tmin": 5,
     "wind_kmh": 23
@@ -420,7 +420,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.3,
-    "precip_prob": 14,
+    "precip_prob": 6,
     "tmax": 11,
     "tmin": 5,
     "wind_kmh": 16
@@ -431,7 +431,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 36,
+    "precip_prob": 39,
     "tmax": 11,
     "tmin": 8,
     "wind_kmh": 21
