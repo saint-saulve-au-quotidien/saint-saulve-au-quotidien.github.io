@@ -377,14 +377,14 @@
  "meteo": {
   "days": [
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-24",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.7,
+    "label": "Bruine",
+    "precip_mm": 1.4,
     "precip_prob": 41,
     "tmax": 12,
-    "tmin": 9,
+    "tmin": 10,
     "wind_kmh": 21
    },
    {
