@@ -363,7 +363,10 @@
     "address": "27 boulevard saly",
     "id": 59300023,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.823,
+     "gazole": 1.85
+    },
     "town": "Valenciennes"
    }
   ]
@@ -378,7 +381,7 @@
     "precip_mm": 2.1,
     "precip_prob": 41,
     "tmax": 12,
-    "tmin": 10,
+    "tmin": 9,
     "wind_kmh": 21
    },
    {
@@ -390,7 +393,7 @@
     "precip_prob": 10,
     "tmax": 13,
     "tmin": 10,
-    "wind_kmh": 17
+    "wind_kmh": 15
    },
    {
     "code": 3,
@@ -399,7 +402,7 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 12,
-    "tmax": 12,
+    "tmax": 11,
     "tmin": 7,
     "wind_kmh": 21
    },
