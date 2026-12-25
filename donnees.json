@@ -222,10 +222,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/activite-seniors-atelier-apa/"
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "carburants": {
-  "read_on": "2026-12-24",
+  "read_on": "2026-12-25",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -279,8 +279,8 @@
     "id": 59300016,
     "postcode": "59300",
     "prices": {
-     "e10": 1.823,
-     "gazole": 1.85
+     "e10": 1.848,
+     "gazole": 1.856
     },
     "town": "Valenciennes"
    },
@@ -289,7 +289,8 @@
     "id": 59300015,
     "postcode": "59300",
     "prices": {
-     "gazole": 1.803
+     "e10": 1.798,
+     "gazole": 1.806
     },
     "town": "Valenciennes"
    },
@@ -318,8 +319,8 @@
     "id": 59770003,
     "postcode": "59770",
     "prices": {
-     "e10": 1.935,
-     "gazole": 2.007
+     "e10": 1.942,
+     "gazole": 2.013
     },
     "town": "Marly"
    },
@@ -374,23 +375,12 @@
  "meteo": {
   "days": [
    {
-    "code": 61,
-    "day": "2026-12-24",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 3.6,
-    "precip_prob": 47,
-    "tmax": 12,
-    "tmin": 10,
-    "wind_kmh": 21
-   },
-   {
     "code": 51,
     "day": "2026-12-25",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.9,
-    "precip_prob": 12,
+    "precip_mm": 0.6,
+    "precip_prob": 4,
     "tmax": 13,
     "tmin": 11,
     "wind_kmh": 16
@@ -401,31 +391,31 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.1,
-    "precip_prob": 15,
+    "precip_prob": 24,
     "tmax": 12,
     "tmin": 9,
-    "wind_kmh": 25
+    "wind_kmh": 24
    },
    {
     "code": 61,
     "day": "2026-12-27",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 5.1,
-    "precip_prob": 53,
+    "precip_mm": 2.4,
+    "precip_prob": 64,
     "tmax": 9,
     "tmin": 4,
-    "wind_kmh": 20
+    "wind_kmh": 24
    },
    {
     "code": 51,
     "day": "2026-12-28",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.6,
-    "precip_prob": 18,
-    "tmax": 11,
-    "tmin": 6,
+    "precip_mm": 0.1,
+    "precip_prob": 14,
+    "tmax": 12,
+    "tmin": 7,
     "wind_kmh": 17
    },
    {
@@ -433,25 +423,36 @@
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.8,
-    "precip_prob": 49,
+    "precip_mm": 1.2,
+    "precip_prob": 51,
     "tmax": 11,
-    "tmin": 6,
-    "wind_kmh": 22
+    "tmin": 7,
+    "wind_kmh": 23
    },
    {
-    "code": 80,
+    "code": 55,
     "day": "2026-12-30",
     "emoji": "🌦️",
-    "label": "Averses faibles",
-    "precip_mm": 6.6,
-    "precip_prob": 51,
-    "tmax": 9,
+    "label": "Bruine dense",
+    "precip_mm": 8.4,
+    "precip_prob": 61,
+    "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 28
+    "wind_kmh": 27
+   },
+   {
+    "code": 51,
+    "day": "2026-12-31",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 1.0,
+    "precip_prob": 51,
+    "tmax": 7,
+    "tmin": 1,
+    "wind_kmh": 18
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "station_names": {
   "59243002": {
