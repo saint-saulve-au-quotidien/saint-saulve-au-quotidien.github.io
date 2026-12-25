@@ -383,26 +383,26 @@
     "wind_kmh": 17
    },
    {
-    "code": 53,
+    "code": 61,
     "day": "2026-12-26",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.2,
+    "emoji": "🌧️",
+    "label": "Pluie faible",
+    "precip_mm": 2.2,
     "precip_prob": 65,
     "tmax": 11,
     "tmin": 9,
-    "wind_kmh": 25
+    "wind_kmh": 27
    },
    {
-    "code": 55,
+    "code": 63,
     "day": "2026-12-27",
-    "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 1.6,
+    "emoji": "🌧️",
+    "label": "Pluie",
+    "precip_mm": 4.6,
     "precip_prob": 68,
-    "tmax": 9,
-    "tmin": 5,
-    "wind_kmh": 17
+    "tmax": 10,
+    "tmin": 6,
+    "wind_kmh": 18
    },
    {
     "code": 51,
@@ -411,42 +411,42 @@
     "label": "Bruine faible",
     "precip_mm": 0.1,
     "precip_prob": 4,
-    "tmax": 12,
+    "tmax": 11,
     "tmin": 8,
-    "wind_kmh": 19
+    "wind_kmh": 20
    },
    {
     "code": 51,
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.8,
+    "precip_mm": 0.6,
     "precip_prob": 33,
     "tmax": 11,
     "tmin": 7,
     "wind_kmh": 22
    },
    {
-    "code": 55,
+    "code": 80,
     "day": "2026-12-30",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 6.9,
+    "label": "Averses faibles",
+    "precip_mm": 6.5,
     "precip_prob": 73,
     "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 26
+    "wind_kmh": 25
    },
    {
-    "code": 3,
+    "code": 85,
     "day": "2026-12-31",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌨️",
+    "label": "Averses de neige",
+    "precip_mm": 3.3,
     "precip_prob": 39,
-    "tmax": 5,
+    "tmax": 6,
     "tmin": 2,
-    "wind_kmh": 22
+    "wind_kmh": 21
    }
   ],
   "read_on": "2026-12-25"
