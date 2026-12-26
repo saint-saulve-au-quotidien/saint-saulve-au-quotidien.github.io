@@ -372,37 +372,37 @@
  "meteo": {
   "days": [
    {
-    "code": 61,
+    "code": 63,
     "day": "2026-12-26",
     "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 2.1,
-    "precip_prob": 84,
+    "label": "Pluie",
+    "precip_mm": 3.1,
+    "precip_prob": 76,
     "tmax": 11,
-    "tmin": 8,
-    "wind_kmh": 26
+    "tmin": 9,
+    "wind_kmh": 25
    },
    {
-    "code": 63,
+    "code": 51,
     "day": "2026-12-27",
-    "emoji": "🌧️",
-    "label": "Pluie",
-    "precip_mm": 2.9,
-    "precip_prob": 50,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.5,
+    "precip_prob": 61,
     "tmax": 10,
     "tmin": 6,
-    "wind_kmh": 17
+    "wind_kmh": 19
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-28",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.38,
     "precip_prob": 2,
     "tmax": 11,
     "tmin": 6,
-    "wind_kmh": 20
+    "wind_kmh": 18
    },
    {
     "code": 51,
@@ -421,7 +421,7 @@
     "emoji": "🌦️",
     "label": "Bruine dense",
     "precip_mm": 6.9,
-    "precip_prob": 77,
+    "precip_prob": 88,
     "tmax": 10,
     "tmin": 5,
     "wind_kmh": 29
@@ -432,7 +432,7 @@
     "emoji": "🌨️",
     "label": "Averses de neige",
     "precip_mm": 5.3,
-    "precip_prob": 39,
+    "precip_prob": 33,
     "tmax": 7,
     "tmin": 2,
     "wind_kmh": 27
