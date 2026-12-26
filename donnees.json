@@ -231,10 +231,7 @@
     "address": "36 AV DE ST AMAND",
     "id": 59300021,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.949,
-     "gazole": 2.069
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
@@ -252,8 +249,8 @@
     "id": 59264001,
     "postcode": "59264",
     "prices": {
-     "e10": 1.78,
-     "gazole": 1.792
+     "e10": 1.798,
+     "gazole": 1.806
     },
     "town": "Onnaing"
    },
@@ -372,21 +369,21 @@
     "day": "2026-12-26",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.5,
+    "precip_mm": 0.8,
     "precip_prob": 76,
     "tmax": 11,
     "tmin": 9,
-    "wind_kmh": 26
+    "wind_kmh": 27
    },
    {
-    "code": 61,
+    "code": 55,
     "day": "2026-12-27",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 1.6,
+    "emoji": "🌦️",
+    "label": "Bruine dense",
+    "precip_mm": 1.9,
     "precip_prob": 61,
     "tmax": 10,
-    "tmin": 4,
+    "tmin": 5,
     "wind_kmh": 19
    },
    {
@@ -394,11 +391,11 @@
     "day": "2026-12-28",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.1,
+    "precip_mm": 1.2,
     "precip_prob": 2,
     "tmax": 11,
     "tmin": 7,
-    "wind_kmh": 19
+    "wind_kmh": 21
    },
    {
     "code": 3,
