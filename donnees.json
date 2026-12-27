@@ -384,18 +384,18 @@
     "precip_mm": 0.6,
     "precip_prob": 2,
     "tmax": 11,
-    "tmin": 7,
+    "tmin": 5,
     "wind_kmh": 17
    },
    {
-    "code": 3,
+    "code": 55,
     "day": "2026-12-29",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.08,
+    "emoji": "🌦️",
+    "label": "Bruine dense",
+    "precip_mm": 1.1,
     "precip_prob": 37,
-    "tmax": 11,
-    "tmin": 6,
+    "tmax": 10,
+    "tmin": 5,
     "wind_kmh": 21
    },
    {
