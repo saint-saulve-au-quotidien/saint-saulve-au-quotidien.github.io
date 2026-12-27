@@ -338,10 +338,7 @@
     "address": "59 Avenue de Verdun",
     "id": 59300026,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.862,
-     "gazole": 1.973
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
@@ -396,18 +393,18 @@
     "precip_prob": 37,
     "tmax": 10,
     "tmin": 5,
-    "wind_kmh": 21
+    "wind_kmh": 23
    },
    {
     "code": 80,
     "day": "2026-12-30",
     "emoji": "🌦️",
     "label": "Averses faibles",
-    "precip_mm": 11.0,
+    "precip_mm": 8.0,
     "precip_prob": 100,
     "tmax": 10,
     "tmin": 6,
-    "wind_kmh": 27
+    "wind_kmh": 26
    },
    {
     "code": 51,
@@ -417,30 +414,30 @@
     "precip_mm": 0.6,
     "precip_prob": 43,
     "tmax": 7,
-    "tmin": 3,
+    "tmin": 4,
     "wind_kmh": 27
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2027-01-01",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.3,
     "precip_prob": 48,
-    "tmax": 5,
-    "tmin": 1,
-    "wind_kmh": 18
+    "tmax": 6,
+    "tmin": 2,
+    "wind_kmh": 19
    },
    {
-    "code": 3,
+    "code": 51,
     "day": "2027-01-02",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.6,
     "precip_prob": 52,
     "tmax": 5,
     "tmin": 1,
-    "wind_kmh": 10
+    "wind_kmh": 13
    }
   ],
   "read_on": "2026-12-27"
