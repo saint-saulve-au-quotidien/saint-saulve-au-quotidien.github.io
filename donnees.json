@@ -42,16 +42,6 @@
     "url": "https://www.tourismevalenciennes.fr/offres/spectacle-du-theatre-mariska-a-valenciennes-valenciennes-fr-6240324/"
    },
    {
-    "all_day": true,
-    "end": "2027-03-27T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-26T00:00:00+01:00",
-    "title": "Candlelight : \"hommage à Michael Jackson\" au Royal Hainaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/candlelight-hommage-a-michael-jackson-au-royal-hainaut-valenciennes-fr-6823499/"
-   },
-   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -190,6 +180,16 @@
     "start": "2027-01-15T00:00:00+01:00",
     "title": "Humour Jérémy Charbonnel \"Seul tout\" au phénix",
     "url": "https://www.tourismevalenciennes.fr/offres/humour-jeremy-charbonnel-seul-tout-au-phenix-anzin-fr-6834458/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-16T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-15T00:00:00+01:00",
+    "title": "Laurent Baffie - Oh P***** Laurent !! à Anzin",
+    "url": "https://www.tourismevalenciennes.fr/offres/laurent-baffie-oh-p-laurent-a-anzin-anzin-fr-6330421/"
    },
    {
     "all_day": false,
@@ -359,9 +359,7 @@
     "address": "27 boulevard saly",
     "id": 59300023,
     "postcode": "59300",
-    "prices": {
-     "gazole": 1.85
-    },
+    "prices": {},
     "town": "Valenciennes"
    }
   ]
@@ -369,25 +367,25 @@
  "meteo": {
   "days": [
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-27",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.3,
+    "label": "Bruine",
+    "precip_mm": 0.8,
     "precip_prob": 35,
-    "tmax": 10,
-    "tmin": 5,
-    "wind_kmh": 20
+    "tmax": 9,
+    "tmin": 6,
+    "wind_kmh": 18
    },
    {
     "code": 51,
     "day": "2026-12-28",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.7,
+    "precip_mm": 0.9,
     "precip_prob": 6,
     "tmax": 11,
-    "tmin": 5,
+    "tmin": 6,
     "wind_kmh": 21
    },
    {
@@ -395,7 +393,7 @@
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.48,
+    "precip_mm": 1.13,
     "precip_prob": 32,
     "tmax": 10,
     "tmin": 6,
