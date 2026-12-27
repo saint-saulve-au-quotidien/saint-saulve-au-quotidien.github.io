@@ -328,10 +328,7 @@
     "address": "125 Rue Jean Jaurès",
     "id": 59880003,
     "postcode": "59880",
-    "prices": {
-     "e10": 1.88,
-     "gazole": 1.975
-    },
+    "prices": {},
     "town": "Saint-Saulve"
    },
    {
@@ -368,7 +365,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.3,
-    "precip_prob": 51,
+    "precip_prob": 67,
     "tmax": 9,
     "tmin": 5,
     "wind_kmh": 18
@@ -378,22 +375,22 @@
     "day": "2026-12-28",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.6,
+    "precip_mm": 0.2,
     "precip_prob": 2,
     "tmax": 11,
-    "tmin": 5,
+    "tmin": 8,
     "wind_kmh": 17
    },
    {
-    "code": 55,
+    "code": 51,
     "day": "2026-12-29",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 1.1,
-    "precip_prob": 37,
+    "label": "Bruine faible",
+    "precip_mm": 0.3,
+    "precip_prob": 35,
     "tmax": 10,
-    "tmin": 5,
-    "wind_kmh": 23
+    "tmin": 7,
+    "wind_kmh": 26
    },
    {
     "code": 80,
@@ -401,7 +398,7 @@
     "emoji": "🌦️",
     "label": "Averses faibles",
     "precip_mm": 8.0,
-    "precip_prob": 100,
+    "precip_prob": 96,
     "tmax": 10,
     "tmin": 6,
     "wind_kmh": 26
@@ -412,7 +409,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.6,
-    "precip_prob": 43,
+    "precip_prob": 41,
     "tmax": 7,
     "tmin": 4,
     "wind_kmh": 27
@@ -423,7 +420,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.3,
-    "precip_prob": 48,
+    "precip_prob": 42,
     "tmax": 6,
     "tmin": 2,
     "wind_kmh": 19
@@ -434,7 +431,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.6,
-    "precip_prob": 52,
+    "precip_prob": 45,
     "tmax": 5,
     "tmin": 1,
     "wind_kmh": 13
