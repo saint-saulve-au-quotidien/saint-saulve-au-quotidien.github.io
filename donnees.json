@@ -43,16 +43,6 @@
    },
    {
     "all_day": true,
-    "end": "2027-01-30T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2026-12-26T00:00:00+01:00",
-    "title": "Concert Candlelight \"Hommage à Jean-Jacques Goldman\" au Royal Hainaut",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-candlelight-hommage-a-jean-jacques-goldman-au-royal-hainaut-valenciennes-fr-6019683/"
-   },
-   {
-    "all_day": true,
     "end": "2027-03-27T00:00:00+01:00",
     "hour_known": false,
     "place": "Valenciennes",
@@ -70,6 +60,16 @@
     "start": "2026-12-27T14:00:00+01:00",
     "title": "Super loto traditionnel",
     "url": "https://www.ville-saint-saulve.fr/event/super-loto-traditionnel-60/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-30T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2026-12-29T00:00:00+01:00",
+    "title": "Concert Candlelight \"Hommage à Jean-Jacques Goldman\" au Royal Hainaut",
+    "url": "https://www.tourismevalenciennes.fr/offres/concert-candlelight-hommage-a-jean-jacques-goldman-au-royal-hainaut-valenciennes-fr-6019683/"
    },
    {
     "all_day": true,
@@ -180,6 +180,16 @@
     "start": "2027-01-14T14:00:00+01:00",
     "title": "Activité seniors : Atelier fortier",
     "url": "https://www.ville-saint-saulve.fr/event/activite-seniors-atelier-fortier-34/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-01-16T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-15T00:00:00+01:00",
+    "title": "Humour Jérémy Charbonnel \"Seul tout\" au phénix",
+    "url": "https://www.tourismevalenciennes.fr/offres/humour-jeremy-charbonnel-seul-tout-au-phenix-anzin-fr-6834458/"
    },
    {
     "all_day": false,
@@ -359,36 +369,36 @@
  "meteo": {
   "days": [
    {
-    "code": 3,
+    "code": 51,
     "day": "2026-12-27",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
-    "precip_prob": 37,
-    "tmax": 10,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.2,
+    "precip_prob": 35,
+    "tmax": 9,
     "tmin": 6,
-    "wind_kmh": 17
+    "wind_kmh": 18
    },
    {
     "code": 51,
     "day": "2026-12-28",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.6,
-    "precip_prob": 4,
+    "precip_mm": 0.9,
+    "precip_prob": 6,
     "tmax": 11,
-    "tmin": 5,
-    "wind_kmh": 21
+    "tmin": 6,
+    "wind_kmh": 20
    },
    {
     "code": 53,
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.6,
-    "precip_prob": 34,
+    "precip_mm": 1.58,
+    "precip_prob": 32,
     "tmax": 10,
-    "tmin": 5,
+    "tmin": 7,
     "wind_kmh": 21
    },
    {
@@ -397,7 +407,7 @@
     "emoji": "🌦️",
     "label": "Averses faibles",
     "precip_mm": 7.6,
-    "precip_prob": 99,
+    "precip_prob": 97,
     "tmax": 10,
     "tmin": 6,
     "wind_kmh": 28
@@ -408,7 +418,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 45,
+    "precip_prob": 39,
     "tmax": 7,
     "tmin": 4,
     "wind_kmh": 26
@@ -419,7 +429,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.9,
-    "precip_prob": 44,
+    "precip_prob": 43,
     "tmax": 5,
     "tmin": 2,
     "wind_kmh": 20
@@ -430,7 +440,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.6,
-    "precip_prob": 40,
+    "precip_prob": 41,
     "tmax": 5,
     "tmin": -1,
     "wind_kmh": 13
