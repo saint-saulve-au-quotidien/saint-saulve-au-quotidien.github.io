@@ -281,7 +281,7 @@
     "id": 59300013,
     "postcode": "59300",
     "prices": {
-     "e10": 1.861,
+     "e10": 1.865,
      "gazole": 1.837
     },
     "town": "Valenciennes"
@@ -314,7 +314,10 @@
     "address": "59 Avenue de Verdun",
     "id": 59300026,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.886,
+     "gazole": 1.973
+    },
     "town": "Valenciennes"
    },
    {
@@ -346,10 +349,10 @@
     "day": "2026-12-28",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.8,
+    "precip_mm": 0.3,
     "precip_prob": 14,
     "tmax": 12,
-    "tmin": 8,
+    "tmin": 9,
     "wind_kmh": 16
    },
    {
@@ -357,22 +360,22 @@
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.6,
+    "precip_mm": 0.4,
     "precip_prob": 29,
-    "tmax": 9,
+    "tmax": 10,
     "tmin": 6,
-    "wind_kmh": 20
+    "wind_kmh": 21
    },
    {
     "code": 61,
     "day": "2026-12-30",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 7.83,
+    "precip_mm": 7.55,
     "precip_prob": 100,
     "tmax": 9,
     "tmin": 6,
-    "wind_kmh": 28
+    "wind_kmh": 29
    },
    {
     "code": 51,
