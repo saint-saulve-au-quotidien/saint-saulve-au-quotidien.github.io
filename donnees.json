@@ -281,7 +281,7 @@
     "id": 59300013,
     "postcode": "59300",
     "prices": {
-     "e10": 1.865,
+     "e10": 1.861,
      "gazole": 1.837
     },
     "town": "Valenciennes"
@@ -314,10 +314,7 @@
     "address": "59 Avenue de Verdun",
     "id": 59300026,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.886,
-     "gazole": 1.973
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
