@@ -281,7 +281,7 @@
     "id": 59300013,
     "postcode": "59300",
     "prices": {
-     "e10": 1.861,
+     "e10": 1.865,
      "gazole": 1.837
     },
     "town": "Valenciennes"
@@ -314,7 +314,10 @@
     "address": "59 Avenue de Verdun",
     "id": 59300026,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.886,
+     "gazole": 1.973
+    },
     "town": "Valenciennes"
    },
    {
@@ -346,10 +349,10 @@
     "day": "2026-12-28",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 12,
-    "tmax": 11,
-    "tmin": 7,
+    "precip_mm": 0.8,
+    "precip_prob": 14,
+    "tmax": 12,
+    "tmin": 8,
     "wind_kmh": 16
    },
    {
@@ -357,10 +360,10 @@
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.1,
-    "precip_prob": 28,
-    "tmax": 10,
-    "tmin": 7,
+    "precip_mm": 0.6,
+    "precip_prob": 29,
+    "tmax": 9,
+    "tmin": 6,
     "wind_kmh": 20
    },
    {
@@ -368,7 +371,7 @@
     "day": "2026-12-30",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 6.35,
+    "precip_mm": 7.83,
     "precip_prob": 100,
     "tmax": 9,
     "tmin": 6,
@@ -380,7 +383,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.8,
-    "precip_prob": 43,
+    "precip_prob": 54,
     "tmax": 7,
     "tmin": 3,
     "wind_kmh": 24
@@ -391,7 +394,7 @@
     "emoji": "🌨️",
     "label": "Averses de neige",
     "precip_mm": 13.0,
-    "precip_prob": 47,
+    "precip_prob": 78,
     "tmax": 5,
     "tmin": 2,
     "wind_kmh": 35
@@ -402,7 +405,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 2.3,
-    "precip_prob": 46,
+    "precip_prob": 82,
     "tmax": 5,
     "tmin": 0,
     "wind_kmh": 26
@@ -413,7 +416,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 0.6,
-    "precip_prob": 29,
+    "precip_prob": 24,
     "tmax": 5,
     "tmin": 0,
     "wind_kmh": 14
