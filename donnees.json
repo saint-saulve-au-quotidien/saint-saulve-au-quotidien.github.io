@@ -304,10 +304,7 @@
     "address": "10 RUE JEAN JAURES",
     "id": 59278003,
     "postcode": "59278",
-    "prices": {
-     "e10": 1.821,
-     "gazole": 1.873
-    },
+    "prices": {},
     "town": "Escautpont"
    },
    {
@@ -315,8 +312,8 @@
     "id": 59880003,
     "postcode": "59880",
     "prices": {
-     "e10": 1.861,
-     "gazole": 1.931
+     "e10": 1.865,
+     "gazole": 1.918
     },
     "town": "Saint-Saulve"
    },
@@ -358,8 +355,8 @@
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.7,
-    "precip_prob": 59,
+    "precip_mm": 3.2,
+    "precip_prob": 45,
     "tmax": 10,
     "tmin": 8,
     "wind_kmh": 23
@@ -369,22 +366,22 @@
     "day": "2026-12-30",
     "emoji": "🌧️",
     "label": "Pluie",
-    "precip_mm": 14.2,
+    "precip_mm": 13.5,
     "precip_prob": 100,
     "tmax": 10,
-    "tmin": 7,
-    "wind_kmh": 27
+    "tmin": 6,
+    "wind_kmh": 26
    },
    {
-    "code": 63,
+    "code": 53,
     "day": "2026-12-31",
-    "emoji": "🌧️",
-    "label": "Pluie",
-    "precip_mm": 5.48,
-    "precip_prob": 41,
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 2.13,
+    "precip_prob": 50,
     "tmax": 7,
     "tmin": 3,
-    "wind_kmh": 29
+    "wind_kmh": 31
    },
    {
     "code": 85,
@@ -392,7 +389,7 @@
     "emoji": "🌨️",
     "label": "Averses de neige",
     "precip_mm": 12.1,
-    "precip_prob": 82,
+    "precip_prob": 88,
     "tmax": 4,
     "tmin": 1,
     "wind_kmh": 34
@@ -403,7 +400,7 @@
     "emoji": "☁️",
     "label": "Ciel couvert",
     "precip_mm": 0.0,
-    "precip_prob": 65,
+    "precip_prob": 47,
     "tmax": 5,
     "tmin": 0,
     "wind_kmh": 17
@@ -414,7 +411,7 @@
     "emoji": "🌦️",
     "label": "Bruine faible",
     "precip_mm": 1.5,
-    "precip_prob": 33,
+    "precip_prob": 27,
     "tmax": 5,
     "tmin": -1,
     "wind_kmh": 9
@@ -425,7 +422,7 @@
     "emoji": "🌨️",
     "label": "Neige faible",
     "precip_mm": 0.4,
-    "precip_prob": 38,
+    "precip_prob": 32,
     "tmax": 4,
     "tmin": 0,
     "wind_kmh": 26
