@@ -274,7 +274,10 @@
     "address": "3 Boulevard Eisen",
     "id": 59300005,
     "postcode": "59300",
-    "prices": {},
+    "prices": {
+     "e10": 1.828,
+     "gazole": 2.166
+    },
     "town": "Valenciennes"
    },
    {
@@ -355,21 +358,21 @@
     "day": "2026-12-29",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.0,
+    "precip_mm": 1.6,
     "precip_prob": 59,
     "tmax": 10,
     "tmin": 8,
-    "wind_kmh": 21
+    "wind_kmh": 20
    },
    {
     "code": 61,
     "day": "2026-12-30",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 9.5,
+    "precip_mm": 7.3,
     "precip_prob": 100,
     "tmax": 10,
-    "tmin": 7,
+    "tmin": 6,
     "wind_kmh": 26
    },
    {
@@ -377,11 +380,11 @@
     "day": "2026-12-31",
     "emoji": "🌨️",
     "label": "Averses de neige",
-    "precip_mm": 3.9,
+    "precip_mm": 3.42,
     "precip_prob": 41,
     "tmax": 7,
     "tmin": 2,
-    "wind_kmh": 26
+    "wind_kmh": 24
    },
    {
     "code": 85,
