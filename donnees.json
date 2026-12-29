@@ -351,12 +351,12 @@
  "meteo": {
   "days": [
    {
-    "code": 51,
+    "code": 53,
     "day": "2026-12-29",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.4,
-    "precip_prob": 43,
+    "label": "Bruine",
+    "precip_mm": 1.0,
+    "precip_prob": 59,
     "tmax": 10,
     "tmin": 8,
     "wind_kmh": 21
@@ -366,55 +366,55 @@
     "day": "2026-12-30",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 10.7,
+    "precip_mm": 9.5,
     "precip_prob": 100,
     "tmax": 10,
     "tmin": 7,
     "wind_kmh": 26
    },
    {
-    "code": 51,
+    "code": 85,
     "day": "2026-12-31",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 1.0,
-    "precip_prob": 57,
+    "emoji": "🌨️",
+    "label": "Averses de neige",
+    "precip_mm": 3.9,
+    "precip_prob": 41,
     "tmax": 7,
-    "tmin": 3,
-    "wind_kmh": 25
+    "tmin": 2,
+    "wind_kmh": 26
    },
    {
     "code": 85,
     "day": "2027-01-01",
     "emoji": "🌨️",
     "label": "Averses de neige",
-    "precip_mm": 11.1,
-    "precip_prob": 86,
+    "precip_mm": 11.3,
+    "precip_prob": 82,
     "tmax": 6,
     "tmin": 2,
-    "wind_kmh": 27
+    "wind_kmh": 28
    },
    {
-    "code": 85,
+    "code": 53,
     "day": "2027-01-02",
-    "emoji": "🌨️",
-    "label": "Averses de neige",
-    "precip_mm": 0.8,
-    "precip_prob": 75,
-    "tmax": 6,
-    "tmin": 0,
-    "wind_kmh": 19
-   },
-   {
-    "code": 85,
-    "day": "2027-01-03",
-    "emoji": "🌨️",
-    "label": "Averses de neige",
-    "precip_mm": 3.7,
-    "precip_prob": 27,
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 1.0,
+    "precip_prob": 65,
     "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 19
+    "wind_kmh": 17
+   },
+   {
+    "code": 51,
+    "day": "2027-01-03",
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 1.2,
+    "precip_prob": 33,
+    "tmax": 5,
+    "tmin": 0,
+    "wind_kmh": 17
    },
    {
     "code": 3,
