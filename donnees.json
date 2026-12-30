@@ -288,8 +288,8 @@
     "id": 59300013,
     "postcode": "59300",
     "prices": {
-     "e10": 1.865,
-     "gazole": 1.837
+     "e10": 1.843,
+     "gazole": 1.869
     },
     "town": "Valenciennes"
    },
@@ -334,10 +334,7 @@
     "address": "221 avenue Jean Jaurès",
     "id": 59243002,
     "postcode": "59243",
-    "prices": {
-     "e10": 1.829,
-     "gazole": 1.879
-    },
+    "prices": {},
     "town": "Quarouble"
    },
    {
@@ -354,37 +351,37 @@
  "meteo": {
   "days": [
    {
-    "code": 61,
+    "code": 63,
     "day": "2026-12-30",
     "emoji": "🌧️",
-    "label": "Pluie faible",
+    "label": "Pluie",
     "precip_mm": 18.6,
     "precip_prob": 100,
     "tmax": 10,
-    "tmin": 8,
-    "wind_kmh": 27
+    "tmin": 7,
+    "wind_kmh": 29
    },
    {
-    "code": 55,
+    "code": 53,
     "day": "2026-12-31",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 3.6,
+    "label": "Bruine",
+    "precip_mm": 3.3,
     "precip_prob": 61,
-    "tmax": 8,
+    "tmax": 7,
     "tmin": 4,
-    "wind_kmh": 25
+    "wind_kmh": 28
    },
    {
-    "code": 71,
+    "code": 65,
     "day": "2027-01-01",
-    "emoji": "🌨️",
-    "label": "Neige faible",
-    "precip_mm": 21.55,
+    "emoji": "🌧️",
+    "label": "Pluie forte",
+    "precip_mm": 26.53,
     "precip_prob": 98,
     "tmax": 7,
     "tmin": 2,
-    "wind_kmh": 27
+    "wind_kmh": 29
    },
    {
     "code": 51,
