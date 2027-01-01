@@ -132,6 +132,26 @@
     "url": "https://www.tourismevalenciennes.fr/offres/concert-candlelight-coldplay-vs-imagine-dragons-valenciennes-fr-6359304/"
    },
    {
+    "all_day": true,
+    "end": "2027-01-17T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-16T00:00:00+01:00",
+    "title": "Comédie \"C’est décidé je deviens une connasse\" Anzin",
+    "url": "https://www.tourismevalenciennes.fr/offres/comedie-cest-decide-je-deviens-une-connasse-anzin-anzin-fr-6319874/"
+   },
+   {
+    "all_day": true,
+    "end": "2027-05-30T00:00:00+02:00",
+    "hour_known": false,
+    "place": "Valenciennes",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-16T00:00:00+01:00",
+    "title": "Marche nosmélie à Chabaud-Latour",
+    "url": "https://www.tourismevalenciennes.fr/offres/marche-nosmelie-a-chabaud-latour-valenciennes-fr-6250421/"
+   },
+   {
     "all_day": false,
     "end": "2027-01-17T18:00:00+01:00",
     "hour_known": true,
@@ -237,10 +257,7 @@
     "address": "3 Boulevard Eisen",
     "id": 59300005,
     "postcode": "59300",
-    "prices": {
-     "e10": 1.828,
-     "gazole": 2.166
-    },
+    "prices": {},
     "town": "Valenciennes"
    },
    {
@@ -313,32 +330,32 @@
     "day": "2027-01-01",
     "emoji": "🌧️",
     "label": "Pluie",
-    "precip_mm": 16.2,
+    "precip_mm": 17.6,
     "precip_prob": 100,
     "tmax": 7,
     "tmin": 2,
-    "wind_kmh": 30
+    "wind_kmh": 32
    },
    {
-    "code": 63,
+    "code": 3,
     "day": "2027-01-02",
-    "emoji": "🌧️",
-    "label": "Pluie",
-    "precip_mm": 3.6,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
     "precip_prob": 38,
-    "tmax": 6,
+    "tmax": 5,
     "tmin": 1,
-    "wind_kmh": 18
+    "wind_kmh": 20
    },
    {
-    "code": 85,
+    "code": 86,
     "day": "2027-01-03",
-    "emoji": "🌨️",
-    "label": "Averses de neige",
-    "precip_mm": 4.5,
+    "emoji": "❄️",
+    "label": "Fortes averses de neige",
+    "precip_mm": 10.0,
     "precip_prob": 63,
     "tmax": 5,
-    "tmin": 0,
+    "tmin": 1,
     "wind_kmh": 22
    },
    {
@@ -346,43 +363,43 @@
     "day": "2027-01-04",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 0.3,
+    "precip_mm": 0.1,
     "precip_prob": 58,
-    "tmax": 6,
-    "tmin": -1,
-    "wind_kmh": 16
+    "tmax": 4,
+    "tmin": 0,
+    "wind_kmh": 14
    },
    {
     "code": 53,
     "day": "2027-01-05",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.2,
+    "precip_mm": 3.6,
     "precip_prob": 32,
-    "tmax": 9,
+    "tmax": 10,
     "tmin": 0,
     "wind_kmh": 24
    },
    {
-    "code": 61,
+    "code": 53,
     "day": "2027-01-06",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 10.8,
+    "emoji": "🌦️",
+    "label": "Bruine",
+    "precip_mm": 5.7,
     "precip_prob": 56,
-    "tmax": 11,
+    "tmax": 12,
     "tmin": 7,
-    "wind_kmh": 25
+    "wind_kmh": 27
    },
    {
-    "code": 61,
+    "code": 51,
     "day": "2027-01-07",
-    "emoji": "🌧️",
-    "label": "Pluie faible",
-    "precip_mm": 7.2,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.6,
     "precip_prob": 54,
     "tmax": 8,
-    "tmin": 3,
+    "tmin": 2,
     "wind_kmh": 18
    }
   ],
