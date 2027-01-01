@@ -330,11 +330,11 @@
     "day": "2027-01-01",
     "emoji": "🌧️",
     "label": "Pluie",
-    "precip_mm": 14.0,
+    "precip_mm": 14.5,
     "precip_prob": 100,
     "tmax": 7,
     "tmin": 2,
-    "wind_kmh": 36
+    "wind_kmh": 33
    },
    {
     "code": 3,
@@ -343,19 +343,19 @@
     "label": "Ciel couvert",
     "precip_mm": 0.0,
     "precip_prob": 38,
-    "tmax": 5,
+    "tmax": 6,
     "tmin": 1,
-    "wind_kmh": 20
+    "wind_kmh": 21
    },
    {
     "code": 86,
     "day": "2027-01-03",
     "emoji": "❄️",
     "label": "Fortes averses de neige",
-    "precip_mm": 6.9,
+    "precip_mm": 6.5,
     "precip_prob": 63,
-    "tmax": 5,
-    "tmin": 0,
+    "tmax": 6,
+    "tmin": 1,
     "wind_kmh": 22
    },
    {
