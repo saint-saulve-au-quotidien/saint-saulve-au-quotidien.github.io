@@ -316,37 +316,37 @@
  "meteo": {
   "days": [
    {
-    "code": 53,
+    "code": 51,
     "day": "2027-01-02",
     "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 1.4,
+    "label": "Bruine faible",
+    "precip_mm": 0.1,
     "precip_prob": 92,
     "tmax": 5,
     "tmin": 1,
     "wind_kmh": 21
    },
    {
-    "code": 51,
+    "code": 55,
     "day": "2027-01-03",
     "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.7,
+    "label": "Bruine dense",
+    "precip_mm": 2.0,
     "precip_prob": 88,
     "tmax": 5,
-    "tmin": 1,
-    "wind_kmh": 21
+    "tmin": 0,
+    "wind_kmh": 25
    },
    {
     "code": 61,
     "day": "2027-01-04",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 4.0,
+    "precip_mm": 3.7,
     "precip_prob": 93,
-    "tmax": 4,
+    "tmax": 5,
     "tmin": -1,
-    "wind_kmh": 19
+    "wind_kmh": 22
    },
    {
     "code": 71,
