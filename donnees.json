@@ -12,16 +12,6 @@
     "url": "https://www.tourismevalenciennes.fr/offres/exposition-lempreinte-des-songes-au-centre-dart-ronzier-valenciennes-fr-6951376/"
    },
    {
-    "all_day": true,
-    "end": "2027-01-02T00:00:00+01:00",
-    "hour_known": false,
-    "place": "Valenciennes",
-    "source": "Office de tourisme de Valenciennes",
-    "start": "2027-01-01T00:00:00+01:00",
-    "title": "Concert du Nouvel An par La Chapelle du Hainaut à Valenciennes",
-    "url": "https://www.tourismevalenciennes.fr/offres/concert-du-nouvel-an-par-la-chapelle-du-hainaut-a-valenciennes-valenciennes-fr-6960593/"
-   },
-   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -182,10 +172,10 @@
     "url": "https://www.ville-saint-saulve.fr/event/activite-seniors-atelier-apa/"
    }
   ],
-  "read_on": "2027-01-01"
+  "read_on": "2027-01-02"
  },
  "carburants": {
-  "read_on": "2027-01-01",
+  "read_on": "2027-01-02",
   "stations": [
    {
     "address": "36 AV DE ST AMAND",
@@ -319,84 +309,84 @@
  "meteo": {
   "days": [
    {
-    "code": 63,
-    "day": "2027-01-01",
-    "emoji": "🌧️",
-    "label": "Pluie",
-    "precip_mm": 17.0,
-    "precip_prob": 100,
-    "tmax": 7,
-    "tmin": 2,
-    "wind_kmh": 36
-   },
-   {
-    "code": 51,
+    "code": 3,
     "day": "2027-01-02",
-    "emoji": "🌦️",
-    "label": "Bruine faible",
-    "precip_mm": 0.3,
-    "precip_prob": 63,
+    "emoji": "☁️",
+    "label": "Ciel couvert",
+    "precip_mm": 0.0,
+    "precip_prob": 93,
     "tmax": 5,
-    "tmin": 1,
-    "wind_kmh": 21
+    "tmin": 2,
+    "wind_kmh": 22
    },
    {
     "code": 61,
     "day": "2027-01-03",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 3.6,
-    "precip_prob": 71,
+    "precip_mm": 4.0,
+    "precip_prob": 92,
     "tmax": 5,
     "tmin": 0,
-    "wind_kmh": 21
+    "wind_kmh": 23
    },
    {
     "code": 53,
     "day": "2027-01-04",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 2.3,
-    "precip_prob": 51,
-    "tmax": 5,
-    "tmin": -1,
-    "wind_kmh": 23
+    "precip_mm": 1.78,
+    "precip_prob": 60,
+    "tmax": 6,
+    "tmin": 0,
+    "wind_kmh": 21
    },
    {
-    "code": 53,
+    "code": 73,
     "day": "2027-01-05",
-    "emoji": "🌦️",
-    "label": "Bruine",
-    "precip_mm": 4.5,
-    "precip_prob": 26,
-    "tmax": 10,
+    "emoji": "❄️",
+    "label": "Neige",
+    "precip_mm": 7.1,
+    "precip_prob": 54,
+    "tmax": 7,
     "tmin": 0,
+    "wind_kmh": 26
+   },
+   {
+    "code": 80,
+    "day": "2027-01-06",
+    "emoji": "🌦️",
+    "label": "Averses faibles",
+    "precip_mm": 18.7,
+    "precip_prob": 61,
+    "tmax": 12,
+    "tmin": 4,
     "wind_kmh": 24
    },
    {
-    "code": 55,
-    "day": "2027-01-06",
+    "code": 80,
+    "day": "2027-01-07",
     "emoji": "🌦️",
-    "label": "Bruine dense",
-    "precip_mm": 8.1,
-    "precip_prob": 57,
-    "tmax": 12,
-    "tmin": 6,
-    "wind_kmh": 27
+    "label": "Averses faibles",
+    "precip_mm": 7.5,
+    "precip_prob": 59,
+    "tmax": 10,
+    "tmin": 3,
+    "wind_kmh": 17
    },
    {
     "code": 51,
-    "day": "2027-01-07",
+    "day": "2027-01-08",
     "emoji": "🌦️",
     "label": "Bruine faible",
-    "precip_mm": 1.2,
-    "precip_prob": 64,
-    "tmax": 9,
-    "tmin": 3,
-    "wind_kmh": 16
+    "precip_mm": 0.6,
+    "precip_prob": 46,
+    "tmax": 5,
+    "tmin": 0,
+    "wind_kmh": 21
    }
   ],
-  "read_on": "2027-01-01"
+  "read_on": "2027-01-02"
  },
  "station_names": {
   "59243002": {
