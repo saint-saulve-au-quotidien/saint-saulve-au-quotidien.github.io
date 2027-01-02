@@ -152,6 +152,16 @@
     "url": "https://www.ville-saint-saulve.fr/event/salon-du-mariage/"
    },
    {
+    "all_day": true,
+    "end": "2027-01-20T00:00:00+01:00",
+    "hour_known": false,
+    "place": "Anzin",
+    "source": "Office de tourisme de Valenciennes",
+    "start": "2027-01-19T00:00:00+01:00",
+    "title": "Jazz \"Jérémie Ternoy Trio\" au phénix",
+    "url": "https://www.tourismevalenciennes.fr/offres/jazz-jeremie-ternoy-trio-au-phenix-anzin-fr-6963056/"
+   },
+   {
     "all_day": false,
     "end": null,
     "hour_known": true,
@@ -309,37 +319,37 @@
  "meteo": {
   "days": [
    {
-    "code": 3,
+    "code": 51,
     "day": "2027-01-02",
-    "emoji": "☁️",
-    "label": "Ciel couvert",
-    "precip_mm": 0.0,
+    "emoji": "🌦️",
+    "label": "Bruine faible",
+    "precip_mm": 0.3,
     "precip_prob": 93,
     "tmax": 5,
     "tmin": 2,
-    "wind_kmh": 22
+    "wind_kmh": 21
    },
    {
     "code": 61,
     "day": "2027-01-03",
     "emoji": "🌧️",
     "label": "Pluie faible",
-    "precip_mm": 4.0,
+    "precip_mm": 3.0,
     "precip_prob": 92,
     "tmax": 5,
-    "tmin": 0,
-    "wind_kmh": 23
+    "tmin": 1,
+    "wind_kmh": 22
    },
    {
     "code": 53,
     "day": "2027-01-04",
     "emoji": "🌦️",
     "label": "Bruine",
-    "precip_mm": 1.78,
+    "precip_mm": 2.8,
     "precip_prob": 60,
     "tmax": 6,
     "tmin": 0,
-    "wind_kmh": 21
+    "wind_kmh": 19
    },
    {
     "code": 73,
